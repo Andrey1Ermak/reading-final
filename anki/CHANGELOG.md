@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 103 extra questions, ~559 cards.
+Current build: 198 studies, 109 extra questions, ~565 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-11-29
+
+- Extra question · PEDFIC 2 (odevixibat open-label extension): PEDFIC 2: odevixibat dose, number of patients and planned study length?
+- Extra question · Swedish newborn screening (Sveger 1976): Sveger 1976: which birth characteristic was more common in PiZZ infants with clinical liver disease?
+- Extra question · Autoimmune sclerosing cholangitis — ASC (Gregorio 2001): Gregorio 2001: which features were more common in AIH than in ASC at presentation?
+- Extra question · Ultrasound for BA — meta-analysis (Zhou 2016): Zhou 2016: sensitivity and specificity of triangular cord sign combined with gallbladder abnormalities for BA?
+- Extra question · PFIC1 vs PFIC2 — 62 children (Davit-Spraul 2010): Davit-Spraul 2010: how did normal-GGT PFIC patients do with UDCA, biliary diversion and LT combined?
+- Extra question · Hepatic copper in Wilson diagnosis (Ferenci 2005): Ferenci 2005: how often did patients with non-cholestatic liver disease have raised liver copper?
 
 ## 2026-11-28
 
