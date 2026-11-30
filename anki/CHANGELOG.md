@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 109 extra questions, ~565 cards.
+Current build: 198 studies, 115 extra questions, ~571 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-11-30
+
+- Extra question · Fazirsiran phase 2 (AROAAT-2002): Fazirsiran phase 2 (AROAAT-2002): how did liver fibrosis change on repeat biopsy after 24–48 weeks?
+- Extra question · Serum MMP-7 for BA — meta-analysis (Ma 2025): Ma 2025 (MMP-7 meta-analysis): in which subgroups was the pooled diagnostic odds ratio higher?
+- Extra question · MDR3 deficiency spectrum (Jacquemin 2001): Jacquemin 2001: which family-history clues and bile finding point to MDR3 (ABCB4) deficiency?
+- Extra question · TJP2 mutations cause PFIC4 (Sambrotta 2014): TJP2 / PFIC4 (Sambrotta 2014): how do protein-truncating TJP2 mutations cause cholestasis at the cellular level?
+- Extra question · Neurological worsening on penicillamine (Kalita 2014): Kalita 2014: when did neurological worsening occur after starting penicillamine?
+- Extra question · Bis-choline tetrathiomolybdate phase 2 (Weiss 2017): Weiss 2017 (WTX101): how many patients had serious adverse events, and which were possibly drug-related?
 
 ## 2026-11-29
 
