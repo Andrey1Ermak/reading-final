@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 115 extra questions, ~571 cards.
+Current build: 198 studies, 121 extra questions, ~577 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-01
+
+- Extra question · Budesonide vs prednisone in AIH (Manns 2010, adults): Manns 2010 (budesonide vs prednisone in AIH): which doses were compared?
+- Extra question · Budesonide vs prednisone in AIH (Manns 2010, adults): Manns 2010: what happened to steroid-specific side effects when prednisone patients switched to budesonide after 6 months?
+- Extra question · Tenofovir DF in adolescents (Murray 2012): Murray 2012 (tenofovir DF in adolescents with HBV): grade 3/4 adverse events, tenofovir vs placebo?
+- Extra question · PEG-B-ACTIVE (peginterferon in children): PEG-B-ACTIVE: how was peginterferon alfa-2a dosed, and what happened to children with advanced fibrosis?
+- Extra question · Tenofovir to prevent MTCT (Pan 2016): Pan 2016 (maternal tenofovir): share of mothers with HBV DNA <200,000 IU/mL at delivery, TDF vs usual care?
+- Extra question · Recurrent BSEP deficiency after LT (Jara 2009): Jara 2009: how many patients was the anti-BSEP recurrence finding based on, and how did their episodes behave?
 
 ## 2026-11-30
 
