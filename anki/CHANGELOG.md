@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 121 extra questions, ~577 cards.
+Current build: 198 studies, 127 extra questions, ~583 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-02
+
+- Extra question · Wilson diagnosis in children with mild disease (Nicastro 2010): Nicastro 2010 (Wilson in mild pediatric liver disease): who was studied, and how was Wilson confirmed?
+- Extra question · IAIHG simplified AIH criteria (Hennes 2008): Hennes 2008 (simplified AIH criteria): area under the ROC curve in the training vs validation set?
+- Extra question · Relapse after AIH treatment withdrawal (van Gerven 2013): van Gerven 2013: which factors predicted relapse after AIH drug withdrawal?
+- Extra question · Oral vancomycin vs UDCA vs nothing in pediatric PSC (Deneau 2021): Deneau 2021 (pediatric PSC): how often did fibrosis stage worsen at 1 year on vancomycin, UDCA or no therapy?
+- Extra question · Oral vancomycin vs UDCA vs nothing in pediatric PSC (Deneau 2021): A child with mild PSC normalizes GGT on oral vancomycin. Does Deneau 2021 support crediting the drug?
+- Extra question · Taiwan HBV vaccination — 20-year HCC follow-up (Chang 2009): Chang 2009 (Taiwan HBV vaccine): HCC cases in vaccinated vs unvaccinated cohorts aged 6–19?
 
 ## 2026-12-01
 
