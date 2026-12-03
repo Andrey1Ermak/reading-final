@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 127 extra questions, ~583 cards.
+Current build: 198 studies, 133 extra questions, ~589 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-03
+
+- Extra question · Tenofovir vs placebo for MTCT — Thailand (Jourdain 2018): Jourdain 2018 (maternal TDF vs placebo, Thailand): maternal ALT >300 IU/L after stopping the trial regimen?
+- Extra question · MYR301 (bulevirtide, hepatitis D): MYR301 (bulevirtide, HDV): ALT normalization at week 48 with 2 mg, 10 mg and no treatment?
+- Extra question · MYR204 (bulevirtide + peginterferon, hepatitis D): MYR204: HDV RNA undetectable 48 weeks after end of treatment — PegIFN alone vs bulevirtide 2 mg + PegIFN?
+- Extra question · HCV vertical transmission meta-analysis (Benova 2014): Benova 2014 (HCV vertical transmission): how many articles were pooled, and at what age were children counted as infected?
+- Extra question · Ledipasvir-sofosbuvir in adolescents (Balistreri 2017): Balistreri 2017 (ledipasvir-sofosbuvir in adolescents): the three most common adverse events?
+- Extra question · DORA part 1 (glecaprevir/pibrentasvir, adolescents): DORA part 1 (G/P in adolescents): what dose was given, and how did drug exposures compare with adults?
 
 ## 2026-12-02
 
