@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 133 extra questions, ~589 cards.
+Current build: 198 studies, 139 extra questions, ~595 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-04
+
+- Extra question · DORA part 2 (glecaprevir/pibrentasvir, 3–11 y): DORA part 2 (G/P pellets, 3–<12 y): final weight-based doses?
+- Extra question · Sofosbuvir-velpatasvir in children 3–17 y (Jonas 2024): Jonas 2024 (sofosbuvir-velpatasvir, 3–17 y): commonest adverse event in 3–5-year-olds, and discontinuations for adverse events?
+- Extra question · HEV 239 vaccine (Zhu 2010): Zhu 2010 (HEV 239 vaccine): baseline anti-HEV IgG seropositivity among those tested, and the dosing schedule?
+- Extra question · Natural history of pediatric HCV (Bortolotti 2008): Bortolotti 2008 (natural history of pediatric HCV, 504 children): putative route of exposure?
+- Extra question · Genomic investigation of 2022 hepatitis outbreak (Morfopoulou 2023): Morfopoulou 2023 (2022 outbreak): how often was AAV2 found in control children with adenovirus, even if profoundly immunosuppressed?
+- Extra question · Ribavirin for chronic HEV (Kamar 2014): Kamar 2014 (ribavirin for chronic HEV): how many recurred after stopping, and did re-treatment help?
 
 ## 2026-12-03
 
