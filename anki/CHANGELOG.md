@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 139 extra questions, ~595 cards.
+Current build: 198 studies, 145 extra questions, ~601 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-05
+
+- Extra question · New Wilson Index / revised King's score (Dhawan 2005): Dhawan 2005 (New Wilson Index): main limitation?
+- Extra question · CHELATE (trientine tetrahydrochloride vs penicillamine): CHELATE: which thresholds defined 'stable' Wilson disease before randomization?
+- Extra question · Zinc vs chelators — long-term (Weiss 2011): Weiss 2011 (288 Wilson patients): median age at onset, and share with hepatic vs neuropsychiatric symptoms?
+- Extra question · DILIN — 899 patients (Chalasani 2015): DILIN (Chalasani 2015): which drug was over-represented as the cause in patients with pre-existing liver disease?
+- Extra question · AAV2 and the 2022 pediatric hepatitis outbreak (Ho 2023): Ho 2023 (2022 outbreak): which immune mechanism did the HLA finding suggest, and what did liver biopsies show?
+- Extra question · Incomplete work-up in 'indeterminate' PALF (Narkewicz 2009): PALF Study Group (Narkewicz 2009): how was pediatric acute liver failure defined?
 
 ## 2026-12-04
 
