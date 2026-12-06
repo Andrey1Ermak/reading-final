@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 145 extra questions, ~601 cards.
+Current build: 198 studies, 151 extra questions, ~607 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-06
+
+- Extra question · NAC in non-acetaminophen ALF — adults (Lee 2009): Lee 2009 (NAC in non-acetaminophen ALF): transplant rate, and the only adverse effect more frequent with NAC?
+- Extra question · Hepatic copper in Wilson diagnosis (Ferenci 2005): Ferenci 2005: among 114 Wilson biopsies, how many had liver copper below 50 µg/g?
+- Extra question · Neurological worsening on penicillamine (Kalita 2014): Kalita 2014: in patients who worsened on penicillamine, what happened after it was stopped?
+- Extra question · Bis-choline tetrathiomolybdate phase 2 (Weiss 2017): Weiss 2017 (WTX101): who was eligible, what was the starting dose, and when was the primary endpoint?
+- Extra question · Exchange transfusion + IVIG for NH/GALD (Rand 2009): Rand 2009 (ET/IVIG for neonatal hemochromatosis): how many of the 16 died, and when were survivors discharged?
+- Extra question · HLA-B*57:01 and flucloxacillin DILI (Daly 2009): Daly 2009 (flucloxacillin DILI GWAS): which second locus reached genome-wide significance in HLA-B*57:01 carriers?
 
 ## 2026-12-05
 
