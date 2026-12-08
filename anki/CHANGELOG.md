@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 151 extra questions, ~607 cards.
+Current build: 198 studies, 157 extra questions, ~613 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-08
+
+- Extra question · CHELATE (trientine tetrahydrochloride vs penicillamine): CHELATE: mean NCC difference (penicillamine − TETA4) at 24 weeks, and the non-inferiority margin?
+- Extra question · Pediatric DILI update (DiPaola 2019): DiPaola 2019 (pediatric DILIN): median age, and median duration of suspect-drug use before DILI onset?
+- Extra question · Bicêtre — high-risk varices & primary prophylaxis (Duché 2017): Duché 2017 (Bicêtre): 10-year overall survival after primary prophylaxis — non-cirrhotic vs cirrhotic causes?
+- Extra question · Endoscopic primary prophylaxis in children (Ackermann 2022): Ackermann 2022 (endoscopic primary prophylaxis): who received sclerotherapy rather than banding, and how many had cirrhosis?
+- Extra question · Diagnosing Wilson ALF: ALP/bilirubin & AST/ALT (Korman 2008): Korman 2008 (Wilson ALF): how well did serum ceruloplasmin <20 mg/dL identify Wilson disease in acute liver failure?
+- Extra question · Wilson diagnosis in children with mild disease (Nicastro 2010): Nicastro 2010 (mild pediatric Wilson): sensitivity and specificity of ceruloplasmin <20 mg/dL?
 
 ## 2026-12-06
 
