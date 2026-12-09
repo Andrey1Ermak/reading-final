@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 157 extra questions, ~613 cards.
+Current build: 198 studies, 163 extra questions, ~619 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-09
+
+- Extra question · New Wilson Index / revised King's score (Dhawan 2005): Dhawan 2005 (New Wilson Index): how did the index perform in the 14 prospectively recruited children?
+- Extra question · Zinc vs chelators — long-term (Weiss 2011): Weiss 2011 (Wilson, median follow-up 17.1 y): what mostly drove changes of treatment, and did it differ by drug class?
+- Extra question · Hepatic copper in Wilson diagnosis (Ferenci 2005): Ferenci 2005: a Wilson biopsy shows no stainable copper — does that predict a low quantitative liver copper?
+- Extra question · Adult PSC risk models in children (Deneau 2020): Deneau 2020 (adult PSC models in children): which model classified children best, and which worst?
+- Extra question · norUDCA phase 2 in PSC (Fickert 2017): Fickert 2017 (norUDCA phase 2 in PSC): how many centers, treatment duration, and primary endpoint?
+- Extra question · Gestational IVIG to prevent recurrent GALD (Whitington 2008): Whitington 2008 (gestational IVIG for GALD): IVIG dose and timing, and who were the controls?
 
 ## 2026-12-08
 
