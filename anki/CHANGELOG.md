@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 163 extra questions, ~619 cards.
+Current build: 198 studies, 169 extra questions, ~625 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-10
+
+- Extra question · Diagnosing Wilson ALF: ALP/bilirubin & AST/ALT (Korman 2008): Korman 2008 (Wilson ALF): likelihood ratios of ALP:bilirubin below 4 and AST:ALT above 2.2 for fulminant Wilson disease?
+- Extra question · Wilson diagnosis in children with mild disease (Nicastro 2010): Nicastro 2010: an asymptomatic child with raised ALT and possible Wilson — will a penicillamine challenge help?
+- Extra question · Bis-choline tetrathiomolybdate phase 2 (Weiss 2017): Weiss 2017 (WTX101): how many completed 24 weeks, and how did the 71% treatment success break down?
+- Extra question · DILI GWAS beyond flucloxacillin (Nicoletti 2017): Nicoletti 2017 (DILI GWAS): which non-drug-specific risk variant was found, and did it validate?
+- Extra question · POLG variants and valproate hepatotoxicity (Stewart 2010): Stewart 2010: did valproate damage human cells through mtDNA depletion or a fatty-acid metabolism defect?
+- Extra question · Clinical prediction rule for varices in children (Gana 2011): Gana 2011 (varices in children): positive and negative likelihood ratios of the clinical prediction rule?
 
 ## 2026-12-09
 
