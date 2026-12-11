@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 169 extra questions, ~625 cards.
+Current build: 198 studies, 175 extra questions, ~631 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-11
+
+- Extra question · PELD score derivation (McDiarmid 2002): McDiarmid 2002 (PELD derivation): which candidate variable predicted neither endpoint, and which predicted death/ICU but not death alone?
+- Extra question · Pediatric frailty in liver disease (Lurz 2018): Lurz 2018 (pediatric frailty): which 5 Fried criteria were tested, and what is the maximum score?
+- Extra question · Neurological worsening on penicillamine (Kalita 2014): Kalita 2014: how was neurological deterioration defined, and did the asymptomatic siblings on zinc deteriorate?
+- Extra question · Chronic HEV in transplant recipients (Kamar 2008): Kamar 2008 (chronic HEV): which transplant recipients made up the 14 acute HEV cases?
+- Extra question · RECAM — revised causality tool (Hayashi 2022): Hayashi 2022 (RECAM vs RUCAM): sensitivity for the unlikely/excluded category, and which RUCAM criterion was dropped for lack of value?
+- Extra question · Japanese pediatric LT registry — 3347 children (Kasahara 2021): Kasahara 2021 (Japan, 3347 pediatric LTs): how many deceased-donor LTs, and what was their role?
 
 ## 2026-12-10
 
