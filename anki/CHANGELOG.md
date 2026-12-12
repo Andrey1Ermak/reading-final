@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 175 extra questions, ~631 cards.
+Current build: 198 studies, 181 extra questions, ~637 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-12
+
+- Extra question · King's pediatric AIH — 20 years (Gregorio 1997): Gregorio 1997 (King's pediatric AIH): how often did ANA/SMA-positive children carry HLA A1/B8/DR3/DR52a, vs controls?
+- Extra question · Budesonide in pediatric AIH (Woynarowski 2013): Woynarowski 2013 (pediatric AIH): proportion free of predefined steroid-specific side effects at 6 months, budesonide vs prednisone?
+- Extra question · Albumin in SBP (Sort 1999): Sort 1999 (albumin in SBP): did albumin improve infection resolution, and how did plasma renin activity differ?
+- Extra question · TONIC (vitamin E / metformin, children): TONIC: how was the primary outcome of sustained ALT reduction defined?
+- Extra question · CAMARO — MMF vs azathioprine induction (Snijders 2024): CAMARO: who was enrolled, and how many patients were in each arm?
+- Extra question · Meso-Rex bypass vs portosystemic shunt (Lautz 2013): Lautz 2013 (meso-Rex vs PSS): change in INR with each operation, and how long was median follow-up?
 
 ## 2026-12-11
 
