@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 181 extra questions, ~637 cards.
+Current build: 198 studies, 187 extra questions, ~643 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-13
+
+- Extra question · Pediatric PSC Consortium — 781 children (Deneau 2017): Pediatric PSC Consortium (781 children): did age, sex or AIH overlap change outcome, and which phenotypes had lower hazard?
+- Extra question · PALF Study Group — first 348 (Squires 2006): PALF Study Group (first 348 children): what were the primary outcome measures, and when were they assessed?
+- Extra question · King's College Criteria (O'Grady 1989): King's College Criteria: a 9-year-old with drug-reaction ALF, jaundiced 10 days before encephalopathy — how many static poor-prognosis features?
+- Extra question · IAIHG simplified AIH criteria (Hennes 2008): Hennes 2008 (simplified AIH criteria): which candidate variables were tested but left out of the final score, and how many centers built it?
+- Extra question · De novo AIH after liver transplant (Kerkar 1998): Kerkar 1998 (de novo AIH after pediatric LT): what treatment was given, and how fast was the response?
+- Extra question · Relapse after AIH treatment withdrawal (van Gerven 2013): van Gerven 2013 (AIH drug withdrawal): how were relapse and loss of remission defined?
 
 ## 2026-12-12
 
