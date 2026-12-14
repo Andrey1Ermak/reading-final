@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 187 extra questions, ~643 cards.
+Current build: 198 studies, 193 extra questions, ~649 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-14
+
+- Extra question · Autoimmune sclerosing cholangitis — ASC (Gregorio 2001): Gregorio 2001 (ASC vs AIH in children): how did the autoantibody profile differ — how many had LKM1?
+- Extra question · High-dose UDCA in PSC (Lindor 2009): Lindor 2009 (high-dose UDCA in PSC): serious adverse events, UDCA vs placebo?
+- Extra question · GGT as a surrogate in pediatric PSC (Deneau 2018): Deneau 2018 (pediatric PSC): 5-year event-free survival with >75% vs <25% GGT reduction over the first year?
+- Extra question · Natural history of varices in children (Ackermann 2026): Ackermann 2026 (varices in children): after high-risk varices are found on screening endoscopy, probability of spontaneous bleeding at 5 and 10 years?
+- Extra question · Type 1 vs type 2 pediatric NASH (Schwimmer 2005): Schwimmer 2005 (pediatric NASH subtypes): which children were more likely to have type 2 NASH?
+- Extra question · Pediatric NAFLD progression on standard care (Xanthakos 2020): Xanthakos 2020 (placebo arms of TONIC/CyNCh): what share had definite NASH at enrollment?
 
 ## 2026-12-13
 
