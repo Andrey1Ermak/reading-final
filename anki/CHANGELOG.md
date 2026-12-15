@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 193 extra questions, ~649 cards.
+Current build: 198 studies, 199 extra questions, ~655 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-15
+
+- Extra question · Autoimmune sclerosing cholangitis — ASC (Gregorio 2001): Gregorio 2001: a child with AIH + ulcerative colitis has no cholangiopathy at diagnosis — can sclerosing cholangitis still appear later?
+- Extra question · Budesonide in pediatric AIH (Woynarowski 2013): Woynarowski 2013 (pediatric AIH): what did the composite primary endpoint require, and how many met it on budesonide vs prednisone?
+- Extra question · Early (pre-emptive) TIPS (García-Pagán 2010, adults): Early TIPS trial (García-Pagán 2010): how did patients in the drugs + banding arm do when they needed rescue TIPS?
+- Extra question · CONFIRM (terlipressin for HRS-1): CONFIRM: HRS reversal in patients with systemic inflammatory response syndrome, terlipressin vs placebo?
+- Extra question · CAMARO — MMF vs azathioprine induction (Snijders 2024): CAMARO: discontinuation because of adverse events, MMF vs azathioprine?
+- Extra question · ATTIRE (targeted albumin in hospitalized cirrhosis): ATTIRE: median total albumin given per patient, targeted arm vs standard care?
 
 ## 2026-12-14
 
