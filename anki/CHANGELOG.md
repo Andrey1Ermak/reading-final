@@ -1,7 +1,16 @@
 # Deck changelog
 
-Current build: 198 studies, 199 extra questions, ~655 cards.
+Current build: 198 studies, 205 extra questions, ~661 cards.
 Each day's additions are tagged `added::YYYY-MM-DD` in Anki.
+
+## 2026-12-16
+
+- Extra question · King's pediatric AIH — 20 years (Gregorio 1997): Gregorio 1997 (King's pediatric AIH): what happened to the 6 children with fulminant hepatitis?
+- Extra question · Budesonide vs prednisone in AIH (Manns 2010, adults): Manns 2010 (AIH, adults): proportion free of steroid-specific side effects at 6 months, budesonide vs prednisone?
+- Extra question · PREDESCI (beta-blockers, adults): PREDESCI: which decompensation event explained the benefit of beta-blockers?
+- Extra question · Rifaximin for HE prevention (Bass 2010): Bass 2010 (rifaximin for HE prevention): hospitalization involving HE over 6 months, rifaximin vs placebo?
+- Extra question · Primary SBP prophylaxis with norfloxacin (Fernández 2007): Fernández 2007 (primary SBP prophylaxis): 3-month and 1-year survival, norfloxacin vs placebo?
+- Extra question · SERPINA1 Z allele as a CF liver modifier (Bartlett 2009): Bartlett 2009 (modifiers of CF liver disease): which of the two initial genetic associations held up in the replication cohort?
 
 ## 2026-12-15
 
