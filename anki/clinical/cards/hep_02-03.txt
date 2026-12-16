@@ -1,0 +1,9 @@
+# lesson: Algorithm for the cholestatic infant
+001 | A | 2026-12-16 | Cholestatic infant, first visit: which treatable diseases do you exclude TODAY? | <b>Sepsis/UTI, galactosaemia, hypothyroidism, hypopituitarism, coagulopathy</b> | These run on a clock of hours; atresia on a clock of days.
+002 | A | 2026-12-16 | Day-one tests in infant cholestasis? | <b>Glucose, INR, urine culture, urine reducing substances/GALT, TSH + free T4, cortisol, newborn screen, ultrasound</b> |
+003 | T | 2026-12-16 | Prolonged INR in a cholestatic infant: first action, and how is it also a test? | <b>Parenteral vitamin K, then recheck</b> | No correction points to GALD, metabolic disease or sepsis.
+004 | X | 2026-12-16 | Should you finish the work-up before calling hepatology? | <b>No – call at direct ≥1 mg/dL</b> | A normal ultrasound may falsely reassure and cost days.
+005 | A | 2026-12-16 | Acholic stools, no gallbladder on ultrasound, 5 weeks old. HIDA? | <b>Skip it – hepatology and surgery now</b> |
+006 | X | 2026-12-16 | Newborn thyroid screen is normal. What does a TSH-based screen miss? | <b>Central hypothyroidism</b> | Send free T4 with TSH.
+007 | X | 2026-12-16 | Cholestatic infant, equivocal early biopsy, stools still pale. Repeat the biopsy? | <b>Go to cholangiogram</b> | Time matters more than another core.
+008 | D | 2026-12-16 | 4-week-old, INR 4 not correcting after vitamin K: leading causes? | <b>GALD, tyrosinaemia, galactosaemia, HSV, HLH, mitochondrial</b> | Transplant centre now.

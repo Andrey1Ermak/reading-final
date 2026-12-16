@@ -1,0 +1,7 @@
+# lesson: Dubin–Johnson, Rotor and mimics
+001 | D | 2026-12-16 | Conjugated jaundice, normal bile acids, no itch, normal enzymes in a teen? | <b>Dubin–Johnson or Rotor</b> | A transport disorder, not cholestasis. No treatment.
+002 | D | 2026-12-16 | Dubin–Johnson vs Rotor: urine coproporphyrin? | <b>DJS: normal total, isomer I >80%. Rotor: total raised 2–5×, isomer I <65–70%</b> | Genes: ABCC2 vs SLCO1B1 + SLCO1B3.
+003 | X | 2026-12-16 | Dubin–Johnson: what makes jaundice worse? | <b>Oestrogen pill, pregnancy, illness</b> |
+004 | X | 2026-12-16 | Neonate, liver biopsy without black pigment: Dubin–Johnson excluded? | <b>No – pigment often absent in neonates</b> | MRP2 stain or ABCC2 sequencing.
+005 | D | 2026-12-16 | Muscular 17-year-old, bilirubin 30 mg/dL, GGT near normal, severe itch: cause to ask about, and test not to miss? | <b>Anabolic steroids; creatinine</b> | Kidney injury in ~40%. Ask without parents in the room. Resolves in ~3 months.
+006 | X | 2026-12-16 | Rotor syndrome and a statin: issue? | <b>High myopathy risk (no OATP1B1/1B3)</b> |

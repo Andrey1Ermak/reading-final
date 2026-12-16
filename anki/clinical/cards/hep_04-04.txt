@@ -1,0 +1,7 @@
+# lesson: Alagille heart
+001 | X | 2026-12-16 | Alagille, tricuspid jet 4.2 m/s: pulmonary hypertension? | <b>Usually not – RV pressure is high because of branch PA stenosis</b> | Image the branches; echo misses distal stenoses.
+002 | D | 2026-12-16 | Alagille transplant candidate: when is a cardiac catheter needed? | <b>RV pressure >½ systemic, significant gradient or complex anatomy</b> |
+003 | D | 2026-12-16 | What does dobutamine stress test before transplant in Alagille? | <b>Right-heart reserve: cardiac output rise >40% = adequate</b> | Resting RV pressure alone is a poor veto.
+004 | A | 2026-12-16 | Fixable PA stenosis in a transplant candidate: before or after transplant? | <b>Before</b> | Reperfusion stresses the right ventricle most.
+005 | P | 2026-12-16 | When do most Alagille transplant deaths occur? | <b>First 30 days</b> | Heart, vessels and kidney – hence the pre-transplant work-up.
+006 | P | 2026-12-16 | Which feature drives early mortality in Alagille? | <b>Intracardiac disease</b> | Cuts 20-year survival to about 40%.

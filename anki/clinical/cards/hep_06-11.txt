@@ -1,0 +1,7 @@
+# lesson: Transplantation for A1AT deficiency
+001 | D | 2026-12-16 | Indication for transplant in PiZZ? | <b>Liver failure or portal hypertension complications – never genotype or cirrhosis alone</b> |
+002 | P | 2026-12-16 | Does transplant correct the A1AT level? | <b>Yes – donor liver makes normal protein</b> | Survival ~90% at 5 years.
+003 | D | 2026-12-16 | PiZZ candidate: which extra organ to check before transplant? | <b>Kidney: urinalysis, protein, BP, true GFR</b> | Associated glomerulonephritis; hypertension after transplant.
+004 | A | 2026-12-16 | Can an MZ parent donate to a PiZZ child? | <b>Only if no better donor and no liver injury on work-up</b> | Never a ZZ donor. Test aunts and uncles early.
+005 | X | 2026-12-16 | Type donors by serum A1AT level? | <b>No – genotype</b> |
+006 | D | 2026-12-16 | Strongest lab predictor of transplant or death in PiZZ children? | <b>Falling albumin</b> | INR after vitamin K and direct bilirubin follow.

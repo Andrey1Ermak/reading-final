@@ -1,0 +1,7 @@
+# lesson: Neonatal cholestasis in PiZZ
+001 | P | 2026-12-16 | What share of PiZZ infants have prolonged cholestatic jaundice? How many reach end-stage disease in childhood? | <b>~12%; ~2–3%</b> | Use these, not referral-centre numbers, with parents.
+002 | X | 2026-12-16 | PiZZ infant with acholic stools, HIDA non-excreting. Stop at the genotype? | <b>No – cholangiogram; Z does not exclude atresia</b> |
+003 | A | 2026-12-16 | First thing to check and give in a cholestatic PiZZ infant? | <b>INR; parenteral vitamin K</b> | An intracranial bleed can precede visible jaundice.
+004 | P | 2026-12-16 | What predicts progression in a PiZZ infant? | <b>Persistence: jaundice >6 months, high AST/GGT through year 1, splenomegaly</b> | Not early jaundice alone.
+005 | A | 2026-12-16 | PiZZ, 8 months, still jaundiced, spleen 2 cm, platelets 140. Next? | <b>Transplant-centre referral, Doppler, elastography</b> |
+006 | X | 2026-12-16 | PiZZ 3-year-old with compensated cirrhosis: list for transplant? | <b>No – surveillance; can be stable for years</b> | List for function and portal hypertension, not histology.

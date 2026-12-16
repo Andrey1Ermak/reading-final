@@ -1,0 +1,8 @@
+# lesson: Newer PFIC genes
+001 | D | 2026-12-16 | Newborn: low GGT, INR 2 despite IV vitamin K, very high AFP, BSEP stain absent: gene? | <b>NR1H4 (FXR)</b> | Rapid failure: list early.
+002 | D | 2026-12-16 | Low-GGT cholestasis with HCC risk besides BSEP? | <b>TJP2</b> | Survey with ultrasound + AFP.
+003 | D | 2026-12-16 | Low-GGT cholestasis + severe infant diarrhoea, microvillus inclusion? | <b>MYO5B</b> |
+004 | D | 2026-12-16 | Recurrent low-GGT cholestasis + later hearing loss, responds to rifampicin? | <b>USP53</b> |
+005 | D | 2026-12-16 | High GGT, open ducts, early varices, ductal plate changes: genes? | <b>ZFYVE19, KIF12, DCDC2 (ciliopathies)</b> | Do a renal ultrasound.
+006 | X | 2026-12-16 | BSEP stain absent but ABCB11 normal: think of? | <b>FXR or MYO5B defect</b> |
+007 | X | 2026-12-16 | PFIC panel negative in 2017: closed? | <b>No – newer genes were not on it; re-analyse or exome</b> |

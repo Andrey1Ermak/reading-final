@@ -1,0 +1,4 @@
+# lesson: Block 4 synthesis
+001 | A | 2026-12-16 | Cholestatic infant with a murmur: what must happen before theatre? | <b>Echo, spine film, slit lamp, JAG1/NOTCH2 with copy number</b> |
+002 | A | 2026-12-16 | 3-year-old with Alagille, ItchRO 3.1 on rifampicin, cholestyramine at breakfast. Next? | <b>IBAT inhibitor now; resin ≥4 h apart or stopped</b> | Review at 3 months.
+003 | A | 2026-12-16 | Which 4 organs outside liver and heart must an adult Alagille clinic own? | <b>Brain vessels, kidneys, bones, cognition</b> | Plus HCC surveillance and preconception care.

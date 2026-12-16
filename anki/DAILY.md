@@ -1,3 +1,5 @@
+> **Retired 2026-12-16.** This deck no longer grows. The nightly task follows `clinical/DAILY.md`.
+
 # Daily deck growth — procedure for the scheduled task
 
 Deck: **Pediatric Hepatology — Landmark Studies** (`anki/Pediatric_Hepatology_Landmark_Studies.apkg`).

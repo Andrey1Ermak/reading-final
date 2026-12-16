@@ -1,0 +1,11 @@
+# lesson: Elastography
+001 | D | 2026-12-16 | Normal liver stiffness (VCTE) in a child? | <b>Below ~5.5 kPa</b> |
+002 | D | 2026-12-16 | Three non-fibrotic causes of stiffness >15 kPa? | <b>Inflammation, extrahepatic cholestasis, venous congestion</b> | Plus recent food, infiltration, sedation.
+003 | X | 2026-12-16 | AIH at onset, ALT 800, VCTE 19 kPa: "cirrhosis"? | <b>Cannot be called</b> | Repeat once ALT <2× ULN; biopsy gives today's stage.
+004 | D | 2026-12-16 | Rule-out and rule-in values in children (WFUMB)? In whom do they not apply? | <b>≤5 kPa rules out, ≥15 kPa rules in; not BA, CF, Fontan</b> |
+005 | A | 2026-12-16 | Fontan teenager: how do you read stiffness? | <b>Trend from own baseline on the same machine</b> | Congestion raises it regardless of fibrosis.
+006 | D | 2026-12-16 | After Kasai: which stiffness best predicts varices? | <b>Spleen stiffness</b> | Better than liver stiffness; >28 kPa should prompt endoscopy.
+007 | D | 2026-12-16 | How should VCTE be used in paediatric MASLD? | <b>As a rule-out test (<5.5 kPa)</b> | High NPV (~90%), poor PPV (~40%).
+008 | X | 2026-12-16 | Can you compare MRE kPa with FibroScan kPa? | <b>No – different scales</b> | MRE reads about one-third.
+009 | D | 2026-12-16 | VCTE validity criteria? | <b>≥10 valid shots, IQR/median ≤30%</b> | Probe by thorax: S1 <45, S2 45–75, M >75 cm.
+010 | X | 2026-12-16 | Can CAP grade steatosis in a child? | <b>No – separates fat from no fat only</b> |

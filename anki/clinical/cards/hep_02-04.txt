@@ -1,0 +1,11 @@
+# lesson: Infectious causes
+001 | T | 2026-12-16 | Neonate with liver failure or sepsis + very high ALT: which drug before any result? | <b>IV aciclovir 20 mg/kg every 8 h</b> | Blood and CSF HSV PCR plus surface swabs. Vesicles are often absent.
+002 | T | 2026-12-16 | Neonatal HSV: duration for disseminated/CNS vs skin-eye-mouth disease? | <b>21 days vs 14 days</b> | Then 6 months of oral suppression.
+003 | X | 2026-12-16 | Neonate with ALT 2,400, INR 3.5, no rash, mother denies herpes. HSV excluded? | <b>No</b> | Most mothers have no known lesion.
+004 | A | 2026-12-16 | E. coli UTI or sepsis in a jaundiced neonate: what else do you do? | <b>Stop lactose, send GALT</b> | Galactosaemia until excluded.
+005 | D | 2026-12-16 | Congenital CMV: by what age must the positive sample be taken? | <b>Within 21 days of life</b> | Later: PCR on the stored newborn blood spot.
+006 | T | 2026-12-16 | Congenital CMV: whom do you treat, with what, how long? | <b>Moderate–severe disease; valganciclovir 16 mg/kg BID for 6 months</b> | Start in the first month. Isolated mild ALT rise is not an indication.
+007 | D | 2026-12-16 | Main toxicity to monitor on valganciclovir? | <b>Neutropenia</b> |
+008 | X | 2026-12-16 | Pale stools, GGT high, urine CMV PCR positive. Does CMV explain it? | <b>No – complete the atresia work-up on schedule</b> | CMV-positive atresia clears jaundice less often.
+009 | T | 2026-12-16 | Cholestatic infant with congenital syphilis: treatment? | <b>IV aqueous penicillin G 50,000 U/kg for 10 days</b> | Every 12 h in week 1, then every 8 h. Miss >1 day = restart.
+010 | P | 2026-12-16 | Mortality in viral neonatal liver failure? | <b>About 2 in 3</b> | Transplant is rarely possible (viraemia, multiorgan disease).

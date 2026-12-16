@@ -1,0 +1,7 @@
+# lesson: Prognosis after the Kasai
+001 | P | 2026-12-16 | Bilirubin <2 vs ≥2 mg/dL by 3 months: 2-year transplant-free survival? | <b>86% vs 20%</b> | The number to write in each letter.
+002 | A | 2026-12-16 | Bilirubin >6 mg/dL at 3 months after Kasai? | <b>Refer for transplant now</b> | From 2 mg/dL: start planning.
+003 | P | 2026-12-16 | Native-liver survival at 20–30 years after a Kasai? | <b>~22% (France) to ~41–49% (Japan)</b> | About half keep their liver to age 5.
+004 | X | 2026-12-16 | Bilirubin normal at age 6: cured? | <b>No – >98% have chronic liver disease</b> | Follow for life: platelets, spleen, lungs, cancer.
+005 | A | 2026-12-16 | Age 7, normal bilirubin, platelets 90. Next? | <b>Portal hypertension work-up</b> |
+006 | D | 2026-12-16 | Anicteric at 3 months but albumin 31 g/L. Meaning? | <b>Higher risk despite clearance</b> | Closer follow-up, stiffness.

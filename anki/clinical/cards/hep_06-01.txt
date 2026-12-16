@@ -1,0 +1,6 @@
+# lesson: Alpha-1 antitrypsin biology
+001 | M | 2026-12-16 | A1AT deficiency: mechanism of liver disease vs lung disease? | <b>Liver: toxic gain of function (retained Z polymer). Lung: loss of function</b> | Most errors come from applying the logic of one organ to the other.
+002 | D | 2026-12-16 | Null SERPINA1 alleles: risk to lung and liver? | <b>Severe emphysema, NO liver disease</b> | No protein, no polymer.
+003 | X | 2026-12-16 | A1AT level is normal in a sick infant. Deficiency excluded? | <b>No – it is an acute-phase reactant</b> | Send genotype/phenotype, plus CRP.
+004 | X | 2026-12-16 | Augmentation infusions to protect the liver in PiZZ? | <b>Useless for the liver</b> | They treat the adult emphysematous lung only.
+005 | D | 2026-12-16 | PiZZ: serum level as % of normal? | <b>~10–15%</b> |

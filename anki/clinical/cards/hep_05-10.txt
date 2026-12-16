@@ -1,0 +1,7 @@
+# lesson: Transplant in PFIC
+001 | P | 2026-12-16 | After transplant: which PFIC recurs by antibody, and which by the gut? | <b>BSEP3: anti-BSEP antibody; FIC1: diarrhoea and steatosis</b> |
+002 | X | 2026-12-16 | Low-GGT cholestasis in a BSEP recipient: call it rejection? | <b>No – rejection raises GGT; send anti-BSEP antibodies</b> |
+003 | X | 2026-12-16 | Re-transplant during active anti-BSEP disease? | <b>Avoid – recurs; lower the titre first</b> |
+004 | T | 2026-12-16 | Remission of anti-BSEP disease: stop rituximab? | <b>No – maintain B-cell control; most relapse without it</b> |
+005 | A | 2026-12-16 | Mother is an ABCB4 carrier and donates to her child with PFIC3: allowed? | <b>Yes, with long-term UDCA for the recipient</b> |
+006 | A | 2026-12-16 | Explant in BSEP or TJP2 deficiency: what must you read? | <b>Presence of HCC</b> | It changes surveillance.

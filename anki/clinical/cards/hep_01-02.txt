@@ -1,0 +1,13 @@
+# lesson: Bilirubin
+001 | D | 2026-12-16 | Direct vs conjugated bilirubin: abnormal thresholds in a newborn (AAP 2022)? | <b>Direct >1.0 mg/dL; conjugated >0.3 mg/dL</b> | Know which assay your lab runs; the two are not interchangeable.
+002 | X | 2026-12-16 | Why is "direct >20% of total" a dangerous rule? | <b>~80% of newborns with biliary atresia have a ratio ≤0.2</b> | A large unconjugated total hides the direct fraction. Read the absolute value, never divide.
+003 | X | 2026-12-16 | Newborn: direct 1.4, total 12 mg/dL. Reassure? | <b>No – biliary atresia until proved otherwise</b> | Ratio is only 0.12, but the direct value is pathological.
+004 | D | 2026-12-16 | What is delta bilirubin, and why does it matter? | <b>Conjugated bilirubin covalently bound to albumin; half-life ~3 weeks</b> | Jaundice outlasts recovery, after bilirubin has cleared from the urine.
+005 | X | 2026-12-16 | Haemolysed sample: what happens to measured direct bilirubin? | <b>It falls – can hide cholestasis</b> | Redraw rather than reassure.
+006 | A | 2026-12-16 | When should a jaundiced infant have a fractionated bilirubin (AAP 2022)? | <b>Formula-fed: 2 weeks. Breastfed: 3–4 weeks</b> | Earlier if stools are pale or urine is dark.
+007 | D | 2026-12-16 | Gilbert: typical bilirubin, and what triggers a rise? | <b>~2–4 mg/dL; fasting, fever, exercise, illness</b> | Repeat when well. No treatment; stop testing.
+008 | D | 2026-12-16 | Crigler–Najjar I vs II: the classic drug test? | <b>Phenobarbital: bilirubin falls >30% in type II, no response in type I</b> | Type II has residual inducible UGT1A1.
+009 | T | 2026-12-16 | Crigler–Najjar I: treatment now and definitive cure? | <b>Phototherapy from day 1 (~9–10 h/day); liver transplant cures</b> | Delay of light beyond day 13 raises brain-injury risk 3.5×.
+010 | D | 2026-12-16 | Crigler–Najjar I: which bilirubin:albumin molar ratio predicts brain injury? | <b>≥1.0 (or total ≥30 mg/dL)</b> | Check albumin with every bilirubin; avoid displacing drugs.
+011 | P | 2026-12-16 | When does phototherapy tend to fail in Crigler–Najjar I? | <b>Adolescence</b> | Body mass outgrows skin surface. Plan transplant before that.
+012 | T | 2026-12-16 | UGT1A1*28/*28 patient needs irinotecan: what do you do? | <b>Reduce the starting dose</b> | Atazanavir in the same genotype gives visible but harmless jaundice.

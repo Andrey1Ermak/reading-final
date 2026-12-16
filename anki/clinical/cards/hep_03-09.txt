@@ -1,0 +1,12 @@
+# lesson: Portal hypertension in biliary atresia
+001 | D | 2026-12-16 | Definite portal hypertension (ChiLDReN)? | <b>Spleen >2 cm below the costal margin + platelets <150, or any PHT complication</b> |
+002 | D | 2026-12-16 | High-risk varices in children? | <b>Grade 3; or grade 2 + red signs; or gastric varices at the cardia</b> | Present in 96% of children who bled.
+003 | X | 2026-12-16 | 11-month-old after Kasai, spleen 3 cm, platelets 168. Varices unlikely? | <b>No – scope</b> | 62% of infants with high-risk varices had platelets ≥150.
+004 | P | 2026-12-16 | Risk of a first variceal bleed within 5 years of a Kasai? Death after it? | <b>~9%; ~2.5% within 6 weeks</b> | A bleed is a signal to reassess for transplant.
+005 | T | 2026-12-16 | Acute variceal bleed: transfusion threshold and target? | <b>Below Hb 7 g/dL; target 7–9</b> | Over-transfusion raises portal pressure.
+006 | T | 2026-12-16 | Octreotide dose in a child's variceal bleed? | <b>1 µg/kg bolus (max 50 µg), then 1–2 µg/kg/h for 2–5 days</b> |
+007 | T | 2026-12-16 | Variceal bleed: besides octreotide and transfusion, what two things? | <b>Third-generation cephalosporin 5–7 days; endoscopy within 24 h</b> | No routine plasma.
+008 | A | 2026-12-16 | After the first variceal bleed: long-term plan? | <b>Banding every 2–4 weeks to eradication + transplant assessment</b> | Screen for HPS/POPH.
+009 | A | 2026-12-16 | 8-kg infant, grade 3 varices with red signs, transplant not near? | <b>Sclerotherapy (band from ~10 kg)</b> |
+010 | X | 2026-12-16 | Teen with hypersplenism, platelets 60, no bleeding. Splenectomy? | <b>No</b> | Platelet count is a marker, not a target. Spleen guard for sport.
+011 | D | 2026-12-16 | Melaena after Kasai, upper endoscopy clean: source? | <b>Roux-loop varices</b> | Consider enteroscopy or CT angiography.

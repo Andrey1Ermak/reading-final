@@ -1,0 +1,9 @@
+# lesson: IBAT inhibitors in Alagille
+001 | M | 2026-12-16 | How do IBAT inhibitors work? | <b>Block ileal bile acid reuptake → faecal loss → smaller pool</b> | They need bile to reach the gut.
+002 | T | 2026-12-16 | Maralixibat dose in Alagille? Odevixibat? | <b>380 µg/kg once daily; 120 µg/kg once daily</b> |
+003 | A | 2026-12-16 | When to offer an IBAT inhibitor in Alagille itch (EASL 2024)? | <b>Early – as soon as available, not as last rung</b> |
+004 | D | 2026-12-16 | IBAT inhibitors: main side effects and monitoring? | <b>Diarrhoea, ALT rise, fat-soluble vitamin deficiency</b> | Liver tests often in the first 6–8 months; A, D, E, INR.
+005 | A | 2026-12-16 | Variceal bleed or ascites on an IBAT inhibitor? | <b>Stop it; transplant assessment</b> | Decompensation is a contraindication.
+006 | A | 2026-12-16 | ALT doubles on an IBAT inhibitor at month 3? | <b>Reduce or interrupt; restart at last tolerated dose; stop if it recurs</b> | Compare with the child's own baseline.
+007 | P | 2026-12-16 | Does an IBAT inhibitor save the liver in Alagille? | <b>Promising but unproven</b> | Better event-free survival vs matched historical controls only.
+008 | A | 2026-12-16 | No itch response to an IBAT inhibitor: what do you check before calling failure? | <b>Adherence, dose, resin timing, bile flow</b> | Then transplant meeting.

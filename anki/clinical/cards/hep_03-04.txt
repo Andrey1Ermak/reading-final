@@ -1,0 +1,7 @@
+# lesson: Timing of the Kasai
+001 | P | 2026-12-16 | Is there a "safe" age or a "futile" age for the Kasai? | <b>Neither – outcome falls continuously with age</b> | After 90 days ~1 in 5 still keep their liver long term.
+002 | A | 2026-12-16 | 10-week-old, atresia, no ascites, INR normal after vitamin K: Kasai or transplant? | <b>Kasai now</b> | Judge the liver, not the date.
+003 | A | 2026-12-16 | 16-week-old, atresia, ascites, INR 2 despite vitamin K: Kasai or transplant? | <b>Transplant assessment first</b> | A Kasai would only delay the graft.
+004 | X | 2026-12-16 | Total bilirubin is falling in a 3-week-old. Reassuring? | <b>Only if the direct fraction is normal</b> | Physiological fall hides a rising direct bilirubin.
+005 | X | 2026-12-16 | Parents say the stools are yellow. Enough? | <b>No – look yourself, use the card</b> | Pale stools can be intermittent and are often misread.
+006 | P | 2026-12-16 | Does centre volume matter for the Kasai? | <b>Yes – strongly</b> | UK: 61% vs 14% 5-year native liver in centres above vs below 5 cases/year. Transfer if it costs days, not weeks.

@@ -1,0 +1,11 @@
+# lesson: Citrin deficiency and bile acid synthesis defects
+001 | D | 2026-12-16 | East Asian infant: cholestasis, raised galactose with normal GALT, high citrulline, very high AFP? | <b>Citrin deficiency (NICCD, SLC25A13)</b> |
+002 | T | 2026-12-16 | Citrin deficiency in infancy: treatment and prognosis? | <b>Lactose-free, MCT-enriched formula; almost all recover by 12 months</b> |
+003 | X | 2026-12-16 | Citrin deficiency with hyperammonaemia: what must you avoid? | <b>High-dose dextrose, glycerol, fructose</b> | Opposite of other urea cycle disorders: they need protein and fat, not sugar.
+004 | X | 2026-12-16 | Child with citrin deficiency refuses sweets and loves meat. Correct the diet? | <b>No – it is protective</b> | Protein 15–25%, fat 40–50%, carbohydrate 30–40%.
+005 | D | 2026-12-16 | Triad of a bile acid synthesis defect? | <b>Conjugated jaundice, normal GGT, no itch (low serum bile acids)</b> | PFIC has normal GGT but HIGH serum bile acids and itch.
+006 | D | 2026-12-16 | Commonest bile acid synthesis defect: enzyme and gene? | <b>3β-HSD deficiency, HSD3B7</b> |
+007 | A | 2026-12-16 | Test for bile acid synthesis defects, and its timing? | <b>Urine bile acid mass spectrometry BEFORE UDCA</b> | Already on UDCA: pause it first (sources say 5 to 7–10 days).
+008 | T | 2026-12-16 | Treatment of 3β-HSD deficiency, starting dose? | <b>Oral cholic acid 10–15 mg/kg/day</b> | Native liver survives for decades if started before cirrhosis.
+009 | D | 2026-12-16 | On cholic acid: diarrhoea, itch, rising GGT and ALT. Cause? | <b>Overdose – reduce the dose</b> |
+010 | X | 2026-12-16 | Δ4-3-oxo bile acids in urine of an infant in liver failure. Diagnostic of AKR1D1 deficiency? | <b>No – can be secondary</b> | Repeat after recovery and sequence AKR1D1.

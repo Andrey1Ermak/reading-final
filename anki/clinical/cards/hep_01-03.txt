@@ -1,0 +1,14 @@
+# lesson: Synthetic function
+001 | D | 2026-12-16 | Which clotting factor falls first in liver failure, and what is its half-life? | <b>Factor VII, 4–6 h</b> | That is why INR moves within hours, albumin over weeks.
+002 | D | 2026-12-16 | Factor V normal, factor VII low: diagnosis? | <b>Vitamin K deficiency</b> | Factor V is not vitamin K dependent. Both low = hepatocellular failure.
+003 | D | 2026-12-16 | Factors V and VII low, factor VIII LOW: diagnosis? | <b>DIC</b> | In liver failure factor VIII is normal or high.
+004 | A | 2026-12-16 | Cholestatic child, INR 1.8. First step before calling it liver failure? | <b>Parenteral vitamin K, recheck INR next day</b> | Oral is unreliable without bile. Correction = malabsorption.
+005 | X | 2026-12-16 | Does a high INR in liver disease predict procedural bleeding? | <b>No</b> | Procoagulants and anticoagulants fall together (rebalanced haemostasis). INR is for prognosis.
+006 | T | 2026-12-16 | Should you give plasma to correct INR before a procedure in cirrhosis? | <b>No</b> | It rarely corrects INR, does not raise thrombin generation meaningfully, adds volume, TACO and TRALI risk.
+007 | X | 2026-12-16 | Cirrhosis with INR 2: is the child "auto-anticoagulated"? | <b>No – can still clot (e.g. portal vein thrombosis)</b> | High factor VIII and VWF, low protein C, S and antithrombin.
+008 | D | 2026-12-16 | Which routine coagulation test best tracks true bleeding risk in liver disease? | <b>Fibrinogen</b> | Replace for active bleeding, not for a number.
+009 | D | 2026-12-16 | Late vitamin K deficiency bleeding: peak age and typical site? | <b>3–8 weeks, intracranial</b> | It is often the first sign of biliary atresia or A1AT deficiency.
+010 | A | 2026-12-16 | Breastfed 5-week-old with intracranial bleed and prolonged INR. After IV vitamin K, what must you send? | <b>Fractionated bilirubin</b> | Late VKDB = missed cholestasis until proved otherwise.
+011 | X | 2026-12-16 | Can you trust birth vitamin K prophylaxis in a cholestatic infant? | <b>No, above all not oral regimens</b> | Give parenteral vitamin K on suspicion.
+012 | D | 2026-12-16 | INR normal: is vitamin K deficiency excluded? Better marker? | <b>No; PIVKA-II</b> | PIVKA-II stays high for days even after vitamin K is given.
+013 | D | 2026-12-16 | Two things that tip a stable cirrhotic into bleeding? | <b>Infection and renal failure</b> | Endogenous heparinoids and platelet dysfunction. Treat these, not the INR.

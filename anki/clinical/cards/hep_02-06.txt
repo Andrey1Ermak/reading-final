@@ -1,0 +1,15 @@
+# lesson: Galactosaemia, tyrosinaemia, HFI
+001 | D | 2026-12-16 | Breastfed neonate, week 1: vomiting, jaundice, bleeding, E. coli sepsis, cataract? | <b>Classic galactosaemia</b> | Stop lactose on suspicion.
+002 | D | 2026-12-16 | Confirmatory test for galactosaemia, and what ruins it? | <b>Red-cell GALT activity; prior transfusion gives false normal</b> | After transfusion: GALT genotype or urine galactitol.
+003 | X | 2026-12-16 | Urine reducing substances are negative. Galactosaemia excluded? | <b>No – negative if the infant is not taking lactose</b> |
+004 | T | 2026-12-16 | Which feeds are safe while galactosaemia is tested? | <b>Soy, casein hydrolysate or elemental formula</b> | Choose also sucrose-free in case it is HFI. Breast milk is contraindicated.
+005 | P | 2026-12-16 | Galactosaemia on strict diet: which late complications still occur? | <b>Ovarian insufficiency (>80% of girls), speech and cognitive problems</b> | Counsel early; diet does not prevent them.
+006 | A | 2026-12-16 | Duarte galactosaemia variant: diet? | <b>No treatment</b> |
+007 | D | 2026-12-16 | Infant with INR out of proportion to bilirubin, very high AFP, rickets. Diagnosis and test? | <b>Tyrosinaemia type 1; succinylacetone</b> | Tyrosine level is neither sensitive nor specific.
+008 | T | 2026-12-16 | Tyrosinaemia type 1: drug, dose, and diet? | <b>Nitisinone 1 mg/kg/day (2 in liver failure) + low tyrosine/phenylalanine diet</b> | Started before 1 month: no transplants in the Quebec cohort.
+009 | D | 2026-12-16 | Tyrosinaemia on nitisinone: which marker signals HCC? | <b>AFP that plateaus or rises</b> | Image at once. Liver imaging every 3–6 months. Late start = high HCC risk.
+010 | D | 2026-12-16 | Tyrosinaemia: acute pain, hypertension, hyponatraemia, weakness? | <b>Porphyria-like neurological crisis</b> | Happens when nitisinone is missed.
+011 | A | 2026-12-16 | Tyrosinaemia on nitisinone: when do you think of transplant? | <b>No response after ~1 week (2–3 days if severe coagulopathy/encephalopathy), or suspected HCC</b> |
+012 | D | 2026-12-16 | 5-month-old: vomiting, hypoglycaemia, liver dysfunction after starting fruit? | <b>Hereditary fructose intolerance</b> | Cannot appear on exclusive breast milk.
+013 | D | 2026-12-16 | How do you confirm HFI, and what must you never do? | <b>ALDOB sequencing; never a fructose challenge</b> |
+014 | X | 2026-12-16 | Hidden fructose sources dangerous in HFI? | <b>Sucrose analgesia, sorbitol in IV/oral drugs, sucrose-based formula</b> |

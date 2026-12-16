@@ -1,0 +1,12 @@
+# lesson: Fibrosis and stains
+001 | D | 2026-12-16 | Congestive fibrosis (Fontan, Budd–Chiari): where does scar bridge? | <b>Central to central</b> | Biliary disease bridges portal to portal; hepatitic disease portal to central.
+002 | X | 2026-12-16 | Congenital hepatic fibrosis: why is it NOT cirrhosis? | <b>No regenerative nodules; normal synthetic function</b> | The problem is portal hypertension and cholangitis.
+003 | D | 2026-12-16 | Typical paediatric MASH pattern: which zone? | <b>Zone 1 (portal)</b> | Adult pattern is zone 3 perisinusoidal. Ask for NASH CRN stage 1c.
+004 | D | 2026-12-16 | PAS-diastase-positive globules: what disease, and from what age? | <b>A1AT deficiency (PiZZ); after ~12 weeks</b> | Absent globules in a young infant exclude nothing – send the phenotype.
+005 | X | 2026-12-16 | Rhodanine copper stain negative: is Wilson excluded? | <b>No – negative in most early Wilson</b> | Ask for quantitative copper on an unfixed core.
+006 | D | 2026-12-16 | Hepatic copper diagnostic of Wilson? What else raises it? | <b>>250 µg/g dry weight; chronic cholestasis</b> |
+007 | X | 2026-12-16 | Infant biopsy <4 months shows stainable copper and iron. Meaning? | <b>Normal for age</b> | Do not diagnose Wilson or haemochromatosis on it.
+008 | D | 2026-12-16 | GALD: where do you look for iron outside the liver, and how? | <b>Lip (buccal) biopsy or MRI of pancreas/heart</b> | Hepatic iron alone is non-specific; C5b-9 is sensitive, not specific.
+009 | X | 2026-12-16 | BSEP immunostain is normal: is PFIC2 excluded? | <b>No</b> | Some missense variants stain normally but do not transport.
+010 | P | 2026-12-16 | Can fibrosis regress after a successful Kasai? | <b>Yes – in about 40%</b> | Regression goes with much better native-liver survival.
+011 | X | 2026-12-16 | Can you compare an Ishak 4 with a METAVIR F4? | <b>No – different scales</b> | Ishak 6 = METAVIR F4. Never average or cross-compare systems.

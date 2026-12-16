@@ -1,0 +1,9 @@
+# lesson: Idiopathic neonatal hepatitis and GCH-AHA
+001 | D | 2026-12-16 | When may you use the label "idiopathic neonatal hepatitis"? | <b>Only after atresia, treatable causes and genetics are excluded</b> | It is provisional: revisit at each visit.
+002 | X | 2026-12-16 | Biopsy says "neonatal hepatitis", stools are pale. Next? | <b>Cholangiogram</b> | Pale stools overrule histology.
+003 | P | 2026-12-16 | Good vs bad prognosis in idiopathic neonatal hepatitis? | <b>Sporadic with pigmented stools: ~80% recover; familial or acholic: poor</b> |
+004 | A | 2026-12-16 | Second sibling with "idiopathic" neonatal hepatitis: how do you treat the label? | <b>As recessive genetic disease – trio exome</b> | Recurrence risk 1 in 4.
+005 | D | 2026-12-16 | 9-month-old: severe anaemia, DAT positive (IgG + C3), ALT 1,800. Diagnosis? | <b>Giant cell hepatitis with autoimmune haemolytic anaemia</b> | Age 1 month–2 years; anaemia often comes first.
+006 | T | 2026-12-16 | GCH-AHA: treatment? | <b>Steroid + azathioprine, early rituximab</b> | Rituximab 375 mg/m² weekly ×4. Monitor IgG.
+007 | X | 2026-12-16 | GCH-AHA with liver failure: is transplant curative? | <b>No – usually recurs in the graft</b> | Humoral, complement-mediated disease.
+008 | A | 2026-12-16 | Anaemic haemolysing toddler: which extra test must you always send? | <b>Liver enzymes</b> |

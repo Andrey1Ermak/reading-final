@@ -1,0 +1,5 @@
+# lesson: Block 1 synthesis
+001 | A | 2026-12-16 | 6-week-old: direct bilirubin 2.4, GGT 520, normal gallbladder, HIDA no excretion. Next step? | <b>Liver biopsy now, then cholangiogram</b> | Normal ultrasound excludes nothing; every day counts.
+002 | A | 2026-12-16 | Biopsy requested in a 7.5-kg infant, INR 1.9. First two questions? | <b>Did you give vitamin K? Will the stage change the plan?</b> | If the result will not change listing, do not biopsy.
+003 | X | 2026-12-16 | Biggest reason not to quote an adult elastography or FIB-4 cut-off to a parent? | <b>None is validated in children</b> | Use trends from the child's own baseline.
+004 | A | 2026-12-16 | Before ordering any liver test: which three questions? | <b>What is the question? What would change? What could fool the test?</b> |

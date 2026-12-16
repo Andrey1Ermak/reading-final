@@ -1,0 +1,8 @@
+# lesson: Nutrition in biliary atresia
+001 | P | 2026-12-16 | Which growth number at 6 months after Kasai predicts bad outcome? | <b>Weight z around −2</b> | −2.1 in transplant/death vs −1.2 with native liver.
+002 | A | 2026-12-16 | 3 months after Kasai, bilirubin 5, weight z −2.3. Two actions? | <b>Overnight NG feeds at 130–150% energy; transplant discussion</b> |
+003 | X | 2026-12-16 | NG tube in a child with oesophageal varices: allowed? | <b>Yes – fine-bore NG is safe</b> | Gastrostomy is what you avoid.
+004 | X | 2026-12-16 | Raise MCT share when growth fails? | <b>No – raise delivered energy</b> | More MCT has never been shown to improve growth.
+005 | A | 2026-12-16 | Infant admitted with cholangitis: nutritional order not to forget? | <b>Restart NG feeds as soon as stable; check glucose and vitamin K</b> |
+006 | X | 2026-12-16 | Protein restriction because ammonia is mildly raised? | <b>No – it speeds sarcopenia</b> |
+007 | T | 2026-12-16 | Sodium in a child with ascites? | <b>Restrict to ~1–2 mEq/kg/day</b> |

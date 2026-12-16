@@ -1,0 +1,18 @@
+# lesson: Liver tests
+001 | D | 2026-12-16 | Biological upper limit of normal for ALT in children: boys vs girls? | <b>~26 U/L boys, ~22 U/L girls</b> | Hospital limits (median 53) were built on populations that already contained fatty liver.
+002 | X | 2026-12-16 | Obese teen, ALT 45 U/L, lab flags it "normal". What do you think? | <b>Abnormal</b> – about twice the true upper limit | Hospital cut-offs miss more than half of children with MASLD, HBV or HCV.
+003 | D | 2026-12-16 | GGT 120 U/L: normal or abnormal at 3 weeks? At 3 years? | <b>Normal at 3 weeks; ~7.5× ULN at 3 years</b> | GGT falls about tenfold after the neonatal period. Always use age-specific limits.
+004 | D | 2026-12-16 | Cholestatic infant with normal GGT for age: what does it point to? | <b>PFIC1, PFIC2 or a bile acid synthesis defect</b> | "Normal GGT" is the finding, not a reassurance.
+005 | A | 2026-12-16 | Isolated high ALP in a child: first two tests? | <b>GGT, then vitamin D</b> | Normal GGT means bone or growth, not bile ducts.
+006 | D | 2026-12-16 | Well toddler, ALP >5× ULN, normal GGT, no bone or liver disease. Diagnosis? | <b>Transient hyperphosphatasaemia</b> | Age <5 y, often after an infection. Repeat: 80% normalise within 4 months.
+007 | A | 2026-12-16 | Boy with raised ALT and AST, normal GGT. Cheapest test not to miss? | <b>Creatine kinase</b> | Duchenne can give ALT >1,000. GLDH stays normal in muscle disease.
+008 | X | 2026-12-16 | How long can one hard weightlifting session keep ALT and AST raised? | <b>At least 7 days</b> | Ask about exercise and repeat after rest.
+009 | D | 2026-12-16 | ALP inappropriately LOW for age: three causes? | <b>Hypophosphatasia, zinc deficiency, Wilson acute liver failure</b> | Early tooth loss and bone deformity suggest hypophosphatasia.
+010 | X | 2026-12-16 | Acute liver failure: ALT is falling while INR and bilirubin rise. Meaning? | <b>Loss of hepatocyte mass, not recovery</b> | Never reassure on a falling ALT without the INR.
+011 | D | 2026-12-16 | Two bedside ratios that suggest Wilson acute liver failure? | <b>ALP:bilirubin <4 and AST:ALT >2.2</b> | In children a positive ratio supports Wilson; a negative one does NOT exclude it.
+012 | D | 2026-12-16 | AST vs ALT half-life: which falls first after a single insult? | <b>AST (~17 h) before ALT (~47 h)</b> | Read the panel as a time series.
+013 | D | 2026-12-16 | ALT:LDH ratio <1.5 in acute hepatitis points to what? | <b>Ischaemic or paracetamol injury</b> | Viral hepatitis gives a higher ratio.
+014 | A | 2026-12-16 | Well child, single raised ALT: when do you repeat? And if you suspect acute hepatitis? | <b>Within weeks to 3 months; acute concern: 24–48 h</b> | The second abnormal result starts the aetiology screen. Do not keep repeating.
+015 | A | 2026-12-16 | ESPGHAN 2026: ALT 30–80 vs ≥80 U/L in an obese child: what next? | <b>30–80: repeat in 2–6 months; ≥80: investigate now</b> | Any red flag: refer at once.
+016 | A | 2026-12-16 | Child with persistently raised ALT: core first-line aetiology panel? | <b>CK, GGT, HBV/HCV, tTG-IgA + total IgA, IgG + autoantibodies incl. LKM1, ceruloplasmin, A1AT, TSH</b> | Adult ACG panel leaves out CK, LKM and routine coeliac serology.
+017 | P | 2026-12-16 | ALT still high after 6 months in a child: what fraction has a genetic disorder? | <b>About 1 in 3</b> | Wilson and muscular dystrophy lead the list.

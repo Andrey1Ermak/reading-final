@@ -1,0 +1,5 @@
+# lesson: Lungs in A1AT deficiency
+001 | P | 2026-12-16 | Strongest protective measure for a PiZZ child's lungs? | <b>Never smoking, smoke-free home and car</b> | Includes vaping.
+002 | X | 2026-12-16 | PiZZ child with big spleen and SpO2 93%: lung emphysema? | <b>No – hepatopulmonary syndrome until proved otherwise</b> | Emphysema does not occur in childhood.
+003 | A | 2026-12-16 | Lung tests in a PiZZ patient before transition? | <b>Baseline spirometry with bronchodilator ± gas transfer</b> | No routine CT in children.
+004 | T | 2026-12-16 | Who gets A1AT augmentation? | <b>Non-smoking adults with A1AT emphysema</b> | Also severe panniculitis. No paediatric or liver indication.

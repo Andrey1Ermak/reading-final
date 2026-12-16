@@ -1,0 +1,6 @@
+# lesson: Alagille natural history
+001 | P | 2026-12-16 | Native-liver survival in Alagille at 10 and 18 years? | <b>54% and 40%</b> | Most transplants happen before age 5.
+002 | P | 2026-12-16 | Alagille, anicteric, bile acids 250 µmol/L: safe? | <b>No – >~100 µmol/L carries risk even without jaundice</b> |
+003 | P | 2026-12-16 | Alagille bilirubin at first birthday that marks clearance? | <b><2 mg/dL</b> |
+004 | A | 2026-12-16 | Infant median bilirubin 7 mg/dL at 6–12 months, severe itch: plan? | <b>IBAT inhibitor + transplant-centre review</b> | ~32% keep the liver to 18.
+005 | X | 2026-12-16 | Can the JAG1 variant type forecast liver outcome? | <b>No</b> |

@@ -1,0 +1,16 @@
+# lesson: Ultrasound and Doppler
+001 | A | 2026-12-16 | Ultrasound for infant cholestasis: preparation, and who must NOT fast? | <b>Fast ~4 h; not the hypoglycaemic/hypopituitary infant</b> | A fed, contracted gallbladder mimics atresia.
+002 | D | 2026-12-16 | Gallbladder "ghost triad" of biliary atresia? | <b>Length <1.9 cm, no smooth echogenic mucosa, irregular contour</b> |
+003 | D | 2026-12-16 | Triangular cord sign: cut-off, and how do you use it? | <b>>4 mm. Act on a positive, ignore a negative</b> | Specificity 97–100%, sensitivity only 23–85%.
+004 | X | 2026-12-16 | Normal ultrasound in an infant with pale stools. Atresia excluded? | <b>No (strong guideline statement)</b> | Go to biopsy or cholangiogram.
+005 | D | 2026-12-16 | Ultrasound signs of biliary atresia splenic malformation? | <b>Polysplenia, preduodenal portal vein, interrupted IVC, midline liver</b> | Get an echo and tell the surgeon.
+006 | D | 2026-12-16 | Doppler adjuncts that raise suspicion for atresia? | <b>Hepatic artery >1.5 mm; hepatic subcapsular flow</b> |
+007 | X | 2026-12-16 | Loss of triphasic hepatic vein flow: does it mean cirrhosis in a child? | <b>No – only 42% of healthy children are triphasic</b> | Adult rule; do not import it.
+008 | D | 2026-12-16 | Spleen length upper limit at 3 months and 4 years? | <b>6 cm; 9 cm</b> | Never apply the adult 13 cm limit.
+009 | D | 2026-12-16 | Portal vein before transplant in atresia: which findings predict thrombosis? | <b>Diameter ≤4 mm, hepatofugal flow</b> | Report both: the surgeon plans the reconstruction on them.
+010 | D | 2026-12-16 | Hepatofugal portal flow: effect on bleeding and encephalopathy? | <b>Fewer bleeds, more encephalopathy</b> | It is a sign of advanced disease.
+011 | P | 2026-12-16 | Atresia with hepatic artery resistive index ≥1.0: what do you do? | <b>Expedite transplant listing</b> |
+012 | D | 2026-12-16 | After transplant: tardus–parvus waveform means? | <b>Possible hepatic artery stenosis (RI <0.5, slow upstroke)</b> | It is a screen: confirm by CTA or angiography, especially with abnormal enzymes.
+013 | A | 2026-12-16 | How often do you Doppler a new paediatric graft? | <b>Daily in week 1, then whenever enzymes rise</b> | Hepatic artery thrombosis occurs in ~7%; about half lose the graft.
+014 | X | 2026-12-16 | Portal vein velocity 130 cm/s on day 1 vs at 1 year after transplant? | <b>Can be normal on day 1; abnormal at 1 year</b> | Use day-specific ranges.
+015 | A | 2026-12-16 | EHPVO on Doppler: what must the radiologist report next? | <b>Is the Rex recess (left portal vein) patent?</b> | Patent = meso-Rex bypass candidate.

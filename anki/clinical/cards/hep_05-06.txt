@@ -1,0 +1,8 @@
+# lesson: BRIC and cholestasis of pregnancy
+001 | D | 2026-12-16 | BRIC: typical attack labs and course? | <b>Low GGT, high bile acids, severe itch, normal between attacks</b> | Itch precedes jaundice by weeks.
+002 | D | 2026-12-16 | Common triggers of a BRIC attack? | <b>Infection, oestrogen pill, pregnancy, drugs</b> |
+003 | T | 2026-12-16 | BRIC attack: what do you give first? | <b>Vitamin K if INR is raised, then rifampicin</b> | Start rifampicin at first itch.
+004 | T | 2026-12-16 | BRIC attack refractory to rifampicin: two options? | <b>IBAT inhibitor (off-label), nasobiliary drainage</b> |
+005 | A | 2026-12-16 | Teen girl with BRIC asks for contraception? | <b>Non-oestrogen: IUD or progestin-only</b> | Rifampicin makes pills unreliable.
+006 | P | 2026-12-16 | Cholestasis of pregnancy: bile acid level of high stillbirth risk? | <b>≥100 µmol/L</b> | Delivery about 35–36 weeks at that level.
+007 | X | 2026-12-16 | "Benign" recurrent cholestasis: can you discharge? | <b>No – some convert to PFIC</b> | Re-stage after long attacks. BRIC2 carries gallstones.

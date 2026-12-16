@@ -1,0 +1,11 @@
+# lesson: Endoscopy and ERCP
+001 | D | 2026-12-16 | Biliary atresia: by what age do most first variceal bleeds occur? | <b>75% before 2.5 years</b> |
+002 | D | 2026-12-16 | EHPVO vs cirrhosis: how is a variceal bleed tolerated? | <b>EHPVO: usually well. Cirrhosis: may decompensate</b> | Liver function is normal in EHPVO.
+003 | A | 2026-12-16 | Child with EHPVO and large varices: definitive treatment? | <b>Meso-Rex bypass if anatomy allows</b> | Treat the portal vein, not only the varix.
+004 | T | 2026-12-16 | Primary prophylaxis of high-risk varices: child ≥10 kg vs smaller? | <b>Band ligation; sclerotherapy if too small</b> | The pharynx limits the banding scope, not the weight.
+005 | X | 2026-12-16 | Beta-blocker for primary prophylaxis in children: recommended? | <b>No – no paediatric RCT</b> | Infants depend on heart rate for cardiac output.
+006 | X | 2026-12-16 | Can a paediatric prediction rule cancel a screening endoscopy? | <b>No – NPV ~63%</b> | Use it to decide who goes first.
+007 | D | 2026-12-16 | Labs that predict variceal bleeding in biliary atresia? | <b>Albumin <3.5 g/dL, low platelets, high bilirubin</b> |
+008 | A | 2026-12-16 | Cholangitis after transplant with a Roux loop and dilated ducts: how do you treat the stricture? | <b>Percutaneous cholangiography and balloon dilatation</b> | ERCP usually cannot reach. Duct-to-duct anastomosis: ERCP.
+009 | A | 2026-12-16 | Common duct stone in an older child: sequence? | <b>MRCP, ERCP with sphincterotomy, then cholecystectomy</b> |
+010 | A | 2026-12-16 | Anaesthesia for ERCP or variceal bleeding endoscopy? | <b>General anaesthesia with intubation</b> | Protect the airway.

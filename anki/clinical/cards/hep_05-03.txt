@@ -1,0 +1,11 @@
+# lesson: BSEP deficiency (PFIC2)
+001 | D | 2026-12-16 | Infant: jaundice, itch, ALT 420, GGT 35, giant cell hepatitis: diagnosis? | <b>BSEP deficiency until proved otherwise</b> | Get AFP and ultrasound at diagnosis.
+002 | D | 2026-12-16 | BSEP1, 2, 3: what defines each? | <b>1: at least one E297G or D482G; 2: other missense; 3: two truncating alleles</b> | Class is set by the mildest allele.
+003 | P | 2026-12-16 | Median native-liver survival in BSEP1, 2, 3? | <b>~20, 7 and 3.5 years</b> |
+004 | P | 2026-12-16 | HCC risk by age 15 in BSEP1 vs BSEP3? | <b>4% vs 34%</b> | Tumours reported from 13 months of age.
+005 | A | 2026-12-16 | HCC surveillance in BSEP deficiency: test, start, interval? | <b>Ultrasound + AFP from diagnosis, every 3–6 months; every 3 months in BSEP3</b> | Continues even after a good response to diversion or drug.
+006 | T | 2026-12-16 | Itch in BSEP1/2: first and second choice? | <b>IBAT inhibitor, then surgical diversion</b> | BSEP3: neither works – rifampicin and early transplant.
+007 | P | 2026-12-16 | Bile acid level after diversion or IBAT that predicts long native-liver survival? | <b><102 µmol/L or a fall ≥75%</b> | Judge at 3–6 months.
+008 | D | 2026-12-16 | BSEP-transplanted child, years later: itch, jaundice, NORMAL GGT. Diagnosis? | <b>Antibody-induced BSEP deficiency</b> | Send anti-BSEP antibodies. Mostly after biallelic truncating variants.
+009 | T | 2026-12-16 | Antibody-induced BSEP deficiency: treatment? | <b>Raise immunosuppression + rituximab + plasmapheresis ± IVIG</b> | Give Pneumocystis prophylaxis.
+010 | X | 2026-12-16 | BSEP3 recipient doing well: wean immunosuppression? | <b>Avoid</b> | Reduction triggers anti-BSEP disease.

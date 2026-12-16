@@ -1,0 +1,9 @@
+# lesson: Transplantation in biliary atresia
+001 | A | 2026-12-16 | Triggers for transplant referral in biliary atresia? | <b>Failed Kasai, growth failure, recurrent cholangitis, PHT complications, HPS/POPH, synthetic failure, intractable itch</b> | Refer at the FIRST complication.
+002 | X | 2026-12-16 | INR and albumin normal in a child with failed Kasai: safe to wait? | <b>No – synthetic failure is late</b> |
+003 | X | 2026-12-16 | PELD is low but the child has recurrent cholangitis and z −2.5. What do you do? | <b>List and request an exception</b> | PELD misses cholangitis, itch and sarcopenia.
+004 | P | 2026-12-16 | Does a prior Kasai harm later transplant survival? | <b>No – more biliary complications and infection, same graft and patient survival</b> |
+005 | A | 2026-12-16 | Best graft option for a 6-kg infant with a willing parent? | <b>Living-donor left lateral segment</b> | Better long-term graft survival than split.
+006 | D | 2026-12-16 | Hepatic artery thrombosis in children: timing and consequence? | <b>Mostly first weeks (7% by 90 days); about half lose the graft</b> | Daily Doppler in week 1. Infants at highest risk.
+007 | A | 2026-12-16 | BASM child listed: what imaging before surgery? | <b>Venous mapping (CT/MR) and echo</b> | Preduodenal portal vein, absent IVC, small portal vein.
+008 | A | 2026-12-16 | Live vaccines before transplant: how early can you give MMR and varicella? | <b>From 6 months of age</b> | Not given routinely afterwards.

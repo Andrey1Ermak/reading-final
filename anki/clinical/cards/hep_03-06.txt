@@ -1,0 +1,7 @@
+# lesson: Adjuvant therapy after the Kasai
+001 | X | 2026-12-16 | Steroids after the Kasai as routine? | <b>No</b> | START: no gain in drainage or survival; serious events in the first 30 days doubled; slower growth.
+002 | A | 2026-12-16 | In whom could steroids be discussed after a Kasai? | <b>Isolated atresia, operated <70 days, good ductules, no infection or leak</b> | An option, not a standard.
+003 | X | 2026-12-16 | Day 2 after Kasai: ileus, bile-stained drain, steroids planned. Do what? | <b>Hold steroids</b> |
+004 | T | 2026-12-16 | UDCA after a successful Kasai: what does it do? | <b>Lowers ALT and GGT; no proven effect on survival</b> | 10–20 mg/kg/day.
+005 | X | 2026-12-16 | IVIG or IBAT inhibitor after the Kasai? | <b>No – trials negative</b> | Right adjuvant for a failing Kasai = transplant assessment.
+006 | A | 2026-12-16 | Infant on high-dose steroids after the Kasai: what about live vaccines? | <b>Defer them</b> |

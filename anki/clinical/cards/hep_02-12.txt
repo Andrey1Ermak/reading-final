@@ -1,0 +1,8 @@
+# lesson: Genetics in the infant
+001 | A | 2026-12-16 | Infant with possible atresia: when do you send genetics? | <b>Day 0–1, in parallel with the atresia pathway</b> | A result may cancel a Kasai but must never delay the cholangiogram.
+002 | P | 2026-12-16 | Alagille infant mistakenly given a Kasai: what happens? | <b>More transplant (47% vs 14%) and death (32% vs 3%)</b> | Look at heart, spine, eyes and face before the cholangiogram.
+003 | A | 2026-12-16 | Three quick bedside checks for Alagille before a cholangiogram? | <b>Echo, spine film, slit-lamp exam</b> |
+004 | X | 2026-12-16 | One heterozygous ABCB11 variant in a cholestatic infant with pale stools: cancel surgery? | <b>No</b> | As common in controls; a modifier at best.
+005 | D | 2026-12-16 | Which results remove the reason to operate? | <b>JAG1/NOTCH2, biallelic ABCC2, SLC25A13, low-GGT PFIC genes</b> |
+006 | D | 2026-12-16 | Neonate: conjugated jaundice, normal ALT, well, biallelic ABCC2? | <b>Neonatal Dubin–Johnson</b> | Benign; no surgery.
+007 | D | 2026-12-16 | Which lab value best raises the yield of a PFIC gene panel? | <b>Low GGT</b> |

@@ -1,0 +1,6 @@
+# lesson: Surgery in PFIC
+001 | A | 2026-12-16 | BSEP1, no cirrhosis, IBAT failed at 6 months: next? | <b>Partial external biliary diversion</b> | Halves the risk of losing the native liver in BSEP1/2.
+002 | X | 2026-12-16 | Diversion in a child with established cirrhosis? | <b>No – transplant assessment</b> |
+003 | X | 2026-12-16 | Diversion in BSEP3? | <b>No benefit; list early</b> |
+004 | X | 2026-12-16 | Stoma closure in a diverted child without a plan? | <b>Usually ends in transplant</b> |
+005 | A | 2026-12-16 | BSEP2 after diversion, bile acids 240 at 6 months? | <b>Non-responder: plan transplant</b> |

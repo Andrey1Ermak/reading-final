@@ -1,0 +1,8 @@
+# lesson: IBAT inhibitors in PFIC
+001 | D | 2026-12-16 | Who cannot respond to an IBAT inhibitor? | <b>Two truncating ABCB11 alleles</b> | The drug is a "medical diversion": it needs residual BSEP.
+002 | A | 2026-12-16 | IBAT inhibitor trial: baseline measurements? | <b>Fasting bile acids, itch and sleep score, ALT/bilirubin, INR, A/D/E, spleen/platelets, growth</b> |
+003 | A | 2026-12-16 | When and how do you judge response in BSEP deficiency? | <b>3–6 months: bile acids <102 µmol/L or ≥75% fall, itch ≥1 point down</b> |
+004 | X | 2026-12-16 | BSEP child on IBAT: itch better, bile acids still 300. Satisfied? | <b>No – discuss diversion</b> | Liver survival follows bile acids.
+005 | X | 2026-12-16 | FIC1 child on IBAT: bile acids unchanged but sleeps and grows. Stop? | <b>No – judge by itch, sleep, growth</b> |
+006 | X | 2026-12-16 | Absolute contraindication to an IBAT inhibitor (FDA 2025)? | <b>Prior or active decompensation: variceal bleed, ascites, encephalopathy</b> |
+007 | T | 2026-12-16 | Starting dose and range of odevixibat in PFIC? | <b>40 µg/kg once daily, up to 120</b> | Step up if itch is unchanged at 3 months.

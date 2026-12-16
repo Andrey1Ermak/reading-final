@@ -1,9 +1,14 @@
-# Anki — Pediatric Hepatology Landmark Studies
+# Anki
 
-**Get the latest deck:** open `Pediatric_Hepatology_Landmark_Studies.apkg` on GitHub → *Download raw file* → double-click (or Anki → File → Import).
-Re-importing updates existing cards and adds new ones; review history is kept (note IDs are fixed per study / per question).
+## Учить: Clinical Practice — `clinical/Pediatric_Hepatology_Clinical_Practice.apkg`
 
-- New cards are added every night (2 recent studies + 6 extra questions on studies already in the deck). See `CHANGELOG.md`.
-- In Anki, search `tag:added::2026-11-15` (or `tag:new_study`, `tag:extra_q`) to see what was added.
-- Card types: *Named trial → Finding*, *Clinical question → Answer*, *Key number*. Design, result, bottom line and PubMed/DOI links are under "Details" on the back.
-- Build: `pip install genanki && python3 build_landmark_deck.py`. Procedure for the daily task: `DAILY.md`.
+Практическая колода по урокам из `hepatology/`: короткий вопрос → короткий ответ. Диагноз, пороги, дозы, следующий шаг, ловушки, разговор с родителями. Без числа пациентов, дизайна и p-value.
+
+- **Обновить:** открыть файл на GitHub → *Download raw file* → открыть в Anki. Новые карточки добавятся, история повторений сохранится.
+- **Пополнение:** каждую ночь по новому уроку плюс углубление трёх старых. Что добавлено: `clinical/CHANGELOG.md`.
+- **Теги:** `lesson::03-07`, `type::trap` (также `diagnosis`, `treatment`, `next_step`, `prognosis`, `mechanism`), `added::2026-12-16`.
+- Текст карточек: `clinical/cards/`. Процедура: `clinical/DAILY.md`. Сборка: `python3 clinical/build.py`.
+
+## Архив: Landmark Studies — `Pediatric_Hepatology_Landmark_Studies.apkg`
+
+Старая колода по исследованиям. С 16.12.2026 не пополняется; файлы сохранены (`build_landmark_deck.py`, `work/`, `CHANGELOG.md`). Шрифты новой колоды лежат в `work/`.

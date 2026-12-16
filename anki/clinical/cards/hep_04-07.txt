@@ -1,0 +1,10 @@
+# lesson: Pruritus ladder
+001 | M | 2026-12-16 | What does itch correlate with in cholestasis? | <b>Serum bile acids and autotaxin, not bilirubin</b> |
+002 | D | 2026-12-16 | ItchRO(Obs): scale and definition of response? | <b>0–4; fall of ≥1 point</b> | Keep a 2-week diary before any change.
+003 | T | 2026-12-16 | Rifampicin for itch: dose and key toxicity? | <b>5–10 mg/kg/day in 2 doses (max 600 mg/day); hepatitis</b> | Check ALT, bilirubin, INR at 2, 4, 8 weeks, then every 3 months.
+004 | X | 2026-12-16 | Rifampicin: two interactions you must plan for? | <b>Lowers tacrolimus (CYP3A4) and vitamin D</b> | Orange urine and tears: warn the family.
+005 | A | 2026-12-16 | Rifampicin week 3, ALT doubled. Do what? | <b>Stop it; switch to a different target</b> |
+006 | T | 2026-12-16 | Cholestyramine: how to time it with other drugs? | <b>≥4 h apart</b> | Binds UDCA, vitamins and IBAT inhibitors; can cause acidosis.
+007 | X | 2026-12-16 | Naltrexone in a child due for surgery? | <b>Stop beforehand – blocks opioid analgesia</b> | Start low: withdrawal-like reaction.
+008 | T | 2026-12-16 | Sertraline for cholestatic itch: dose range and warning? | <b>1–4 mg/kg/day; activation, suicidality warning</b> |
+009 | X | 2026-12-16 | UDCA + hydroxyzine for a year "failed". Has the itch been treated? | <b>No – these are background</b> | Move to IBAT inhibitor or rifampicin.

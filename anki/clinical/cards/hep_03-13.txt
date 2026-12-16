@@ -1,0 +1,7 @@
+# lesson: Adults with biliary atresia
+001 | P | 2026-12-16 | At age 16, what predicts adult transplant in a Kasai survivor? | <b>Bilirubin ≥21 µmol/L (1.2 mg/dL), varices, adolescent cholangitis</b> |
+002 | X | 2026-12-16 | Adult with a Kasai has cholangitis. ERCP? | <b>No – Roux loop; MRCP, then percutaneous route</b> |
+003 | A | 2026-12-16 | HCC surveillance in a native-liver Kasai survivor? | <b>Ultrasound ± AFP every 6 months for life</b> | Even toddlers can have HCC.
+004 | D | 2026-12-16 | 32-year-old Kasai survivor, new hilar stricture, CA 19-9 rising? | <b>Cholangiocarcinoma until excluded</b> |
+005 | A | 2026-12-16 | Woman with a native liver after Kasai plans pregnancy: pre-conception checklist? | <b>Endoscopy within 1 year, band high-risk varices, splenic artery aneurysm scan, MELD, cholangitis plan</b> | MELD <6 good; >10 high risk.
+006 | T | 2026-12-16 | Post-transplant woman wants pregnancy: which drug must be stopped, how early? | <b>Mycophenolate; ≥6 weeks (label), 12 weeks (EASL)</b> | Tacrolimus is compatible.

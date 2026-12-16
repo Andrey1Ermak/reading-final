@@ -1,0 +1,8 @@
+# lesson: Biliary atresia phenotypes
+001 | D | 2026-12-16 | Biliary atresia surgical types I, II, III: level of block? Commonest? | <b>I common bile duct, II common hepatic duct, III porta hepatis (~90%)</b> |
+002 | D | 2026-12-16 | Anomalies of biliary atresia splenic malformation (BASM)? | <b>Polysplenia, situs inversus, heart defects, preduodenal portal vein, absent IVC</b> | ~10% of cases in the West. Linked to maternal diabetes.
+003 | A | 2026-12-16 | Every infant with biliary atresia needs which cardiac test? | <b>Echocardiogram</b> | It changes anaesthesia and transplant planning.
+004 | X | 2026-12-16 | Antenatal small hilar cyst, pale stools at 2 weeks. "Choledochal cyst, elective surgery"? | <b>No – cystic biliary atresia, urgent cholangiogram</b> |
+005 | D | 2026-12-16 | Cystic atresia vs choledochal cyst on ultrasound? | <b>Atresia: small cyst, abnormal gallbladder, NON-dilated intrahepatic ducts</b> | Choledochal cyst: larger, dilated intrahepatic ducts.
+006 | P | 2026-12-16 | Cystic biliary atresia: prognosis if operated early? | <b>Better – >75% clear jaundice</b> | Outcome is tied to age at surgery.
+007 | P | 2026-12-16 | CMV-associated atresia: effect on outcome? | <b>Clears jaundice less often</b> | Antivirals only within a protocol.

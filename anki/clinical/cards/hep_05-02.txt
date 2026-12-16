@@ -1,0 +1,10 @@
+# lesson: FIC1 deficiency (PFIC1)
+001 | D | 2026-12-16 | Low-GGT cholestasis + chronic diarrhoea ± pancreatitis ± hearing loss: gene? | <b>ATP8B1 (FIC1)</b> | Sweat chloride may be high: do not stop at CF.
+002 | D | 2026-12-16 | FIC1 vs BSEP deficiency: ALT and histology? | <b>FIC1: mild ALT, bland cholestasis. BSEP: high ALT, giant cells</b> |
+003 | D | 2026-12-16 | Which PFIC needs HCC surveillance: FIC1 or BSEP? | <b>BSEP (and TJP2)</b> | FIC1 has no proven cancer link.
+004 | X | 2026-12-16 | Family told "transplant cures FIC1 deficiency". Correct? | <b>No – diarrhoea, pancreatitis, short stature and deafness remain; diarrhoea often worsens</b> |
+005 | D | 2026-12-16 | Steatosis and diarrhoea in the graft after transplant for FIC1: cause? | <b>Normal bile acid load reaches an FIC1-deficient gut</b> | Seen in 80–90%. Not donor fat or rejection.
+006 | T | 2026-12-16 | Post-transplant FIC1 diarrhoea + steatosis: treatment steps? | <b>Bile acid resin → IBAT inhibitor (off-label) → biliary diversion</b> | Keep resin away from tacrolimus doses.
+007 | A | 2026-12-16 | Surveillance in FIC1 beyond the liver? | <b>Audiogram, pancreas, growth/nutrition</b> |
+008 | P | 2026-12-16 | What predicts liver outcome in FIC1? | <b>Serum bile acids (≥194 µmol/L = worse), not genotype</b> |
+009 | P | 2026-12-16 | Diversion in FIC1: what can you promise? | <b>Itch relief; liver benefit unproven</b> |

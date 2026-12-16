@@ -1,0 +1,13 @@
+# lesson: Genetic testing
+001 | A | 2026-12-16 | Cholestatic infant: which genetic test first? If critically ill? | <b>Broad NGS panel or trio exome; rapid trio genome in ICU</b> | Not genes one by one.
+002 | D | 2026-12-16 | Why send the parents with the child (trio)? | <b>Phases two recessive variants; detects de novo</b> | Roughly doubles the odds of a diagnosis.
+003 | X | 2026-12-16 | One pathogenic variant + one VUS in ABCB11. Diagnosis made? | <b>No – a hypothesis</b> | Phase with parents, then immunostain and biochemistry.
+004 | P | 2026-12-16 | Indeterminate paediatric ALF: how often genetic? If recurrent? | <b>~1 in 3; ~2 in 3 if recurrent</b> | Leading genes: NBAS, MPV17, DGUOK.
+005 | D | 2026-12-16 | Recurrent ALF triggered by fever: gene? | <b>NBAS</b> | Act now: antipyretics, early IV glucose.
+006 | T | 2026-12-16 | Suspected tyrosinaemia type 1: which drug, and do you wait for genes? | <b>Nitisinone; start on succinylacetone</b> |
+007 | T | 2026-12-16 | Suspected galactosaemia: what do you do before any result? | <b>Stop lactose</b> | Send GALT before transfusion; think E. coli sepsis.
+008 | T | 2026-12-16 | Low GGT, normal serum bile acids, cholestasis: which disease and treatment? | <b>Bile acid synthesis defect; oral cholic acid</b> | Confirm by urine bile acid mass spectrometry BEFORE starting.
+009 | T | 2026-12-16 | Suspected GALD: first-line treatment? | <b>IVIG ± exchange transfusion</b> | Not a genetic disease; do not wait.
+010 | A | 2026-12-16 | Negative exome, phenotype persists: when do you re-analyse? | <b>By 3 years (EASL), or go to genome</b> |
+011 | X | 2026-12-16 | JAG1 sequencing negative: is Alagille excluded? | <b>No – add deletion analysis and NOTCH2</b> |
+012 | X | 2026-12-16 | PFIC2 with two null alleles (BSEP3): is an IBAT inhibitor useful? | <b>No – not expected to work</b> | Needs residual BSEP to act.

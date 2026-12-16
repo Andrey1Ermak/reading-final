@@ -1,0 +1,6 @@
+# lesson: Natural history of PiZZ
+001 | P | 2026-12-16 | Natural history of PiZZ liver disease in one line? | <b>Biphasic: infancy, quiet decades, then a second peak after age 50</b> |
+002 | X | 2026-12-16 | PiZZ teenager, normal tests. Discharge at 18? | <b>No – hand over to adult hepatology</b> |
+003 | X | 2026-12-16 | FIB-4 normal in a PiZZ adult: reassured? | <b>No – use elastography</b> | FIB-4 misses fibrosis in A1AT deficiency.
+004 | P | 2026-12-16 | Two modifiable risk factors of the second peak? | <b>Obesity and alcohol</b> |
+005 | P | 2026-12-16 | Survival to age 45 in a PiZZ birth cohort? | <b>94%</b> |

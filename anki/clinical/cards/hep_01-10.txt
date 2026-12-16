@@ -1,0 +1,10 @@
+# lesson: Serum fibrosis markers
+001 | D | 2026-12-16 | APRI formula? | <b>(AST ÷ AST ULN) ÷ platelets × 100</b> | It sees injury plus portal hypertension, not collagen.
+002 | X | 2026-12-16 | Why does FIB-4 fail in children? | <b>It multiplies by age</b> | The score collapses; adult cut-offs falsely reassure.
+003 | X | 2026-12-16 | Obese teen, FIB-4 <1.3: fibrosis excluded? | <b>No</b> | ESPGHAN 2026 and AASLD 2025 advise against adult scores in paediatric MASLD.
+004 | D | 2026-12-16 | Best serum marker for biliary atresia? | <b>MMP-7</b> | Works best <60 days. Cut-offs are assay-specific; it supports but does not replace cholangiogram.
+005 | D | 2026-12-16 | In which paediatric liver disease do APRI and GPR earn their place? | <b>Cystic fibrosis</b> | Calculate at least one yearly; APRI >0.26 or GPR >0.20 = look harder.
+006 | X | 2026-12-16 | Three things that falsely change APRI without liver fibrosis? | <b>Muscle injury/haemolysis (AST), reactive thrombocytosis, hepatitis flare</b> |
+007 | X | 2026-12-16 | Why is ELF unreliable in children? | <b>Growth raises hyaluronic acid and PIIINP</b> | Only ~6% of healthy children fall in the adult reference range.
+008 | A | 2026-12-16 | Child after Kasai: APRI rising, platelets falling. Next? | <b>Consider screening endoscopy</b> | Use APRI as a trend, not as a stage.
+009 | D | 2026-12-16 | Which simple lab trend signals portal hypertension in any chronic liver disease? | <b>Falling platelets, even within normal range</b> |

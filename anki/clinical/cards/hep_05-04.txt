@@ -1,0 +1,8 @@
+# lesson: MDR3 deficiency (PFIC3)
+001 | D | 2026-12-16 | Which PFIC has HIGH GGT? | <b>PFIC3 (MDR3, ABCB4)</b> |
+002 | M | 2026-12-16 | Why are ducts injured in MDR3 deficiency? | <b>No phospholipid in bile → free bile acids are toxic to cholangiocytes</b> | Also lithogenic bile.
+003 | T | 2026-12-16 | MDR3 deficiency: treatment and how long? | <b>UDCA for life</b> | Tests worsen within weeks of stopping.
+004 | P | 2026-12-16 | Who responds to UDCA in MDR3 deficiency? | <b>Children with at least one missense allele (~87%)</b> | Two truncating alleles: plan transplant early.
+005 | X | 2026-12-16 | Child labelled "small-duct PSC" or "idiopathic ductopenia", high GGT, big spleen. Which gene? | <b>ABCB4</b> | One third of PFIC3 was misdiagnosed at first.
+006 | D | 2026-12-16 | LPAC syndrome criteria (2 of 3)? | <b>Symptoms before 40, recurrence after cholecystectomy, intrahepatic echogenic foci/sludge</b> | ABCB4; treat with UDCA.
+007 | A | 2026-12-16 | Child has PFIC3: what do you do for the family? | <b>Test parents and siblings</b> | Heterozygotes get ICP, gallstones, drug cholestasis, adult fibrosis.

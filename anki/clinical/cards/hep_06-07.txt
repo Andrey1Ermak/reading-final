@@ -1,0 +1,5 @@
+# lesson: Phenotype modifiers
+001 | P | 2026-12-16 | First PiZZ child needed a transplant. What do you say about the PiZZ sibling? | <b>Cannot be predicted – severity is usually discordant</b> | Follow each child on their own liver.
+002 | X | 2026-12-16 | Order PNPLA3 or ERManI to predict a PiZZ child's course? | <b>No – not validated</b> |
+003 | D | 2026-12-16 | Sex at higher liver risk in PiZZ? | <b>Male</b> |
+004 | X | 2026-12-16 | NSAID for fever in a PiZZ child? | <b>Better avoid</b> | Treat fever early: acute phase raises Z production.

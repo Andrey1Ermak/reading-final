@@ -1,0 +1,7 @@
+# lesson: Family and genetics in A1AT deficiency
+001 | A | 2026-12-16 | New PiZZ infant: whom do you test, in what order? | <b>Siblings, then both parents, then aunts/uncles (smokers first)</b> | DNA, not serum level.
+002 | P | 2026-12-16 | Both parents MZ: chance of PiZZ in the next child? One parent ZZ? | <b>25%; 50%</b> |
+003 | D | 2026-12-16 | ZZ child, father reported "MM": what do you think of first? | <b>Sample error, then limited method or a null allele; parentage last</b> | Repeat and sequence before you speak.
+004 | A | 2026-12-16 | Newborn sibling of a PiZZ child: plan? | <b>DNA, confirm vitamin K, conjugated bilirubin by 2 weeks if jaundiced, look at stool</b> |
+005 | A | 2026-12-16 | What do you agree with the family BEFORE testing? | <b>Who will learn the results, and whether they want unexpected findings (e.g. parentage)</b> |
+006 | X | 2026-12-16 | "Only a carrier" for an MZ uncle who smokes? | <b>Wrong – high COPD risk</b> |

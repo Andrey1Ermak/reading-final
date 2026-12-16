@@ -1,0 +1,6 @@
+# lesson: Diagnosis of PFIC
+001 | A | 2026-12-16 | First set of tests in low-GGT cholestasis? | <b>Serum bile acids, AFP, INR after vitamin K, vitamins, urine bile acids, gene panel with parents</b> | Run in parallel.
+002 | X | 2026-12-16 | BSEP stain present in a child with E297G: is BSEP deficiency excluded? | <b>No – protein visible in ~45%</b> | Trust the genotype.
+003 | X | 2026-12-16 | Two ABCB11 variants found, parents not tested: compound heterozygote? | <b>Unproven – both may lie on one allele</b> |
+004 | D | 2026-12-16 | Coarsely granular canalicular bile on EM? | <b>FIC1 deficiency (Byler bile)</b> |
+005 | A | 2026-12-16 | What must the problem list of a BSEP child contain? | <b>Gene, phase, class (BSEP1/2/3), bile acids, last AFP/ultrasound</b> |

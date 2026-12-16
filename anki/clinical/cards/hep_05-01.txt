@@ -1,0 +1,7 @@
+# lesson: Bile secretion physiology
+001 | M | 2026-12-16 | What is the rate-limiting step of bile acid secretion? | <b>BSEP (ABCB11) at the canaliculus</b> | Pumps against a ~1000-fold gradient.
+002 | M | 2026-12-16 | Why is GGT normal in FIC1 and BSEP deficiency? | <b>Detergent bile acids never reach the ducts to release GGT</b> | High GGT = bile acids arrive untamed (MDR3) or the duct is diseased.
+003 | D | 2026-12-16 | Low GGT + HIGH serum bile acids + itch vs low GGT + LOW bile acids, no itch? | <b>PFIC (pump defect) vs bile acid synthesis defect</b> | The most useful sorting step in paediatric cholestasis.
+004 | D | 2026-12-16 | High GGT, open ducts, mother had cholestasis of pregnancy: gene? | <b>ABCB4 (MDR3)</b> |
+005 | M | 2026-12-16 | Where and how much of the bile acid pool is reabsorbed? | <b>Terminal ileum (ASBT), ~95% per cycle</b> | Target of IBAT inhibitors.
+006 | M | 2026-12-16 | Which gut hormone brakes bile acid synthesis, and through which receptor? | <b>FGF19, via ileal FXR</b> | It suppresses CYP7A1 in the liver.

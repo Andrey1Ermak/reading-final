@@ -1,0 +1,15 @@
+# lesson: Histology patterns
+001 | D | 2026-12-16 | Interface hepatitis in a child: name 5 causes. | <b>AIH, autoimmune sclerosing cholangitis, Wilson, HBV/HCV, drugs</b> | It is a pattern, not a diagnosis. Drugs: minocycline, nitrofurantoin.
+002 | X | 2026-12-16 | AIH suspected, biopsy has no plasma cell excess. Excluded? | <b>No – absent in about 1 in 3</b> | Plasma cells support AIH; absence does not rule it out.
+003 | P | 2026-12-16 | What share of children with AIH are already cirrhotic at presentation? | <b>More than 1 in 3 (38%)</b> |
+004 | A | 2026-12-16 | Every child with AIH histology also needs which imaging? | <b>MR cholangiography</b> | To find autoimmune sclerosing cholangitis. European paediatric documents ask for it in all children.
+005 | D | 2026-12-16 | Three histological features of biliary atresia? | <b>Bile duct plugs, ductular reaction, portal oedema/fibrosis</b> | It is an obstructive pattern, not specific to atresia.
+006 | D | 2026-12-16 | Which diseases mimic biliary atresia on biopsy? | <b>A1AT deficiency, PN cholestasis, cystic fibrosis, Alagille</b> | Send A1AT phenotype, CF testing and JAG1.
+007 | X | 2026-12-16 | Infant with neonatal giant cell hepatitis: what must you check before calling it idiopathic? | <b>Cortisol, TSH/free T4, urine bile acids, gene panel</b> | Hypopituitarism is the leading treatable cause (16%).
+008 | D | 2026-12-16 | Giant cells on biopsy: do they exclude biliary atresia? | <b>No – seen in 20–50% of atresia</b> | Giant cells are a response of the infant liver, not a diagnosis.
+009 | D | 2026-12-16 | BSEP stain absent on canaliculi: which disease? Coarse granular "Byler" bile on EM? | <b>PFIC2 (ABCB11); PFIC1 (ATP8B1)</b> |
+010 | D | 2026-12-16 | Cholestasis + low GGT + vitamin K-resistant coagulopathy + rapid fibrosis + absent BSEP: gene? | <b>NR1H4 (FXR)</b> | FXR drives both BSEP and clotting factor synthesis.
+011 | D | 2026-12-16 | Bile duct paucity: duct-to-tract ratio in a term infant vs older child? | <b><0.9 infant; <0.5–0.75 older child</b> | Count enough tracts and use CK7/CK19.
+012 | X | 2026-12-16 | Normal duct count at 6 weeks: is Alagille excluded? | <b>No</b> | Up to 40% of infants have no paucity at presentation. Genotype, do not wait.
+013 | D | 2026-12-16 | Ductular cholestasis ("cholangitis lenta") on biopsy: think of what? | <b>Sepsis</b> | Find the source; this is not an indication for laparotomy.
+014 | D | 2026-12-16 | Zone 3 necrosis in a teenager: besides paracetamol, what? | <b>Acute AIH, ischaemia, congestion</b> | Send IgG, autoantibodies, drug level, echo.

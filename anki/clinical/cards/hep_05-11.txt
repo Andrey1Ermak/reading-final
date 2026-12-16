@@ -1,0 +1,7 @@
+# lesson: Bile acid synthesis disorders
+001 | X | 2026-12-16 | Jaundiced infant with serum bile acids of 4 µmol/L: reassuring? | <b>No – a red flag for a synthesis defect</b> | Routine kits do not see atypical bile acids.
+002 | T | 2026-12-16 | Cholic acid: label starting dose and usual maintenance? | <b>10–15 mg/kg/day; ~7 mg/kg/day</b> | Titrate by urine mass spectrometry.
+003 | X | 2026-12-16 | UDCA as treatment for a synthesis defect? | <b>No – use cholic acid</b> | UDCA does not replace a primary bile acid.
+004 | A | 2026-12-16 | No improvement after 3 months of cholic acid: what do you do? | <b>Stop and rethink the diagnosis</b> |
+005 | D | 2026-12-16 | Teen: cataracts, chronic diarrhoea, tendon xanthomas, past neonatal jaundice? | <b>Cerebrotendinous xanthomatosis (CYP27A1)</b> | Plasma cholestanol; treat with chenodiol.
+006 | D | 2026-12-16 | Older child: chronic hepatitis + rickets, normal GGT, no itch? | <b>Late-onset 3β-HSD deficiency</b> | Not only an infant disease.

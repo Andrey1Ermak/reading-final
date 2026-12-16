@@ -1,0 +1,8 @@
+# lesson: Alagille vessels
+001 | A | 2026-12-16 | Alagille child hits her head and vomits twice; INR 1.4. What do you do? | <b>Parenteral vitamin K + head CT tonight</b> | MRA when stable. Bleeds occur even with normal coagulation.
+002 | A | 2026-12-16 | Screening brain MRA in Alagille: when? | <b>About age 8, before major surgery/transplant, at transition, before pregnancy</b> | Any neurological symptom = emergency imaging. Expert practice, not graded.
+003 | P | 2026-12-16 | Share of deaths in Alagille from vascular events? | <b>~15–34%</b> |
+004 | D | 2026-12-16 | Commonest cerebral vascular lesion in Alagille? Others? | <b>Carotid narrowing/hypoplasia; moyamoya, aneurysm, dolichoectasia</b> |
+005 | D | 2026-12-16 | Alagille with hypertension: what to look for? | <b>Renal artery stenosis, mid-aortic syndrome, renal dysplasia</b> | BP in both arms; renal Doppler or CTA.
+006 | X | 2026-12-16 | Normal MRA at age 3: lifelong reassurance? | <b>No – lesions progress</b> |
+007 | A | 2026-12-16 | Sports advice in Alagille? | <b>No contact sport; helmets; spleen guard if enlarged</b> |

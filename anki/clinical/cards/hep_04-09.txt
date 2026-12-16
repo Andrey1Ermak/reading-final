@@ -1,0 +1,6 @@
+# lesson: Biliary diversion in Alagille
+001 | P | 2026-12-16 | Does biliary diversion protect the native liver in Alagille? | <b>No – helps itch and lipids only</b> | Unlike BSEP deficiency.
+002 | A | 2026-12-16 | Who with Alagille may still be offered external diversion? | <b>IBAT failure, bilirubin ~2–3, compensated, stoma-ready family</b> | Bilirubin ~9 or varices: transplant instead.
+003 | X | 2026-12-16 | Child with an external biliary stoma and gastroenteritis: danger? | <b>Dehydration, hyponatraemia, acidosis</b> | Give a written sick-day plan.
+004 | X | 2026-12-16 | Family wants to reverse the stoma: what first? | <b>Start an IBAT inhibitor, then reverse</b> | Otherwise itch returns within days.
+005 | X | 2026-12-16 | Why avoid ileal exclusion? | <b>Effect wanes and it removes the IBAT target</b> |

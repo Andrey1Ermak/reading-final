@@ -1,0 +1,11 @@
+# lesson: Endocrine causes
+001 | D | 2026-12-16 | Cholestasis + hypoglycaemia in a neonate: diagnosis to think of first? | <b>Hypopituitarism (cortisol deficiency)</b> | Look for micropenis, roving eyes, midline defects.
+002 | D | 2026-12-16 | Which hormone deficiency drives the cholestasis in hypopituitarism? | <b>Cortisol</b> | It lowers bile salt transporter expression.
+003 | T | 2026-12-16 | Panhypopituitarism: which hormone do you replace first and why? | <b>Hydrocortisone before levothyroxine</b> | Thyroxine speeds cortisol clearance and can trigger adrenal crisis.
+004 | D | 2026-12-16 | Free T4 low, TSH 6 mU/L: what is it? | <b>Central hypothyroidism</b> | An inappropriately normal TSH is the clue. Check cortisol before treating.
+005 | X | 2026-12-16 | Can GGT exclude endocrine cholestasis? | <b>No – normal in about half</b> | It mimics PFIC or atresia.
+006 | X | 2026-12-16 | Random cortisol is normal in a sick cholestatic neonate. Excluded? | <b>No – low value is specific but insensitive</b> | Do an ACTH stimulation test if suspicion is high.
+007 | P | 2026-12-16 | How long until cholestasis resolves on hormone replacement? | <b>~2–6 months</b> | The threat to life is adrenal crisis, not the liver. Teach sick-day rules.
+008 | A | 2026-12-16 | Suspected septo-optic dysplasia: two investigations beyond hormones? | <b>Pituitary/brain MRI and ophthalmology</b> |
+009 | X | 2026-12-16 | Why not fast a hypopituitary infant for ultrasound? | <b>Risk of severe hypoglycaemia</b> | And give steroid cover for any biopsy or surgery.
+010 | T | 2026-12-16 | On levothyroxine for central hypothyroidism: which test do you follow? | <b>Free T4, never TSH</b> |

@@ -1,0 +1,7 @@
+# lesson: Monitoring PiZZ children
+001 | D | 2026-12-16 | Which three values track a PiZZ child best? | <b>Platelets, spleen size (z-score), liver stiffness</b> | ALT settles even when fibrosis is present.
+002 | X | 2026-12-16 | PiZZ child: platelets 160, were 260 two years ago. Normal? | <b>No – a falling trend means portal hypertension</b> |
+003 | A | 2026-12-16 | How often do you see a well PiZZ child? | <b>Yearly: labs, ultrasound, stiffness from ~age 2</b> | Every 3–6 months in the first years or with portal hypertension.
+004 | A | 2026-12-16 | PiZZ: triggers for transplant assessment? | <b>Variceal bleed, ascites, low albumin/high INR, hypoxaemia, growth failure, suspicious nodule</b> |
+005 | P | 2026-12-16 | PiZZ infant with cholestasis: risk of portal hypertension in childhood? | <b>~40%, often early</b> |
+006 | A | 2026-12-16 | Any child with portal hypertension goes home with what document? | <b>Written bleeding plan</b> | Haematemesis or melaena = nearest ED, then liver centre.

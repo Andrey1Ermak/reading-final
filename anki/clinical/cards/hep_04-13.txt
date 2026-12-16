@@ -1,0 +1,6 @@
+# lesson: Alagille long-term
+001 | A | 2026-12-16 | HCC surveillance in Alagille? | <b>Ultrasound + AFP every 6 months, cirrhosis or not</b> | Most adult HCCs had no cirrhosis; AFP normal in ~4 of 10.
+002 | D | 2026-12-16 | Regenerative nodule vs HCC in Alagille: which feature decides? | <b>Change over time (growth, washout), not size</b> |
+003 | P | 2026-12-16 | Alagille child struggling at school: attribute to absences? | <b>No – test formally; consider brain MRI</b> | IQ <85 in ~29%.
+004 | A | 2026-12-16 | Short Alagille child: which growth chart? | <b>Alagille-specific</b> | Falling across its centiles is what matters.
+005 | A | 2026-12-16 | Woman with mild Alagille plans pregnancy: checklist? | <b>50% risk counselling, echo, brain MRA, variceal endoscopy, liver imaging, MFM plan</b> |

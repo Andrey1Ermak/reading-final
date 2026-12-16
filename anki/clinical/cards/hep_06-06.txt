@@ -1,0 +1,5 @@
+# lesson: Adult PiZZ and MZ as modifier
+001 | D | 2026-12-16 | Elastography tiers in PiZZ adults: significant fibrosis, and manage as cirrhosis? | <b>≥8 kPa; ≥13 kPa</b> | ≥10 kPa: shorten interval, look for portal hypertension.
+002 | X | 2026-12-16 | PiZZ adult with normal ALT: fibrosis excluded? | <b>No – ALT is normal in most</b> | One in four to one in three has significant fibrosis.
+003 | A | 2026-12-16 | Parent of a PiZZ child: MZ, BMI 34, raised ALT. What do you advise? | <b>Elastography, weight loss, no alcohol</b> | MZ multiplies cirrhosis risk when a second hit exists.
+004 | P | 2026-12-16 | Liver cancer risk in PiZZ adults vs non-carriers? | <b>Much higher (~20–45×)</b> | Ultrasound every 6 months in cirrhosis.

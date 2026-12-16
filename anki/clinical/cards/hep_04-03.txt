@@ -1,0 +1,7 @@
+# lesson: Alagille liver
+001 | P | 2026-12-16 | Single best prognostic number in Alagille infants? | <b>Median total bilirubin at 6–12 months</b> | <5 mg/dL: 79% reach adulthood with own liver; ≥10: 18%.
+002 | X | 2026-12-16 | Alagille with cholesterol 610 mg/dL and xanthomas: statin? | <b>No – mostly lipoprotein X; treat the cholestasis</b> | Xanthomas improve with IBAT inhibition, diversion or transplant.
+003 | X | 2026-12-16 | Does GGT level show severity in Alagille? | <b>No – marks duct injury only</b> |
+004 | X | 2026-12-16 | Alagille, jaundice resolved by age 6. Discharge? | <b>No – portal hypertension comes later (~40% by age 20)</b> | Follow spleen and platelets.
+005 | D | 2026-12-16 | Alagille, large central liver mass, normal AFP, stable: most likely? | <b>Giant regenerative nodule</b> | Contrast MRI; biopsy if new, growing or atypical.
+006 | X | 2026-12-16 | JAG1-positive child: repeat liver biopsy to prove paucity? | <b>No</b> | Biopsy is not recommended for prognosis or management.

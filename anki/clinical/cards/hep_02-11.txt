@@ -1,0 +1,10 @@
+# lesson: Syndromic cholestasis
+001 | D | 2026-12-16 | Newborn with Down syndrome: hepatomegaly, ascites, cholestasis, blasts on film? | <b>Transient abnormal myelopoiesis (TAM), GATA1</b> | Always send a blood film.
+002 | T | 2026-12-16 | Severe TAM with liver dysfunction: treatment? | <b>Low-dose cytarabine</b> | Cuts early death and liver fibrosis; does not prevent later leukaemia.
+003 | X | 2026-12-16 | Down syndrome + pale stools + high GGT: blame the syndrome? | <b>No – standard atresia pathway</b> |
+004 | D | 2026-12-16 | Low-GGT cholestasis + joint contractures + Fanconi syndrome + ichthyosis? | <b>ARC syndrome (VPS33B, VIPAS39)</b> |
+005 | X | 2026-12-16 | Suspected ARC syndrome: what must you NOT do? | <b>Liver or kidney biopsy</b> | ~Half had life-threatening bleeding despite normal platelet counts. Use genes.
+006 | D | 2026-12-16 | Cholestasis + 2–3 toe syndactyly + microcephaly + hypospadias: diagnosis and test? | <b>Smith–Lemli–Opitz; plasma 7-dehydrocholesterol</b> | Cholesterol is normal in ~10%.
+007 | D | 2026-12-16 | Cholestatic hypoglycaemic infant, pituitary normal, long palpebral fissures? | <b>Kabuki syndrome with hyperinsulinism</b> | Send insulin in the critical sample; responds to diazoxide.
+008 | D | 2026-12-16 | Cholestasis, hypotonia, seizures, large fontanelle, renal cysts: test? | <b>Very long chain fatty acids (Zellweger)</b> |
+009 | D | 2026-12-16 | Intractable diarrhoea + woolly hair + liver disease? | <b>Tricho-hepato-enteric syndrome (TTC37/SKIV2L)</b> |

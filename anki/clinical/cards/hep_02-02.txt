@@ -1,0 +1,7 @@
+# lesson: Biliary atresia screening
+001 | D | 2026-12-16 | Which appears first in biliary atresia: pale stool or raised conjugated bilirubin? | <b>Conjugated bilirubin – from day 1</b> | Stools can stay pigmented for weeks.
+002 | X | 2026-12-16 | Stools yellow at 2 weeks, repeat direct bilirubin 1.1 and rising. Reassure? | <b>No – urgent hepatology</b> | Early atresia can have pigmented stools.
+003 | D | 2026-12-16 | Two-stage newborn bilirubin screen: when is each sample taken? | <b>Before 60 h, repeat by 2 weeks</b> | Positive = higher than first value or >1.0 mg/dL. Moved Kasai from day 56 to day 36.
+004 | X | 2026-12-16 | Normal stool colour card in a jaundiced 3-week-old: atresia excluded? | <b>No – the card misses ~20%, up to 50%</b> | Fractionate anyway.
+005 | X | 2026-12-16 | Why do preterm infants with atresia get a late Kasai? | <b>Cholestasis is blamed on PN or illness</b> | They are detected as well as term infants, but acted on later.
+006 | P | 2026-12-16 | AAP 2025 target age for the Kasai? | <b>Before 30 days</b> | So identify by 2–4 weeks.

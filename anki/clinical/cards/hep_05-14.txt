@@ -1,0 +1,4 @@
+# lesson: Block 5 synthesis
+001 | A | 2026-12-16 | 6-week-old: low GGT, bile acids 6, no itch, INR 1.7, UDCA started yesterday. Plan? | <b>Stop UDCA, parenteral vitamin K, urine mass spectrometry, synthesis genes</b> | Cholic acid once confirmed.
+002 | A | 2026-12-16 | Three-question sort for any paediatric cholestasis? | <b>GGT? Serum bile acids? Itch?</b> |
+003 | A | 2026-12-16 | Question to ask every mother of a cholestatic child? | <b>Itch in pregnancy and early gallstones</b> | Points to ABCB4/ABCB11.

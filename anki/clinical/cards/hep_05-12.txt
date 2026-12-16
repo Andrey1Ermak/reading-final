@@ -1,0 +1,8 @@
+# lesson: Unconjugated hyperbilirubinaemia
+001 | D | 2026-12-16 | Persistent unconjugated jaundice, normal ALT and GGT, no haemolysis: what is it? | <b>UGT1A1 defect: Gilbert or Crigler–Najjar</b> |
+002 | X | 2026-12-16 | What must you record before giving phenobarbital? | <b>A stable baseline bilirubin</b> | Otherwise you cannot tell type I from type II.
+003 | T | 2026-12-16 | Crigler–Najjar I: bilirubin and bilirubin:albumin ratio targets? | <b>Below ~20 mg/dL (350 µmol/L); ratio <0.5 neonate, <0.7 later</b> |
+004 | X | 2026-12-16 | Crigler–Najjar child with fever and fasting, total bilirubin unchanged. Safe? | <b>No – free bilirubin rises; admit early</b> | Avoid displacing drugs (ceftriaxone, sulfonamides).
+005 | A | 2026-12-16 | Crigler–Najjar: bilirubin drifts up on 12 h of light. First check? | <b>Lamp irradiance and exposed skin area</b> | Then move the transplant talk forward.
+006 | A | 2026-12-16 | When do you refer Crigler–Najjar I to a transplant centre? | <b>In the first year, while light still works</b> | Brain damage clusters in late transplants.
+007 | D | 2026-12-16 | Commonest biliary complication of Crigler–Najjar? | <b>Pigment gallstones</b> |

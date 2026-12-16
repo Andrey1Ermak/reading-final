@@ -1,0 +1,8 @@
+# lesson: Alagille clinical criteria
+001 | D | 2026-12-16 | Classic criteria for Alagille? | <b>Bile duct paucity + ≥3 of 5: cholestasis, heart, butterfly vertebrae, posterior embryotoxon, face</b> | Kidney and vessels are now added (3 of 7).
+002 | D | 2026-12-16 | Child has a pathogenic JAG1 variant: how many clinical features are needed? | <b>One</b> | The same when there is an affected first-degree relative.
+003 | X | 2026-12-16 | Infant biopsy at 7 weeks shows normal ducts and ductular reaction. Alagille excluded? | <b>No – paucity in only 60% before 6 months</b> | 95% after 6 months.
+004 | X | 2026-12-16 | Cholestatic infant with a murmur: HIDA shows no excretion. Straight to Kasai? | <b>No – echo, spine film, slit lamp, JAG1 first</b> | 61% of Alagille infants do not excrete.
+005 | X | 2026-12-16 | Posterior embryotoxon alone in a healthy adult: diagnostic? | <b>No – seen in 8–15% of people</b> |
+006 | D | 2026-12-16 | Commonest cardiac lesion in Alagille? Commonest complex one? | <b>Branch pulmonary artery stenosis; tetralogy of Fallot</b> |
+007 | A | 2026-12-16 | New Alagille diagnosis: baseline organ work-up? | <b>Echo, spine film, slit lamp, renal ultrasound + creatinine/bicarbonate/urinalysis, BP, vitamins</b> | Brain MRA later (about age 8 or before surgery).

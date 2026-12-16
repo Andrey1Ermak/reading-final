@@ -1,0 +1,9 @@
+# lesson: Other causes of ductopenia
+001 | D | 2026-12-16 | Ductopenia outside Alagille: name 5 causes. | <b>Chronic rejection, GVHD, drugs, Hodgkin lymphoma, PSC/PBC</b> | Infants: A1AT, CF, trisomy 21, TJP2, CMV.
+002 | X | 2026-12-16 | Duct:tract ratio 0.6 in a 35-week preterm: disease? | <b>May be physiological before 38 weeks</b> |
+003 | D | 2026-12-16 | Cholestasis weeks after amoxicillin–clavulanate, not resolving: what do you fear, and what do you do? | <b>Vanishing bile duct syndrome; biopsy with CK7</b> |
+004 | D | 2026-12-16 | Teen: cholestasis, fever, weight loss, nodes; biopsy shows duct loss? | <b>Hodgkin lymphoma</b> | Treat the lymphoma: prognosis follows its response.
+005 | D | 2026-12-16 | First 3 weeks after HSCT: weight gain, tender liver, ascites, refractory platelets? | <b>Sinusoidal obstruction syndrome</b> |
+006 | X | 2026-12-16 | High bilirubin after HSCT without skin or gut signs: chronic GVHD? | <b>Not by itself – needs a sign elsewhere or biopsy</b> |
+007 | A | 2026-12-16 | Graft, GGT rising, low tacrolimus levels: what now? | <b>Biopsy, DSA, adherence plan</b> | Early chronic rejection is reversible; ductopenia often is not.
+008 | D | 2026-12-16 | Banff: duct loss in what share of tracts = late chronic rejection? | <b>≥50%</b> |

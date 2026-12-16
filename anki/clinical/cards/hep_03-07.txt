@@ -1,0 +1,13 @@
+# lesson: Cholangitis after the Kasai
+001 | X | 2026-12-16 | Infant after Kasai: pale stools, GGT doubled, NO fever. Cholangitis? | <b>Yes, treat as suspected cholangitis</b> | Fever is present in only ~41%; bilirubin or GGT rises in 90%.
+002 | D | 2026-12-16 | BARD 2022: suspected vs confirmed cholangitis? | <b>Suspected: 1 clinical + 1 lab/imaging. Confirmed: 2 + 2, or suspected + positive culture</b> | Clinical: fever, stool colour change, jaundice, abdominal discomfort. Lab: WBC/CRP/PCT, ALT, GGT/bilirubin, bile lakes.
+003 | T | 2026-12-16 | Cholangitis duration of IV antibiotics: suspected vs confirmed? | <b>10–14 days vs 14–21 days</b> | Early oral switch is not supported.
+004 | T | 2026-12-16 | Empiric antibiotic: mild first episode vs severe or septic? | <b>Piperacillin–tazobactam (or ceftriaxone); meropenem if severe</b> | Third-generation cephalosporins fail more and more.
+005 | T | 2026-12-16 | Cholangitis while on TMP-SMX prophylaxis: which principle? | <b>Use a different class (pip–tazo or meropenem)</b> | Prophylaxis selects resistance.
+006 | T | 2026-12-16 | Gram-positive cocci in blood after Kasai: add what? | <b>Vancomycin</b> | Enterococcus faecium is often ampicillin-resistant.
+007 | A | 2026-12-16 | No improvement at 72 h of cholangitis treatment: three actions? | <b>Escalate antibiotics, repeat culture, repeat ultrasound</b> | Look for bile lakes, abscess, line infection.
+008 | X | 2026-12-16 | Blood culture negative: stop antibiotics? | <b>No – only 10–44% are positive</b> |
+009 | X | 2026-12-16 | Bilirubin rises with fever after a good Kasai. Has it failed? | <b>Treat cholangitis fully before you decide</b> |
+010 | D | 2026-12-16 | Relapsing cholangitis: definition and consequence? | <b>>3 episodes in 6 months; refer to transplant team</b> |
+011 | T | 2026-12-16 | Oral prophylaxis after Kasai: how long, and how strong is the evidence? | <b>6–12 months; consensus only</b> | TMP-SMX (TMP 4 mg/kg/day) is most used. Meta-analyses show no reduction.
+012 | A | 2026-12-16 | Recurrent cholangitis + single bile lake near the porta: options? | <b>Prolonged IV antibiotics, then discuss drainage</b> | Multiple lakes = transplant assessment.

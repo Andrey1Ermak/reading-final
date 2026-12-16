@@ -1,0 +1,13 @@
+# lesson: HPS and portopulmonary hypertension
+001 | D | 2026-12-16 | Hepatopulmonary syndrome: three diagnostic elements? | <b>Liver disease/portal hypertension + intrapulmonary vasodilatation + A–a gradient ≥15 mmHg</b> |
+002 | D | 2026-12-16 | Contrast echo: bubbles in the left heart after how many beats in HPS? | <b>≥3 cycles</b> | Earlier = intracardiac shunt.
+003 | D | 2026-12-16 | What is orthodeoxia? | <b>Oxygen fall of ≥4–5% on standing</b> | Measure SpO2 supine and upright.
+004 | X | 2026-12-16 | SpO2 99% in a child with portal hypertension: HPS excluded? | <b>No – oximetry finds late disease only</b> | Contrast echo and blood gas in transplant candidates.
+005 | X | 2026-12-16 | BA child, normal bilirubin, dyspnoea and CLUBBING, "asthma"? | <b>Hepatopulmonary syndrome</b> | Asthma does not cause clubbing. The shunt, not liver failure, drives it.
+006 | T | 2026-12-16 | Treatment of HPS, and when does it earn priority? | <b>Liver transplant; PaO2 <60 mmHg</b> | Resolves within months after transplant.
+007 | D | 2026-12-16 | POPH on right heart catheter: criteria? | <b>mPAP >20, PAWP ≤15, PVR >2 WU + portal hypertension</b> |
+008 | D | 2026-12-16 | Screening echo for POPH: when do you catheterise? | <b>RVSP >40 mmHg</b> |
+009 | T | 2026-12-16 | POPH diagnosed, child on propranolol: what do you do? | <b>Stop it; band varices; avoid TIPS</b> | Beta-blockers drop cardiac output.
+010 | T | 2026-12-16 | POPH: when is transplant contraindicated, and when is it possible? | <b>mPAP ≥45–50: contraindicated; after therapy <35 with PVR <5: possible</b> |
+011 | D | 2026-12-16 | Which atresia subtype has the highest HPS risk? | <b>Polysplenia / interrupted IVC</b> |
+012 | P | 2026-12-16 | After transplant for HPS vs POPH: what happens to the lungs? | <b>HPS resolves; POPH is unpredictable</b> | Expect prolonged oxygen need early after transplant in HPS.

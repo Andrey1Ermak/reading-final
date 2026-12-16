@@ -1,0 +1,6 @@
+# lesson: New therapies
+001 | M | 2026-12-16 | Fazirsiran: mechanism and stage? | <b>siRNA that silences hepatic Z protein; phase 3 in adults</b> |
+002 | M | 2026-12-16 | Why does gene editing help both organs while silencing helps only the liver? | <b>Editing lowers Z AND restores M protein; silencing lowers all A1AT</b> |
+003 | P | 2026-12-16 | Parents ask for "the new alpha-1 drug" for their child. Honest answer? | <b>No drug is licensed and no listed trial takes children</b> | Check registries yearly; affected adults can enrol now.
+004 | X | 2026-12-16 | Carbamazepine off-label for a PiZZ child's liver? | <b>No</b> | Mouse data only.
+005 | X | 2026-12-16 | Decompensated PiZZ child: wait for a trial? | <b>No – list for transplant</b> |

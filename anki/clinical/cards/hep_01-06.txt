@@ -1,0 +1,13 @@
+# lesson: Liver biopsy
+001 | D | 2026-12-16 | Minimum portal tracts to diagnose vs to stage? | <b>6 to diagnose, ≥11 to stage (≥10 for biliary atresia)</b> | Short cores under-stage fibrosis.
+002 | D | 2026-12-16 | In which cholestatic infant diagnosis is biopsy NOT required? | <b>A1AT deficiency</b> | Phenotype or genotype is enough.
+003 | A | 2026-12-16 | AIH: two moments when you biopsy? | <b>At presentation, and before stopping treatment</b> | The second after a sustained biochemical remission.
+004 | A | 2026-12-16 | Wilson possible: what must you tell the operator before the needle? | <b>Take a separate UNFIXED core for copper</b> | Not in formalin or saline.
+005 | T | 2026-12-16 | Parenteral vitamin K: how long before a biopsy? | <b>At least 6 h</b> |
+006 | D | 2026-12-16 | When do biopsy complications declare themselves? | <b>60% in 2 h; essentially all by 8 h in children</b> | Observe ≥6 h; bed rest ≥1 h; no contact sport for 1 week.
+007 | D | 2026-12-16 | Pain after a biopsy: how does it show in an infant vs an older child? | <b>Irritability; right shoulder pain</b> | Think bleeding under the capsule.
+008 | X | 2026-12-16 | Main risk of liver biopsy in an infant <3 months? | <b>Sedation</b> | Many centres use local anaesthesia alone.
+009 | A | 2026-12-16 | Biopsy in a child with a Roux loop or biliary stricture: what do you add? | <b>Prophylactic antibiotics</b> |
+010 | A | 2026-12-16 | Coagulopathy and ascites, tissue essential: which route? | <b>Transjugular</b> | Cores are thin: take ≥2 cores. HVPG at the same sitting.
+011 | X | 2026-12-16 | Acute liver failure: should you biopsy routinely? | <b>No</b> | Rarely changes care and carries high risk. Only transjugular if AIH or Wilson would change treatment.
+012 | A | 2026-12-16 | Infant <10 kg needs percutaneous biopsy: technical extra? | <b>Plug the tract</b> |

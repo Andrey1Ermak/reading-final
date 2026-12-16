@@ -1,0 +1,5 @@
+# lesson: Histology in A1AT deficiency
+001 | D | 2026-12-16 | PAS-D globules in PiZZ: which zone? | <b>Zone 1, periportal</b> | Zone 3 globules suggest congestion/hypoxia.
+002 | X | 2026-12-16 | Biopsy at 6 weeks, PAS-D negative. A1AT deficiency excluded? | <b>No – blind before ~12 weeks</b> |
+003 | X | 2026-12-16 | Many globules = severe disease? | <b>No – stage the fibrosis</b> |
+004 | D | 2026-12-16 | Which three diseases can a PiZZ infant biopsy imitate? | <b>Biliary atresia, neonatal hepatitis, Alagille</b> | Get the A1AT type before theatre.

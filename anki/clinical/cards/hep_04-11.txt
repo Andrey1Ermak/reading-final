@@ -1,0 +1,6 @@
+# lesson: Transplantation in Alagille
+001 | D | 2026-12-16 | Main indication for transplant in Alagille? | <b>Cholestatic morbidity: itch, growth failure, xanthomas, bone disease</b> | Not synthetic failure; PELD stays low – request an exception.
+002 | P | 2026-12-16 | Why transplant a growth-failing Alagille child before age 2? | <b>Catch-up growth is mostly lost later</b> |
+003 | A | 2026-12-16 | Alagille pre-transplant work-up beyond the liver? | <b>Heart (echo, CTA ± catheter), brain MRA, abdominal arterial mapping, GFR/cystatin C</b> |
+004 | T | 2026-12-16 | Immunosuppression choice in Alagille with renal dysplasia? | <b>Low-exposure tacrolimus + mycophenolate</b> |
+005 | A | 2026-12-16 | Teenager after transplant for Alagille, new hypertension. Blame tacrolimus? | <b>Image the renal arteries first</b> |

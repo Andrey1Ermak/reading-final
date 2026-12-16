@@ -1,0 +1,11 @@
+# lesson: Preterm infant and PN cholestasis
+001 | D | 2026-12-16 | Working definition of PN-associated cholestasis? | <b>Direct bilirubin ≥2 mg/dL after ≥14 days of PN, other causes excluded</b> | Still investigate from >1 mg/dL.
+002 | P | 2026-12-16 | PN cholestasis risk: 2–4 weeks of PN vs >8 weeks? | <b>~14% vs 72–85%</b> | Duration of PN is the modifiable factor.
+003 | T | 2026-12-16 | Most effective cure for PN cholestasis? | <b>Enteral feeding</b> |
+004 | T | 2026-12-16 | Established PN cholestasis, PN must continue: which lipid and dose? | <b>Fish oil (Omegaven) 1 g/kg/day</b> | Reversal in about 6 weeks.
+005 | X | 2026-12-16 | Does simply cutting soybean lipid to 1 g/kg/day prevent PN cholestasis? | <b>No good evidence; it costs energy and growth</b> | Change the lipid, feed the gut.
+006 | X | 2026-12-16 | Preterm on full feeds 2 weeks, direct bilirubin still rising, stools pale. Still PN? | <b>No – atresia until proved otherwise</b> | PN cholestasis follows PN and falls with feeds.
+007 | A | 2026-12-16 | Stable infant on PN, sudden rise in direct bilirubin: think of what? | <b>Sepsis</b> | Cultures and line review.
+008 | X | 2026-12-16 | HIDA non-excretion in a preterm on PN: meaning? | <b>Expected; does not prove atresia</b> | Stool colour and trajectory decide.
+009 | D | 2026-12-16 | On fish oil for months: which deficiency to screen for? | <b>Essential fatty acid deficiency</b> | Triene:tetraene ratio plus growth and skin.
+010 | X | 2026-12-16 | IFALD: bilirubin normalised on fish oil. Is the liver healed? | <b>Not necessarily – fibrosis can persist</b> | Follow platelets, spleen and stiffness.

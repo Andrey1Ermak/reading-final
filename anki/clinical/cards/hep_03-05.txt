@@ -1,0 +1,8 @@
+# lesson: The Kasai operation
+001 | M | 2026-12-16 | What does a Kasai actually do? | <b>Drains surviving microscopic ductules at the porta into a Roux loop</b> | It cannot create ducts or reverse fibrosis.
+002 | D | 2026-12-16 | Standard Roux limb length in a Kasai? | <b>~40 cm, retrocolic</b> | Valves and stomas do not prevent cholangitis.
+003 | X | 2026-12-16 | Why no diathermy on the portal plate? | <b>It seals the ductules</b> | Use pressure and adrenaline gauze.
+004 | P | 2026-12-16 | Laparoscopic Kasai: better for the native liver? | <b>No – open stays the standard</b> | Faster recovery only; some centres had worse native-liver survival.
+005 | P | 2026-12-16 | Strongest early marker that a Kasai worked? | <b>Bilirubin <2 mg/dL by 3 months</b> |
+006 | A | 2026-12-16 | When is a redo Kasai reasonable? | <b>Only after good initial bile flow that stopped abruptly</b> | Treat cholangitis first; otherwise refer for transplant.
+007 | D | 2026-12-16 | Findings at the Kasai that worsen prognosis? | <b>Type II/III obstruction, splenic malformation, ascites, nodular liver</b> |

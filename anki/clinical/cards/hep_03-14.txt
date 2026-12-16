@@ -1,0 +1,4 @@
+# lesson: Block 3 synthesis
+001 | A | 2026-12-16 | 4½ months after Kasai: bilirubin 7.2, weight z −2, ascites, parents offer to donate. Plan? | <b>Transplant evaluation now + NG feeds + vitamin repletion + living-donor work-up in parallel</b> |
+002 | A | 2026-12-16 | Yearly screen of every Kasai survivor, whatever the bilirubin? | <b>Platelets/spleen, liver ultrasound ± AFP, SpO2 ± contrast echo, growth, vitamins</b> |
+003 | P | 2026-12-16 | Native-liver tumours after Kasai: which in toddlers, which in adults? | <b>HCC in young children; cholangiocarcinoma in adults</b> |

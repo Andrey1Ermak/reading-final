@@ -1,0 +1,8 @@
+# lesson: Alagille genetics
+001 | D | 2026-12-16 | Alagille syndrome: two genes and their share? | <b>JAG1 ~94%, NOTCH2 ~3%</b> | Mechanism: haploinsufficiency of Notch signalling.
+002 | X | 2026-12-16 | JAG1 sequencing negative but the phenotype fits. Next? | <b>Copy-number analysis, then NOTCH2, then exome</b> | ~13% of JAG1 variants are whole-gene deletions.
+003 | P | 2026-12-16 | Parent with Alagille: risk for each child? Can you predict severity? | <b>50%; no – no genotype–phenotype rule</b> |
+004 | P | 2026-12-16 | Both parents test negative in blood. Is recurrence risk zero? | <b>No – germline mosaicism</b> | About 60% of cases are de novo. Offer prenatal testing.
+005 | D | 2026-12-16 | Alagille + developmental delay + hearing loss: which test? | <b>Chromosomal microarray (20p12 deletion)</b> |
+006 | D | 2026-12-16 | How does NOTCH2 disease look different? | <b>Face, heart, eye and spine signs often missing; liver and kidney the same</b> | Butterfly vertebrae in ~3% vs ~45%.
+007 | X | 2026-12-16 | Healthy-looking father wants to donate to his child with Alagille. First step? | <b>Test him for the family variant; carrier = no donation</b> | A normal-looking carrier liver can be ductopenic.

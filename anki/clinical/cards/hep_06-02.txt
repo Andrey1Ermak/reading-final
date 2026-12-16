@@ -1,0 +1,6 @@
+# lesson: Phenotypes and genotypes
+001 | D | 2026-12-16 | A1AT level 48 mg/dL, normal CRP, phenotype "MM". What next? | <b>Sequence SERPINA1</b> | Null alleles and Mmalton are invisible on the gel.
+002 | X | 2026-12-16 | Cholestatic infant is PiMZ. Does it explain the cholestasis? | <b>No – continue the full work-up</b> |
+003 | X | 2026-12-16 | Phenotype after liver transplant in a PiZZ child reads MM. Why? | <b>Serum protein comes from the donor liver; DNA is still ZZ</b> | Plasma and augmentation also change the phenotype.
+004 | P | 2026-12-16 | Which carriers of one Z allele are at liver risk? | <b>MZ with obesity/MASLD, alcohol or another liver disease</b> | MZ alone rarely harms the liver.
+005 | D | 2026-12-16 | Targeted S/Z genotyping is negative but the level is very low: what did it miss? | <b>Null and rare alleles</b> |

@@ -1,0 +1,9 @@
+# lesson: Neonatal cholestasis – when to look
+001 | A | 2026-12-16 | Jaundiced breastfed infant, 3 weeks old, thriving. What do you order? | <b>Total and conjugated bilirubin now</b> | A third of breastfed infants are yellow at 3 weeks; only a blood test separates them.
+002 | A | 2026-12-16 | Pale stool at any age in an infant: how fast do you test? | <b>Same day</b> | Do not wait for the 2- or 3-week rule.
+003 | D | 2026-12-16 | Definition of neonatal cholestasis? | <b>Direct/conjugated bilirubin >1.0 mg/dL (17 µmol/L) at any total</b> |
+004 | D | 2026-12-16 | Newborn 99th centile: conjugated vs direct bilirubin? | <b>0.5 vs 2.1 mg/dL</b> | Direct 1.2 on day 2 may be ordinary; conjugated 1.2 is not.
+005 | A | 2026-12-16 | Day 2: conjugated bilirubin 1.1 mg/dL in a well newborn. Plan? | <b>Repeat by 2 weeks; possible atresia until it falls</b> | Atresia is abnormal from day 1 of life.
+006 | D | 2026-12-16 | Two commonest causes of neonatal cholestasis? | <b>Biliary atresia and idiopathic neonatal hepatitis (~25% each)</b> | Infection ~11%, then PN, metabolic, A1AT.
+007 | P | 2026-12-16 | 4-year native-liver survival: Kasai by 30 days vs after 90 days? | <b>~49% vs ~23%</b> | Use this when you argue for a same-week slot.
+008 | X | 2026-12-16 | 4 weeks after Kasai, direct bilirubin falls slowly but stools are yellow. Failure? | <b>May be delta bilirubin lag</b> | Judge by conjugated fraction and stool colour.

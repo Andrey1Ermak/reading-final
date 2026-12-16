@@ -1,0 +1,14 @@
+# lesson: Infiltrative and storage disorders
+001 | D | 2026-12-16 | Cholestatic infant with SPLENOMEGALY at 2–4 weeks: which groups? | <b>Storage or haematological disease</b> | NPC, LAL-D, Gaucher, HLH, leukaemia, infection. In atresia the spleen enlarges later.
+002 | D | 2026-12-16 | HLH-2004: how many of the 8 criteria, and what alone is enough? | <b>5 of 8; or a pathogenic HLH gene alone</b> | Fever, splenomegaly, ≥2 cytopenias, high TG or low fibrinogen, haemophagocytosis, low NK activity, ferritin, sCD25.
+003 | D | 2026-12-16 | Neonatal liver failure: HLH vs GALD – how do ferritin and ALT separate them? | <b>HLH: ferritin often >10,000 and high ALT. GALD: lower ferritin, ALT near normal</b> | GALD rarely exceeds 20,000. Check sCD25, fibrinogen.
+004 | T | 2026-12-16 | Infant with suspected HLH and liver failure: what do you give before waiting for genetics? | <b>Aciclovir, then HLH therapy on criteria</b> | HSV is as common a trigger as familial disease.
+005 | X | 2026-12-16 | Familial HLH with liver failure: liver transplant? | <b>No – does not correct the immune defect</b> | Control disease, then HSCT.
+006 | D | 2026-12-16 | Neonatal cholestasis that resolved by 4 months, but big spleen persists; later vertical gaze palsy? | <b>Niemann–Pick C</b> | Cataplexy and ataxia follow.
+007 | X | 2026-12-16 | Oxysterols raised in a cholestatic infant: NPC confirmed? | <b>No – falsely high in cholestasis</b> | Use lyso-SM-509 or bile acid marker, plus NPC1/NPC2 genes.
+008 | D | 2026-12-16 | 6-week-old: vomiting, diarrhoea, hepatosplenomegaly, ADRENAL CALCIFICATION? | <b>Wolman disease (LAL-D)</b> | Dried blood spot LAL activity today.
+009 | T | 2026-12-16 | Infantile LAL-D: treatment and urgency? | <b>Sebelipase alfa, within days</b> | Untreated median death ~4 months.
+010 | D | 2026-12-16 | Lean child: hepatomegaly, high ALT, high LDL, low HDL, microvesicular steatosis? | <b>Later-onset LAL-D</b> | Think of it before calling "MASLD" in a lean child.
+011 | T | 2026-12-16 | GALD: treatment now, and prevention in the next pregnancy? | <b>Exchange transfusion + IVIG; antenatal IVIG to the mother</b> | Recurrence without IVIG is very high.
+012 | D | 2026-12-16 | Toddler: cholestasis, rash, lytic bone lesion, sclerosing cholangitis? | <b>Langerhans cell histiocytosis</b> | Biopsy with CD1a/CD207.
+013 | D | 2026-12-16 | HLH-2004 cut-offs: ferritin, sCD25, fibrinogen, triglycerides? | <b>Ferritin ≥500 µg/L, sCD25 ≥2,400 U/mL, fibrinogen ≤1.5 g/L, TG ≥3 mmol/L</b> | Low fibrinogen also occurs in liver failure: read them together.

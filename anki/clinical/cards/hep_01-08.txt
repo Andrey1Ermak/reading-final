@@ -1,0 +1,13 @@
+# lesson: CT, MRI, MRCP, HIDA
+001 | D | 2026-12-16 | HIDA in a cholestatic infant: what does bowel excretion mean? And no excretion? | <b>Excretion: atresia very unlikely. No excretion: non-specific</b> | Paucity, hepatitis, PiZZ, prematurity and PN also fail to excrete.
+002 | X | 2026-12-16 | Should you give 5 days of phenobarbital before HIDA? | <b>No</b> | No randomised benefit; costs days before the Kasai.
+003 | D | 2026-12-16 | Infant MRCP: duct seen vs not seen? | <b>Seen: atresia excluded. Not seen: proves nothing</b> | Specificity only ~36%.
+004 | D | 2026-12-16 | Gold standard for diagnosing biliary atresia? | <b>Intraoperative cholangiogram (with histology of the remnant)</b> |
+005 | A | 2026-12-16 | Teen with IBD and high GGT: first imaging? If it is normal? | <b>MRCP; then liver biopsy for small-duct disease</b> | Not diagnostic ERCP.
+006 | A | 2026-12-16 | Suspected choledochal cyst: first and second imaging? | <b>Ultrasound, then MRCP</b> | Avoid CT.
+007 | D | 2026-12-16 | Best non-invasive test to quantify liver fat? Liver iron? | <b>MRI-PDFF; MRI R2/R2*</b> | Ultrasound and CAP cannot grade fat.
+008 | D | 2026-12-16 | FNH vs adenoma: which contrast? | <b>Gadoxetate</b> | FNH retains it in the hepatocyte phase (20 min).
+009 | X | 2026-12-16 | When does gadoxetate fail? | <b>Bilirubin >3 mg/dL</b> | Cannot prove biliary patency in a cholestatic infant.
+010 | A | 2026-12-16 | Bile leak suspected after transplant: which functional test? | <b>HIDA or gadoxetate MRI</b> | Ultrasound first for a collection.
+011 | A | 2026-12-16 | Infant <4 months needs an MRI: how do you avoid anaesthesia? | <b>Feed-and-wrap</b> | Works in ~95%.
+012 | X | 2026-12-16 | Why avoid multiphase abdominal CT in a child with a liver mass? | <b>Highest-dose paediatric scan; MRI answers better</b> | If CT is needed: child protocol, one phase.

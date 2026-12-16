@@ -1,0 +1,11 @@
+# lesson: Diagnosis of biliary atresia
+001 | X | 2026-12-16 | Which pre-operative test PROVES biliary atresia? | <b>None – only cholangiogram with remnant histology</b> |
+002 | D | 2026-12-16 | MMP-7 in suspected atresia: what is it best at? | <b>Ruling out (NPV ~97%)</b> | Sensitivity ~94%, specificity ~78%.
+003 | X | 2026-12-16 | Conditions with high MMP-7 but no atresia? | <b>Choledochal cyst, A1AT deficiency</b> | Check anatomy and Pi type first.
+004 | X | 2026-12-16 | Using a published MMP-7 cut-off in your lab: the danger? | <b>Cut-offs are assay-specific</b> | Values also run lower under 30 days.
+005 | X | 2026-12-16 | LOW GGT in an infant with suspected atresia? | <b>Argues against atresia</b> | Think PFIC1/2, bile acid synthesis defect, hypopituitarism.
+006 | A | 2026-12-16 | 6-week-old: pale stools, GGT 410, very high MMP-7, absent gallbladder. Biopsy first? | <b>No – vitamin K, then cholangiogram ± Kasai this week</b> |
+007 | X | 2026-12-16 | Biopsy at 3 weeks says hepatitis; direct bilirubin still up. Close the case? | <b>No – early atresia looks hepatitic; repeat within 1–2 weeks or proceed</b> |
+008 | D | 2026-12-16 | Ultrasound findings with the highest specificity for atresia? | <b>Triangular cord (~97%), then gallbladder abnormality and subcapsular flow (~92%)</b> |
+009 | X | 2026-12-16 | High MMP-7, PiZZ, pigmented stools: laparotomy? | <b>Avoid – A1AT deficiency explains it</b> |
+010 | A | 2026-12-16 | Best single habit to prevent a late Kasai? | <b>Run tests in parallel, not in series</b> |

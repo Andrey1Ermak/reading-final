@@ -1,0 +1,5 @@
+# lesson: Block 2 synthesis
+001 | A | 2026-12-16 | Order of urgency in neonatal cholestasis: hours, weeks, months? | <b>Hours: sepsis, galactosaemia, adrenal. Weeks: atresia. Months: nutrition</b> | Work up by the fastest clock, not the commonest disease.
+002 | A | 2026-12-16 | First thing to look up in any jaundiced infant's chart? | <b>The newborn direct bilirubin</b> | Above the lab range = first signal of atresia.
+003 | A | 2026-12-16 | 29-weeker after NEC, 6 weeks of PN, direct bilirubin rising, pale stools on two days. Plan? | <b>Change lipid, advance feeds, check stools daily; ultrasound + cholangiogram if pale persists</b> |
+004 | D | 2026-12-16 | High GGT + high citrulline vs low GGT + low bile acids: which diseases? | <b>Citrin deficiency; bile acid synthesis defect</b> |

@@ -1,0 +1,11 @@
+# lesson: Supportive care
+001 | T | 2026-12-16 | UDCA dose in infant cholestasis? Maximum? | <b>10–20 mg/kg/day; do not exceed 20</b> | High dose (28–30) harmed adults with PSC.
+002 | X | 2026-12-16 | Cause of cholestasis unknown, team wants UDCA today. First? | <b>Send urine bile acids</b> | UDCA masks a synthesis defect.
+003 | A | 2026-12-16 | 4 months after Kasai, bilirubin 3.2, on a multivitamin only. What do you do? | <b>Measure A, D, E, INR; dose each vitamin separately</b> | Recheck in 4–6 weeks.
+004 | T | 2026-12-16 | Cholestatic infant, INR >1.5: vitamin K how? | <b>Parenteral 2–5 mg plus daily oral</b> | INR 1.2–1.5: oral 2.5 mg/day is enough to start.
+005 | A | 2026-12-16 | Breastfed 7-week-old: irritable, INR 6. Three steps now? | <b>IV vitamin K, head imaging, cholestasis work-up</b> |
+006 | X | 2026-12-16 | Infant after Kasai gains weight while MUAC falls and the spleen grows. Interpretation? | <b>Wasting hidden by organomegaly and fluid</b> | Start NG feeds; refer for transplant assessment.
+007 | X | 2026-12-16 | Gastrostomy in a cholestatic child with portal hypertension? | <b>Avoid – risk of peristomal varices</b> | Use NG.
+008 | A | 2026-12-16 | Pruritus ladder in childhood cholestasis (Alagille/PFIC)? | <b>Rifampicin → sertraline → IBAT inhibitor → diversion → transplant</b> | IBAT may move earlier where licensed.
+009 | X | 2026-12-16 | IBAT inhibitor after a Kasai to save the liver? | <b>No – trials failed (EMBARK, BOLD)</b> |
+010 | A | 2026-12-16 | Biliary atresia, resting SpO2 95%: next? | <b>Work up for hepatopulmonary syndrome (contrast echo)</b> | It changes transplant timing.
