@@ -1,4 +1,5 @@
 # lesson: Bilirubin
+# deepened: 2026-12-17
 001 | D | 2026-12-16 | Direct vs conjugated bilirubin: abnormal thresholds in a newborn (AAP 2022)? | <b>Direct >1.0 mg/dL; conjugated >0.3 mg/dL</b> | Know which assay your lab runs; the two are not interchangeable.
 002 | X | 2026-12-16 | Why is "direct >20% of total" a dangerous rule? | <b>~80% of newborns with biliary atresia have a ratio ≤0.2</b> | A large unconjugated total hides the direct fraction. Read the absolute value, never divide.
 003 | X | 2026-12-16 | Newborn: direct 1.4, total 12 mg/dL. Reassure? | <b>No – biliary atresia until proved otherwise</b> | Ratio is only 0.12, but the direct value is pathological.
@@ -11,3 +12,12 @@
 010 | D | 2026-12-16 | Crigler–Najjar I: which bilirubin:albumin molar ratio predicts brain injury? | <b>≥1.0 (or total ≥30 mg/dL)</b> | Check albumin with every bilirubin; avoid displacing drugs.
 011 | P | 2026-12-16 | When does phototherapy tend to fail in Crigler–Najjar I? | <b>Adolescence</b> | Body mass outgrows skin surface. Plan transplant before that.
 012 | T | 2026-12-16 | UGT1A1*28/*28 patient needs irinotecan: what do you do? | <b>Reduce the starting dose</b> | Atazanavir in the same genotype gives visible but harmless jaundice.
+013 | A | 2026-12-17 | Well newborn, normal stools, conjugated bilirubin 0.5–1.9 mg/dL. What do you do first? | <b>Look for infection; repeat within days to 2 weeks</b> | Most have no liver disease, but about 2% have a severe bacterial infection. Pale stools: start the atresia work-up.
+014 | X | 2026-12-17 | Lab changes from direct to conjugated bilirubin but keeps the 1.0 mg/dL cut-off. Danger? | <b>Cholestatic babies are missed</b> | Conjugated reads much lower: use 0.3 mg/dL.
+015 | X | 2026-12-17 | Jaundiced newborn with sepsis: which two antibiotics do you avoid? | <b>Ceftriaxone and sulfonamides</b> | They push bilirubin off albumin: free bilirubin rises while the total looks unchanged.
+016 | A | 2026-12-17 | Cholestatic infant with normal ALT, AST and GGT: which urine test before biopsy? | <b>Coproporphyrins (isomer I >80% = Dubin–Johnson)</b> | PFIC and bile acid synthesis defects also have normal GGT. Pale stools still need atresia excluded.
+017 | A | 2026-12-17 | Hepatitis A, week 3: ALT almost normal, INR normal, urine clear, still yellow. What do you do? | <b>Reassure – delta bilirubin</b> | It leaves with albumin over weeks and does not enter the urine.
+018 | D | 2026-12-17 | Suspected Gilbert: which tests must be normal before you reassure? | <b>Blood count, reticulocytes, ALT, ALP, GGT</b> | Direct bilirubin must be low. Genetic testing is not needed.
+019 | T | 2026-12-17 | Crigler–Najjar II: treatment, and what must the family avoid? | <b>Phenobarbital; avoid fasting and bilirubin-displacing drugs</b> | Kernicterus can still occur during an intercurrent illness.
+020 | D | 2026-12-17 | Bilirubin: how do you convert mg/dL to µmol/L? | <b>Multiply by 17</b> | 1 mg/dL ≈ 17 µmol/L; 5 mg/dL ≈ 85 µmol/L.
+021 | P | 2026-12-17 | Parents of a newborn with Crigler–Najjar I ask about gene therapy instead of transplant. Answer? | <b>Not yet an alternative; transplant is the cure</b> | A growing liver dilutes the vector, so the effect in infants may not last.

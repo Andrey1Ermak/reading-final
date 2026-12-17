@@ -1,0 +1,20 @@
+# lesson: MZ plus another disease and ER storage mimics
+# deepened: 2026-12-17
+001 | A | 2026-12-17 | 5-week-old, pale stools, high GGT, PiMZ. What does MZ change in your plan? | <b>Nothing – ultrasound today, then biopsy/cholangiogram</b> | About 1 in 30 cholestasis panels shows one Z allele, whatever the cause.
+002 | D | 2026-12-17 | Report says "PiMZ", but the A1AT level is as low as in ZZ. Next? | <b>Sequence SERPINA1 – hidden null or rare second allele</b> | A true MZ has about half to two-thirds of the normal level.
+003 | A | 2026-12-17 | Teenager with cystic fibrosis is PiMZ. What do you do with this result? | <b>Check spleen, platelets and liver stiffness every year</b> | One Z allele gives about five-fold odds of cirrhosis with portal hypertension in CF.
+004 | P | 2026-12-17 | Obese teenager is PiMZ. What do you tell the family? | <b>No proven harm now; real risk as an adult; weight can change</b> | Warn about alcohol. No different drug is needed.
+005 | P | 2026-12-17 | Well sibling found to be PiMZ. Liver follow-up? | <b>None in childhood</b> | In adolescence: advice on smoking, weight and alcohol.
+006 | X | 2026-12-17 | PiZZ infant in acute liver failure. Is A1AT deficiency the cause? | <b>Not alone – look for a second cause</b> | Infection, drug, Wilson, NBAS, mitochondrial disease. Repeat level and genotype if the story does not fit.
+007 | D | 2026-12-17 | Well 4-year-old: ALT 240 for a year, fibrinogen 52 mg/dL, INR 1.1. Diagnosis? | <b>Fibrinogen storage disease (FGG)</b> | In liver failure all clotting proteins fall and INR rises; here only one is missing.
+008 | A | 2026-12-17 | You suspect fibrinogen storage disease. Cheapest next test? | <b>Fibrinogen level in both parents</b> | Dominant: an affected parent can have a normal ALT. Then send FGG; some variants are de novo.
+009 | D | 2026-12-17 | Pink hepatocyte inclusions, PAS-D negative, low serum fibrinogen. Diagnosis? | <b>Fibrinogen storage disease</b> | A1AT globules are PAS-D positive. Confirm with fibrinogen stain, electron microscopy and FGG.
+010 | X | 2026-12-17 | Fibrinogen normal during a fever. Storage disease excluded? | <b>No – repeat when the child is well</b> | Fibrinogen is an acute-phase protein, like A1AT.
+011 | T | 2026-12-17 | Fibrinogen storage disease: when do you give fibrinogen concentrate? | <b>For bleeding or surgery only</b> | It does not treat the liver. Write the bleeding and surgery plan in advance.
+012 | T | 2026-12-17 | Fibrinogen storage disease: is carbamazepine proven? | <b>No – only a time-limited trial</b> | Set baseline, target and stop date first. Follow fibrosis, not only ALT.
+013 | D | 2026-12-17 | Raised ALT with very low LDL: which cheap test do you add? | <b>Fibrinogen</b> | Trapped fibrinogen holds apolipoprotein B, so storage disease can imitate hypobetalipoproteinaemia.
+014 | D | 2026-12-17 | Low ceruloplasmin, ATP7B negative, high ALP and LDL. Next test? | <b>Transferrin isoforms (glycosylation disorder)</b> | TMEM199, CCDC115, ATP6AP1. Send before chelation. Boy with immunodeficiency: ATP6AP1.
+015 | T | 2026-12-17 | Liver fibrosis, diarrhoea, hypoglycaemia, clots, normal development. Disease and treatment? | <b>MPI-CDG; oral mannose</b> | Helps quickly but may not stop the liver damage: keep following fibrosis.
+016 | X | 2026-12-17 | Raised ALT with low antithrombin: inherited thrombophilia? | <b>Think CDG first – send transferrin isoforms</b> | Antithrombin is low in almost all children with type I CDG.
+017 | D | 2026-12-17 | Ground-glass hepatocytes on a child's biopsy: what do you exclude first? | <b>Hepatitis B (HBsAg)</b> | Then drugs (transplant, oncology), glycogen storage type IV, fibrinogen.
+018 | A | 2026-12-17 | Biopsy for unexplained liver disease: what do you arrange with the pathologist beforehand? | <b>Tissue for electron microscopy</b> | Also PAS, PAS-D and stains for A1AT, fibrinogen and HBsAg. You cannot go back for it later.

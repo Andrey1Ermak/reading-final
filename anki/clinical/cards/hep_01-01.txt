@@ -1,4 +1,5 @@
 # lesson: Liver tests
+# deepened: 2026-12-17
 001 | D | 2026-12-16 | Biological upper limit of normal for ALT in children: boys vs girls? | <b>~26 U/L boys, ~22 U/L girls</b> | Hospital limits (median 53) were built on populations that already contained fatty liver.
 002 | X | 2026-12-16 | Obese teen, ALT 45 U/L, lab flags it "normal". What do you think? | <b>Abnormal</b> – about twice the true upper limit | Hospital cut-offs miss more than half of children with MASLD, HBV or HCV.
 003 | D | 2026-12-16 | GGT 120 U/L: normal or abnormal at 3 weeks? At 3 years? | <b>Normal at 3 weeks; ~7.5× ULN at 3 years</b> | GGT falls about tenfold after the neonatal period. Always use age-specific limits.
@@ -16,3 +17,13 @@
 015 | A | 2026-12-16 | ESPGHAN 2026: ALT 30–80 vs ≥80 U/L in an obese child: what next? | <b>30–80: repeat in 2–6 months; ≥80: investigate now</b> | Any red flag: refer at once.
 016 | A | 2026-12-16 | Child with persistently raised ALT: core first-line aetiology panel? | <b>CK, GGT, HBV/HCV, tTG-IgA + total IgA, IgG + autoantibodies incl. LKM1, ceruloplasmin, A1AT, TSH</b> | Adult ACG panel leaves out CK, LKM and routine coeliac serology.
 017 | P | 2026-12-16 | ALT still high after 6 months in a child: what fraction has a genetic disorder? | <b>About 1 in 3</b> | Wilson and muscular dystrophy lead the list.
+018 | D | 2026-12-17 | R ratio: formula, and cut-offs for hepatocellular and cholestatic? | <b>(ALT ÷ ULN) ÷ (ALP ÷ ULN); ≥5 hepatocellular, ≤2 cholestatic</b> | Between them: mixed. Use the ALP limit for the child's age and sex.
+019 | X | 2026-12-17 | 14-year-old boy, raised ALT, ALP 400 U/L. Cholestatic pattern? | <b>No – ALP is normal for him (limit ~525)</b> | In a 14-year-old girl the same value is 1.7× ULN. An adult limit makes every growing child look cholestatic.
+020 | D | 2026-12-17 | Well 8-year-old: isolated AST 95 three times, ALT and CK normal. Diagnosis and first cheap test? | <b>Macro-AST; measure the parents' AST</b> | Often familial and harmless. Confirm with PEG precipitation; no biopsy.
+021 | D | 2026-12-17 | ALT or AST >10,000 U/L: two liver causes, and which extra test? | <b>Paracetamol, ischaemia; add CK</b> | Rhabdomyolysis and heat stroke also do this: the liver may not be the source.
+022 | A | 2026-12-17 | ALT >15× ULN: four tests to add at once, besides INR? | <b>Paracetamol level, LDH, HSV PCR, echocardiogram</b> | Also think of autoimmune hepatitis presenting as acute liver failure.
+023 | X | 2026-12-17 | Cholestatic child with a normal ALP: what do you check before you accept it? | <b>Zinc</b> | ALP needs zinc, so deficiency can hide a raised value.
+024 | P | 2026-12-17 | Well toddler, very high ALP, all other tests normal. What do you tell the parents? | <b>Harmless; repeat ALP in 3–4 months, no imaging</b> | First confirm normal GGT, ALT, calcium, phosphate and vitamin D.
+025 | A | 2026-12-17 | Raised ALT in an obese child: which red flags mean immediate referral? | <b>Jaundice, long INR, confusion, big liver or spleen, poor growth</b> |
+026 | X | 2026-12-17 | Chronic hepatitis C with normal ALT: no risk of progression? | <b>Wrong – can reach cirrhosis with normal ALT</b> | The size of ALT hints at the cause, not at the prognosis.
+027 | D | 2026-12-17 | Girl, 13: bilirubin 20 mg/dL, ALP 40, AST 180, ALT 70, Hb 8.5 Coombs-negative, INR 2.4. Diagnosis? | <b>Wilson acute liver failure</b> | Call the transplant centre now; send ceruloplasmin and urinary copper, ask for a slit lamp.

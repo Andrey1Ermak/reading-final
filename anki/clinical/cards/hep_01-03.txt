@@ -1,4 +1,5 @@
 # lesson: Synthetic function
+# deepened: 2026-12-17
 001 | D | 2026-12-16 | Which clotting factor falls first in liver failure, and what is its half-life? | <b>Factor VII, 4–6 h</b> | That is why INR moves within hours, albumin over weeks.
 002 | D | 2026-12-16 | Factor V normal, factor VII low: diagnosis? | <b>Vitamin K deficiency</b> | Factor V is not vitamin K dependent. Both low = hepatocellular failure.
 003 | D | 2026-12-16 | Factors V and VII low, factor VIII LOW: diagnosis? | <b>DIC</b> | In liver failure factor VIII is normal or high.
@@ -12,3 +13,13 @@
 011 | X | 2026-12-16 | Can you trust birth vitamin K prophylaxis in a cholestatic infant? | <b>No, above all not oral regimens</b> | Give parenteral vitamin K on suspicion.
 012 | D | 2026-12-16 | INR normal: is vitamin K deficiency excluded? Better marker? | <b>No; PIVKA-II</b> | PIVKA-II stays high for days even after vitamin K is given.
 013 | D | 2026-12-16 | Two things that tip a stable cirrhotic into bleeding? | <b>Infection and renal failure</b> | Endogenous heparinoids and platelet dysfunction. Treat these, not the INR.
+014 | D | 2026-12-17 | Paediatric acute liver failure: INR threshold with and without encephalopathy? | <b>≥1.5 with; ≥2.0 without</b> | Count only the INR measured after parenteral vitamin K.
+015 | X | 2026-12-17 | Newborn INR slightly above the adult range: coagulopathy? | <b>Not necessarily – use neonatal ranges</b> | Vitamin K-dependent factors and natural anticoagulants both start at about half of adult levels.
+016 | X | 2026-12-17 | INR 1.4 at one hospital, 1.9 at another the same day. Is the liver worse? | <b>Not necessarily – labs differ</b> | Follow the trend in one laboratory and record which one.
+017 | T | 2026-12-17 | 7-week-old, intracranial bleed, INR >5, pale stools. IV vitamin K given. What else do you consider? | <b>Prothrombin complex concentrate</b> | The bleed is life-threatening. Then conjugated bilirubin and urgent hepatology referral.
+018 | X | 2026-12-17 | Boy with cirrhosis, INR 1.8, new portal vein thrombosis. Does INR forbid anticoagulation? | <b>No – INR does not measure the natural anticoagulants</b> | The hepatology team decides on its own merits.
+019 | T | 2026-12-17 | Cirrhosis with active bleeding: platelet and fibrinogen targets (AGA, adults)? | <b>Platelets >50 × 10⁹/L; fibrinogen >120 mg/dL</b> | Not for routine correction before procedures: AASLD and EASL advise against it.
+020 | D | 2026-12-17 | Critically ill cirrhosis: which extreme values do predict major bleeding? | <b>Platelets <30, fibrinogen <60 mg/dL, aPTT >100 s</b> | Adult data. Milder abnormalities do not predict it.
+021 | X | 2026-12-17 | Cholestatic infant on hydrolysed formula: which deficiency is easily missed? | <b>Vitamin K</b> | Risk is far higher than on regular formula. Formula feeding does not mean protected.
+022 | T | 2026-12-17 | Parents refuse IM vitamin K at birth: oral schedule (ESPGHAN)? | <b>2 mg at birth, at 4–6 days and at 4–6 weeks</b> | IM 1 mg is preferred. Oral is unsuitable in cholestasis, prematurity or malabsorption.
+023 | X | 2026-12-17 | Child in acute liver failure does not meet the Clichy criteria. Reassured? | <b>No – they miss about half of children who die or need a graft</b> | King's criteria over-call. Follow the trend with the transplant centre.

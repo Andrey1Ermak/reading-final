@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 635 cards, 82 lessons.
+Current build: 682 cards, 83 lessons.
+
+## 2026-12-17 (+47)
+
+- 01-01 Liver tests: 10
+- 01-02 Bilirubin: 9
+- 01-03 Synthetic function: 10
+- 06-13 MZ plus another disease and ER storage mimics: 18
 
 ## 2026-12-16 (+635)
 
