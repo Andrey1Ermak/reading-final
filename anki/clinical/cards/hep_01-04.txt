@@ -1,4 +1,5 @@
 # lesson: Histology patterns
+# deepened: 2026-12-18
 001 | D | 2026-12-16 | Interface hepatitis in a child: name 5 causes. | <b>AIH, autoimmune sclerosing cholangitis, Wilson, HBV/HCV, drugs</b> | It is a pattern, not a diagnosis. Drugs: minocycline, nitrofurantoin.
 002 | X | 2026-12-16 | AIH suspected, biopsy has no plasma cell excess. Excluded? | <b>No – absent in about 1 in 3</b> | Plasma cells support AIH; absence does not rule it out.
 003 | P | 2026-12-16 | What share of children with AIH are already cirrhotic at presentation? | <b>More than 1 in 3 (38%)</b> |
@@ -13,3 +14,9 @@
 012 | X | 2026-12-16 | Normal duct count at 6 weeks: is Alagille excluded? | <b>No</b> | Up to 40% of infants have no paucity at presentation. Genotype, do not wait.
 013 | D | 2026-12-16 | Ductular cholestasis ("cholangitis lenta") on biopsy: think of what? | <b>Sepsis</b> | Find the source; this is not an indication for laparotomy.
 014 | D | 2026-12-16 | Zone 3 necrosis in a teenager: besides paracetamol, what? | <b>Acute AIH, ischaemia, congestion</b> | Send IgG, autoantibodies, drug level, echo.
+015 | X | 2026-12-18 | Report: "not typical of AIH" – no rosettes or emperipolesis. AIH less likely? | <b>No – they mark severity, not cause</b> | Plasma cell clusters and Kupffer cell hyaline globules separate AIH better.
+016 | A | 2026-12-18 | Interface hepatitis in a teenager on minocycline. How do you separate drug from AIH? | <b>Stop the drug and follow the course</b> | Histology can be identical; eosinophils help only sometimes.
+017 | D | 2026-12-18 | Isolated midzonal (zone 2) necrosis on a biopsy. What do you ask? | <b>Travel history: dengue, yellow fever</b> |
+018 | D | 2026-12-18 | Older child: bile plugs in ducts, ductular reaction, portal oedema. Think of? | <b>Large-duct obstruction: stone or choledochal cyst</b> | In an infant the same pattern is biliary atresia until proven otherwise.
+019 | D | 2026-12-18 | Low-GGT infant cholestasis, claudin-1 immunostain lost. Gene? | <b>TJP2</b> | Send the cholestasis gene panel at the same time.
+020 | A | 2026-12-18 | Three things to tell the pathologist with every biopsy? | <b>The child's age, the GGT, your question</b> | The same picture means different things at 6 weeks and at 16 years.

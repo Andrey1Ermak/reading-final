@@ -1,0 +1,8 @@
+# lesson: Block 6 synthesis
+# deepened: 2026-12-18
+001 | D | 2026-12-18 | PiZZ, age 6: ALT and GGT normal, spleen 3 cm, platelets 118. What is it? | <b>Definite portal hypertension</b> | Spleen >2 cm plus platelets <150. Back to regular follow-up, varices plan, transplant-centre visit.
+002 | D | 2026-12-18 | Obese 15-year-old referred with "MZ liver disease". Your diagnosis? | <b>MASLD, with PiMZ as a modifier</b> | One Z allele is a finding to explain, not an explanation. Treat weight and glucose, re-stage in a year, test the parents.
+003 | A | 2026-12-18 | PiZZ child needs a living donor: lean MZ mother, obese MZ father, MM aunt. Whom first? | <b>The MM aunt</b> | Genotype willing relatives early. Keep the lean MZ mother in reserve, with explicit consent (EASL: MZ donor only as a last resort).
+004 | D | 2026-12-18 | PiSZ child: how worried are you about the liver? | <b>Little in childhood; stage only with obesity or alcohol</b> | No Swedish SZ infant had clinical liver disease. Main focus: lung counselling.
+005 | A | 2026-12-18 | PiZZ adolescent: what do you discuss with them alone? | <b>Smoking, vaping, dusty careers</b> | Also alcohol and weight for the liver.
+006 | X | 2026-12-18 | Liver nodule in a PiZZ adult without cirrhosis: HCC unlikely? | <b>No – Z liver cancer often arises without cirrhosis</b> | 16 of 29 Swedish ZZ liver cancers had no recognised prior cirrhosis. Work the nodule up.

@@ -1,4 +1,5 @@
 # lesson: Liver biopsy
+# deepened: 2026-12-18
 001 | D | 2026-12-16 | Minimum portal tracts to diagnose vs to stage? | <b>6 to diagnose, ≥11 to stage (≥10 for biliary atresia)</b> | Short cores under-stage fibrosis.
 002 | D | 2026-12-16 | In which cholestatic infant diagnosis is biopsy NOT required? | <b>A1AT deficiency</b> | Phenotype or genotype is enough.
 003 | A | 2026-12-16 | AIH: two moments when you biopsy? | <b>At presentation, and before stopping treatment</b> | The second after a sustained biochemical remission.
@@ -11,3 +12,13 @@
 010 | A | 2026-12-16 | Coagulopathy and ascites, tissue essential: which route? | <b>Transjugular</b> | Cores are thin: take ≥2 cores. HVPG at the same sitting.
 011 | X | 2026-12-16 | Acute liver failure: should you biopsy routinely? | <b>No</b> | Rarely changes care and carries high risk. Only transjugular if AIH or Wilson would change treatment.
 012 | A | 2026-12-16 | Infant <10 kg needs percutaneous biopsy: technical extra? | <b>Plug the tract</b> |
+013 | X | 2026-12-18 | Possible atresia: biopsy postponed a week for an anaesthetic slot. Accept? | <b>No – the biopsy must never delay the Kasai</b> | Consider local anaesthesia, or biopsy with the cholangiogram in theatre.
+014 | A | 2026-12-18 | Normal-GGT PFIC, gene panel diagnostic. Why still biopsy? | <b>To exclude cirrhosis before biliary diversion</b> | Diversion is worth doing only before cirrhosis.
+015 | A | 2026-12-18 | Where does the biopsy core go at the bedside? | <b>Formalin, snap-frozen −80 °C, glutaraldehyde, unfixed core for copper</b> | Divided once: there is no second chance. Decide the question before the needle.
+016 | X | 2026-12-18 | INR 1.7 despite vitamin K, biopsy needed. Give FFP first? | <b>Usually not – change the route (transjugular or plugged)</b> | Guidelines conflict; no safe INR is published. Young age predicts bleeding better than INR.
+017 | D | 2026-12-18 | Strongest risk factor for a major biopsy complication? | <b>Acute liver failure</b> | Also a focal lesion, LMWH, infancy (sedation) and cancer.
+018 | X | 2026-12-18 | Liver mass in a child: open biopsy to get more tissue? | <b>No – percutaneous core through normal liver</b> | Open biopsy: 36% transfused. Sample lesion and background. HCC: biopsy only if imaging cannot decide (track seeding).
+019 | X | 2026-12-18 | HBV teen: 1 cm core, 5 portal tracts, fibrosis stage 1. Mild disease? | <b>Not yet – read as "at least stage 1"</b> | Staging needs ≥11 tracts. Add elastography; repeat with a 16 G needle if the decision depends on it.
+020 | D | 2026-12-18 | New abdominal bruit or portal hypertension signs after a liver biopsy. Think? | <b>Arteriovenous fistula</b> |
+021 | A | 2026-12-18 | Infant fasting for a liver biopsy, at risk of hypoglycaemia. What do you start? | <b>A glucose infusion during the fast</b> | Also IV vitamin K at least 6 h before.
+022 | A | 2026-12-18 | Paediatric MASLD: four reasons to biopsy? | <b>Uncertain diagnosis, ALT ≥2× ULN, possible advanced fibrosis, positive autoantibodies</b> | Autoantibodies: exclude AIH or drug injury.

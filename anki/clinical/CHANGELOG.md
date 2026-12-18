@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 682 cards, 83 lessons.
+Current build: 711 cards, 84 lessons.
+
+## 2026-12-18 (+29)
+
+- 01-04 Histology patterns: 6
+- 01-05 Fibrosis and stains: 7
+- 01-06 Liver biopsy: 10
+- 06-14 Block 6 synthesis: 6
 
 ## 2026-12-17 (+47)
 

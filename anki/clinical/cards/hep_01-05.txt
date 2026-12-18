@@ -1,4 +1,5 @@
 # lesson: Fibrosis and stains
+# deepened: 2026-12-18
 001 | D | 2026-12-16 | Congestive fibrosis (Fontan, Budd–Chiari): where does scar bridge? | <b>Central to central</b> | Biliary disease bridges portal to portal; hepatitic disease portal to central.
 002 | X | 2026-12-16 | Congenital hepatic fibrosis: why is it NOT cirrhosis? | <b>No regenerative nodules; normal synthetic function</b> | The problem is portal hypertension and cholangitis.
 003 | D | 2026-12-16 | Typical paediatric MASH pattern: which zone? | <b>Zone 1 (portal)</b> | Adult pattern is zone 3 perisinusoidal. Ask for NASH CRN stage 1c.
@@ -10,3 +11,10 @@
 009 | X | 2026-12-16 | BSEP immunostain is normal: is PFIC2 excluded? | <b>No</b> | Some missense variants stain normally but do not transport.
 010 | P | 2026-12-16 | Can fibrosis regress after a successful Kasai? | <b>Yes – in about 40%</b> | Regression goes with much better native-liver survival.
 011 | X | 2026-12-16 | Can you compare an Ishak 4 with a METAVIR F4? | <b>No – different scales</b> | Ishak 6 = METAVIR F4. Never average or cross-compare systems.
+012 | A | 2026-12-18 | Fontan biopsy: central-to-central bridging plus portal fibrosis. What do you tell cardiology? | <b>Portal fibrosis marks a higher right atrial pressure</b> | Ask for a congestive hepatic fibrosis score; Ishak was not built for this scar.
+013 | X | 2026-12-18 | Repeat biopsy on treatment shows the same stage. Not improving? | <b>Not necessarily – ask if septa look regressive</b> | Thin perforated septa and minute nodules mean repair.
+014 | X | 2026-12-18 | Obese teen: 9 mm core, 5 portal tracts, NAS 3, stage 1c: "not steatohepatitis". Accept? | <b>No – short core under-stages; NAS ignores portal inflammation</b> | Ask about zone 1 changes and portal inflammation. Scores do not make the diagnosis.
+015 | D | 2026-12-18 | "Cirrhosis" on biopsy after acute liver failure. Which stains check it? | <b>Reticulin and elastic</b> | Post-necrotic collapse mimics cirrhosis; fresh collapse has no elastic fibres.
+016 | X | 2026-12-18 | Report says only "F4". Is the portal pressure risk known? | <b>No – ask septal width (Laennec 4A–C) or CPA</b> | Broad septa or CPA ≥14% point to clinically significant portal hypertension (adults).
+017 | X | 2026-12-18 | Teen with interface hepatitis, liver copper 120 µg/g. Wilson excluded? | <b>No – lower but raised copper needs confirmation</b> | At 75 µg/g sensitivity rises to 96.5%. Urine copper, eye exam, ATP7B.
+018 | A | 2026-12-18 | Low ceruloplasmin, rhodanine negative, no core kept for copper. Next? | <b>24-h urine copper, Kayser–Fleischer check, ATP7B</b> | Do not start steroids for AIH before Wilson is addressed.
