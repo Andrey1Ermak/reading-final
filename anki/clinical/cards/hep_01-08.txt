@@ -1,4 +1,5 @@
 # lesson: CT, MRI, MRCP, HIDA
+# deepened: 2026-12-19
 001 | D | 2026-12-16 | HIDA in a cholestatic infant: what does bowel excretion mean? And no excretion? | <b>Excretion: atresia very unlikely. No excretion: non-specific</b> | Paucity, hepatitis, PiZZ, prematurity and PN also fail to excrete.
 002 | X | 2026-12-16 | Should you give 5 days of phenobarbital before HIDA? | <b>No</b> | No randomised benefit; costs days before the Kasai.
 003 | D | 2026-12-16 | Infant MRCP: duct seen vs not seen? | <b>Seen: atresia excluded. Not seen: proves nothing</b> | Specificity only ~36%.
@@ -11,3 +12,12 @@
 010 | A | 2026-12-16 | Bile leak suspected after transplant: which functional test? | <b>HIDA or gadoxetate MRI</b> | Ultrasound first for a collection.
 011 | A | 2026-12-16 | Infant <4 months needs an MRI: how do you avoid anaesthesia? | <b>Feed-and-wrap</b> | Works in ~95%.
 012 | X | 2026-12-16 | Why avoid multiphase abdominal CT in a child with a liver mass? | <b>Highest-dose paediatric scan; MRI answers better</b> | If CT is needed: child protocol, one phase.
+013 | X | 2026-12-19 | 5-week-old: HIDA no excretion at 24 h after 5 days phenobarbital. Plan Kasai next week? | <b>No – liver biopsy now; cholangiogram if suggestive</b> | Non-excretion is non-specific. Only bowel excretion changes management.
+014 | X | 2026-12-19 | Ex-32-week infant on PN: MRCP 'CBD not seen, suggests atresia'. How much weight? | <b>Very little – biopsy, then cholangiogram if needed</b> | Duct <1.2 mm, no filling pressure, little bile. Prematurity and PN raise false positives.
+015 | A | 2026-12-19 | HIDA in a cholestatic liver: which tracer, and why? | <b>Mebrofenin – highest hepatic extraction</b> | About 98% vs 88% for disofenin. Too little activity gives a false 'no excretion'.
+016 | X | 2026-12-19 | Commonest error when reading HIDA as 'excreting'? | <b>Urinary or gastric activity mistaken for bowel</b> | Lateral views and an empty bladder avoid it. Keep the 24-h image.
+017 | D | 2026-12-19 | Cholestatic infant: which test is high in both sensitivity and specificity for atresia? | <b>Liver biopsy</b> | HIDA and MRCP are rule-out tests. The decision to operate comes from biopsy or cholangiogram.
+018 | A | 2026-12-19 | Choledochal cyst >30 mm: what may MRCP miss, and what then? | <b>The pancreaticobiliary common channel; intraoperative cholangiogram</b> | Large cysts often hide the junction.
+019 | P | 2026-12-19 | Parents of a child with PSC ask about routine scans for bile duct cancer. Your answer? | <b>Cancer is rare in children, about 1%</b> | Routine surveillance is not justified by cancer risk as in adults; image for clinical change.
+020 | P | 2026-12-19 | Parents ask: is one short anaesthetic for an MRI harmful to the brain? | <b>A single short GA did not affect IQ at 5 years</b> | FDA: discuss GA >3 h or repeated GA under 3 y. Book the MRI only if it changes the plan.
+021 | D | 2026-12-19 | Girl 9, 4-cm lesion, normal LFTs: it takes up gadoxetate in the hepatocyte phase. Likely? | <b>Focal nodular hyperplasia – often no biopsy needed</b> | An adenoma usually stays dark. Avoid three-phase CT.

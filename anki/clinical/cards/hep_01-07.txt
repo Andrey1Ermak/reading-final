@@ -1,4 +1,5 @@
 # lesson: Ultrasound and Doppler
+# deepened: 2026-12-19
 001 | A | 2026-12-16 | Ultrasound for infant cholestasis: preparation, and who must NOT fast? | <b>Fast ~4 h; not the hypoglycaemic/hypopituitary infant</b> | A fed, contracted gallbladder mimics atresia.
 002 | D | 2026-12-16 | Gallbladder "ghost triad" of biliary atresia? | <b>Length <1.9 cm, no smooth echogenic mucosa, irregular contour</b> |
 003 | D | 2026-12-16 | Triangular cord sign: cut-off, and how do you use it? | <b>>4 mm. Act on a positive, ignore a negative</b> | Specificity 97–100%, sensitivity only 23–85%.
@@ -14,3 +15,13 @@
 013 | A | 2026-12-16 | How often do you Doppler a new paediatric graft? | <b>Daily in week 1, then whenever enzymes rise</b> | Hepatic artery thrombosis occurs in ~7%; about half lose the graft.
 014 | X | 2026-12-16 | Portal vein velocity 130 cm/s on day 1 vs at 1 year after transplant? | <b>Can be normal on day 1; abnormal at 1 year</b> | Use day-specific ranges.
 015 | A | 2026-12-16 | EHPVO on Doppler: what must the radiologist report next? | <b>Is the Rex recess (left portal vein) patent?</b> | Patent = meso-Rex bypass candidate.
+016 | A | 2026-12-19 | 5-week-old, pale stools, fed 1 h before scan: small irregular gallbladder, no cord. Reassured? | <b>No – refast, linear probe; biopsy or cholangiogram now</b> | A fed gallbladder mimics a ghost, and a negative cord changes nothing.
+017 | D | 2026-12-19 | Thick gallbladder wall in a cholestatic infant points to? | <b>Neonatal hepatitis rather than atresia</b> | In one series a thick wall was seen only in infants without atresia.
+018 | A | 2026-12-19 | First scan normal, stools still pale at follow-up. What about the ultrasound? | <b>Repeat it – the gallbladder can lag the disease</b> | A normal gallbladder at 6 weeks can be a ghost at 8. Do not let it delay biopsy or cholangiogram.
+019 | A | 2026-12-19 | Which probe must the sonographer use for the cord and hilar duct? | <b>High-frequency linear probe, 12–15 MHz</b> | A standard abdominal probe misses them.
+020 | D | 2026-12-19 | Child with end-stage liver disease: portal vein flow pulses with the heart. Suggests? | <b>Portal hypertension, not right-heart disease</b> | The adult rule (tricuspid regurgitation) does not hold in children with liver disease.
+021 | X | 2026-12-19 | Platelet : spleen z-score suggests no varices. Skip endoscopy? | <b>No – use it to prioritise, not to skip</b> | Negative predictive value only about 2 in 3.
+022 | A | 2026-12-19 | Congenital portosystemic shunt found on Doppler: which test, which decision? | <b>Echo for pulmonary hypertension; consider closure</b> | Risks: encephalopathy, liver nodules and adenomas, pulmonary hypertension.
+023 | X | 2026-12-19 | Day 4 after LT: HA RI 0.48, PV 130 cm/s, LFTs improving. Go to angiography? | <b>No – near normal for the day; repeat Doppler tomorrow</b> | Look for tardus parvus, measure the PV anastomosis. Act if enzymes rise.
+024 | D | 2026-12-19 | After LT: portal anastomosis diameter that suggests stenosis? | <b>Below 3.5 mm</b> | Left-lobe graft: an umbilical portion >1.5 cm can be the only clue.
+025 | D | 2026-12-19 | Atresia after Kasai: Doppler signs of deterioration (Hannover)? | <b>PV Vmax <16 cm/s, flat HV wave, HA RI ≥0.8</b> | Not validated elsewhere, not in PELD: a reason to talk to the transplant team early.

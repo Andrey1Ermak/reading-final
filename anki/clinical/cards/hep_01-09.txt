@@ -1,4 +1,5 @@
 # lesson: Elastography
+# deepened: 2026-12-19
 001 | D | 2026-12-16 | Normal liver stiffness (VCTE) in a child? | <b>Below ~5.5 kPa</b> |
 002 | D | 2026-12-16 | Three non-fibrotic causes of stiffness >15 kPa? | <b>Inflammation, extrahepatic cholestasis, venous congestion</b> | Plus recent food, infiltration, sedation.
 003 | X | 2026-12-16 | AIH at onset, ALT 800, VCTE 19 kPa: "cirrhosis"? | <b>Cannot be called</b> | Repeat once ALT <2× ULN; biopsy gives today's stage.
@@ -9,3 +10,13 @@
 008 | X | 2026-12-16 | Can you compare MRE kPa with FibroScan kPa? | <b>No – different scales</b> | MRE reads about one-third.
 009 | D | 2026-12-16 | VCTE validity criteria? | <b>≥10 valid shots, IQR/median ≤30%</b> | Probe by thorax: S1 <45, S2 45–75, M >75 cm.
 010 | X | 2026-12-16 | Can CAP grade steatosis in a child? | <b>No – separates fat from no fat only</b> |
+011 | A | 2026-12-19 | Infant cannot fast 4 h for elastography. How do you prepare? | <b>Scan just before the next feed</b> | Stiffness rises for up to about 60 min after a meal.
+012 | X | 2026-12-19 | Child scanned under sedation with an S probe. Effect on the value? | <b>Both raise the measured stiffness</b> | The report must name method, probe and vendor.
+013 | X | 2026-12-19 | LSM rose 15% between visits, different operators. Real change? | <b>Not necessarily – operators differ by up to about ±32%</b> | Same machine and probe; read the trend, not one step.
+014 | X | 2026-12-19 | This year's 2D-SWE vs last year's FibroScan in kPa. Compare them? | <b>No – each platform has its own normal</b> | 2D-SWE reads lower than pSWE and VCTE in the same child.
+015 | A | 2026-12-19 | Choledochal malformation, LSM 16 kPa. Interpret as fibrosis? | <b>Not before drainage – obstruction stiffens the liver</b> | Stiffness falls within days of drainage.
+016 | X | 2026-12-19 | Cholestatic infant, low stiffness. Delay the cholangiogram? | <b>No – stiffness ranks risk, never decides</b> | About 1 in 5 infants without atresia also read stiff. Biopsy and cholangiogram decide.
+017 | A | 2026-12-19 | Child with CF: how to use elastography for CFLD? | <b>VCTE plus APRI, not stiffness alone</b> | About 5.5–6 kPa or more with raised APRI makes CFLD likely; 8.7 kPa suggests F3–F4.
+018 | X | 2026-12-19 | After liver transplant, VCTE low. Skip the protocol biopsy? | <b>No – only weakly reassuring</b> | Read it with ALT and Doppler.
+019 | X | 2026-12-19 | When does standard MR elastography fail? | <b>Iron overload: R2* above about 76 s⁻¹ at 1.5 T</b> | Think of transfused or iron-loaded children.
+020 | A | 2026-12-19 | When choose MR elastography over ultrasound elastography? | <b>MRI needed anyway, or US fails: obesity, ascites, narrow window</b> | MRE kPa is shear stiffness: never compare with ultrasound kPa.

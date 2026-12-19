@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 711 cards, 84 lessons.
+Current build: 758 cards, 85 lessons.
+
+## 2026-12-19 (+47)
+
+- 01-07 Ultrasound and Doppler: 10
+- 01-08 CT, MRI, MRCP, HIDA: 9
+- 01-09 Elastography: 10
+- 07-01 Copper physiology and why copper accumulates: 18
 
 ## 2026-12-18 (+29)
 
