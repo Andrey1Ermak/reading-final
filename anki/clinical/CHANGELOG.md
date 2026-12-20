@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 758 cards, 85 lessons.
+Current build: 806 cards, 86 lessons.
+
+## 2026-12-20 (+48)
+
+- 01-10 Serum fibrosis markers: 10
+- 01-11 Genetic testing: 10
+- 01-12 Nutrition in cholestasis: 10
+- 07-02 Wilson disease clinical phenotypes in children: 18
 
 ## 2026-12-19 (+47)
 

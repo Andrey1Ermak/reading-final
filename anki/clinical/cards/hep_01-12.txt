@@ -1,4 +1,5 @@
 # lesson: Nutrition in cholestasis
+# deepened: 2026-12-20
 001 | T | 2026-12-16 | Energy target in a cholestatic infant? | <b>130% of requirement for age</b> | Titrate to arm circumference and length, not weight.
 002 | T | 2026-12-16 | Protein target in cholestasis or cirrhosis? When do you restrict? | <b>2–4 g/kg/day; restrict only in severe encephalopathy, 2–3 days at most</b> |
 003 | T | 2026-12-16 | MCT share of fat: start and maximum? | <b>Start 30%; never >80%</b> | Too much MCT causes essential fatty acid deficiency.
@@ -13,3 +14,13 @@
 012 | P | 2026-12-16 | Infant after Kasai, bilirubin still >2 mg/dL, on a standard multivitamin. What do you assume? | <b>Deficient in at least one vitamin</b> | Supplement vitamins individually.
 013 | A | 2026-12-16 | When do you start tube feeding in cholestasis? | <b>Oral goals unmet >2 weeks or poor anthropometry for 2–4 weeks</b> | Overnight continuous NG feeds. PN if enteral fails. Varices are not a reason to withhold.
 014 | A | 2026-12-16 | Before starting an IBAT inhibitor: which baseline labs? | <b>Vitamins A, D, E, INR, liver panel</b> | The drug can worsen fat absorption.
+015 | T | 2026-12-20 | On TPGS: when do you give vitamins A, D and K? | <b>At the same time as TPGS</b> | TPGS forms its own micelles and carries the other vitamins across the gut.
+016 | D | 2026-12-20 | Best test for vitamin A deficiency in cholestasis? | <b>Retinol:RBP molar ratio; <0.8 = deficient</b> | If retinol <20 µg/dL, a modified relative dose response confirms it.
+017 | X | 2026-12-20 | Cholestatic child with rickets, INR normal. Vitamin K adequate? | <b>Not proven – give vitamin K anyway</b> | INR shows clotting factors are made, not enough K for bone. PIVKA-II is more sensitive.
+018 | A | 2026-12-20 | Simplest lab trigger to intensify vitamins and check levels monthly? | <b>Total bilirubin above 2 mg/dL</b> | It predicts deficiency better than serum bile acids.
+019 | D | 2026-12-20 | Suspected essential fatty acid deficiency: what do you measure? | <b>Linoleic, alpha-linolenic, EPA, DHA against age ranges</b> | Triene:tetraene ratio >0.2 alone is not enough. Test if symptoms or vitamins refractory.
+020 | T | 2026-12-20 | Cholestasis: fat and carbohydrate share of energy? | <b>Fat 30–50%; carbohydrate 40–60%</b> | Avoid long fasts: glycogen stores are small.
+021 | A | 2026-12-20 | Vitamin levels will not correct despite higher doses. What do you review? | <b>The drug list: cholestyramine, diuretics</b> | Cholestyramine binds fat-soluble vitamins; diuretics waste minerals.
+022 | A | 2026-12-20 | Child listed for transplant: why measure length and weight with care? | <b>Refit PELD counts each step of growth failure</b> | Down to z −5; small differences move the child on the list.
+023 | D | 2026-12-20 | 25-OH vitamin D level defining deficiency in cholestatic children (ChiLDReN)? | <b>Below 15 ng/mL</b> | The 2019 paper's printed target has a unit error: check units. EASL (adults): supplement <20, aim >30.
+024 | X | 2026-12-20 | Pale, formed stools. Parents say no greasy stools. Fat absorbed? | <b>No – steatorrhoea can be silent</b> | Judge fat loss by growth, skinfold and vitamins, not stool look.

@@ -1,4 +1,5 @@
 # lesson: Genetic testing
+# deepened: 2026-12-20
 001 | A | 2026-12-16 | Cholestatic infant: which genetic test first? If critically ill? | <b>Broad NGS panel or trio exome; rapid trio genome in ICU</b> | Not genes one by one.
 002 | D | 2026-12-16 | Why send the parents with the child (trio)? | <b>Phases two recessive variants; detects de novo</b> | Roughly doubles the odds of a diagnosis.
 003 | X | 2026-12-16 | One pathogenic variant + one VUS in ABCB11. Diagnosis made? | <b>No – a hypothesis</b> | Phase with parents, then immunostain and biochemistry.
@@ -11,3 +12,13 @@
 010 | A | 2026-12-16 | Negative exome, phenotype persists: when do you re-analyse? | <b>By 3 years (EASL), or go to genome</b> |
 011 | X | 2026-12-16 | JAG1 sequencing negative: is Alagille excluded? | <b>No – add deletion analysis and NOTCH2</b> |
 012 | X | 2026-12-16 | PFIC2 with two null alleles (BSEP3): is an IBAT inhibitor useful? | <b>No – not expected to work</b> | Needs residual BSEP to act.
+013 | X | 2026-12-20 | Indeterminate PALF meets transplant criteria; rapid genome pending. Wait for it? | <b>No – list now, sequence in parallel</b> | The result often arrives after the decision; send it before or alongside listing.
+014 | A | 2026-12-20 | Indeterminate or recurrent PALF: which genetic test? | <b>Rapid trio genome or exome, not a cholestasis panel</b> | Mitochondrial and NBAS genes are mostly not on cholestasis panels.
+015 | X | 2026-12-20 | Acute liver dysfunction, rapid genome negative. What next? | <b>Look again for a drug or toxin</b> | Several negatives in children turned out to be toxic exposures.
+016 | X | 2026-12-20 | POLG disease: which drug must never be given? | <b>Valproate</b> | It can trigger fatal liver failure (FDA boxed warning). Neurological course weighs on transplant.
+017 | X | 2026-12-20 | One pathogenic variant + one VUS: offer cascade testing to relatives on the VUS? | <b>No – resolve the VUS first</b> | Parents for phase, biopsy immunostaining, biochemistry.
+018 | A | 2026-12-20 | VUS in ABCB11 or ABCB4: which liver test can help resolve it? | <b>BSEP or MDR3 immunostaining on biopsy</b> | GGT and serum bile acids must also fit the gene. In silico tools only support.
+019 | X | 2026-12-20 | Older child, raised ALT, one heterozygous ABCB4 variant. Cause found? | <b>No – at most a co-factor</b> | Do not call a single ABCB4 variant the cause; keep looking.
+020 | A | 2026-12-20 | Older child, unexplained raised ALT or cholestasis. Which genetic test? | <b>Exome with liver-focused analysis</b> | Think ATP7B, ABCB4 and heterozygous co-factors.
+021 | A | 2026-12-20 | Sending an exome: what must go with the blood? | <b>A detailed clinical description</b> | The lab can only read variants against the phenotype it is given.
+022 | P | 2026-12-20 | Parents ask what a VUS result means. What do you say? | <b>Not a diagnosis; most turn out benign</b> | Reclassification takes about two years; plan to recontact the family.

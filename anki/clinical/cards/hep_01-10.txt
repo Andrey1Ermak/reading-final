@@ -1,4 +1,5 @@
 # lesson: Serum fibrosis markers
+# deepened: 2026-12-20
 001 | D | 2026-12-16 | APRI formula? | <b>(AST ÷ AST ULN) ÷ platelets × 100</b> | It sees injury plus portal hypertension, not collagen.
 002 | X | 2026-12-16 | Why does FIB-4 fail in children? | <b>It multiplies by age</b> | The score collapses; adult cut-offs falsely reassure.
 003 | X | 2026-12-16 | Obese teen, FIB-4 <1.3: fibrosis excluded? | <b>No</b> | ESPGHAN 2026 and AASLD 2025 advise against adult scores in paediatric MASLD.
@@ -8,3 +9,13 @@
 007 | X | 2026-12-16 | Why is ELF unreliable in children? | <b>Growth raises hyaluronic acid and PIIINP</b> | Only ~6% of healthy children fall in the adult reference range.
 008 | A | 2026-12-16 | Child after Kasai: APRI rising, platelets falling. Next? | <b>Consider screening endoscopy</b> | Use APRI as a trend, not as a stage.
 009 | D | 2026-12-16 | Which simple lab trend signals portal hypertension in any chronic liver disease? | <b>Falling platelets, even within normal range</b> |
+010 | X | 2026-12-20 | Teen with MASLD: which plain test did no serum fibrosis score beat? | <b>ALT above 50 IU/L</b> | If fibrosis must be assessed, use VCTE or MR elastography, not APRI, FIB-4, PNFS or ELF.
+011 | X | 2026-12-20 | AIH flare, APRI in the cirrhosis range. Act on it? | <b>No – wait for remission, then elastography</b> | Inflammation raises AST and looks like scar.
+012 | X | 2026-12-20 | Your lab's AST ULN is 30; the paper's cut-off used 40. Compare APRI directly? | <b>No – correct for the ULN first</b> | ULN 30 gives an APRI about one-third higher for the same child.
+013 | X | 2026-12-20 | Inflamed infant, platelets very high, APRI low. Reassured? | <b>No – reactive thrombocytosis pulls APRI down</b> | It can hide significant disease.
+014 | X | 2026-12-20 | Child on chemotherapy, low platelets, APRI high. Interpretation? | <b>Uninterpretable</b> | Same in sepsis or ITP: platelets are low for a non-liver reason.
+015 | P | 2026-12-20 | Biliary atresia at Kasai: APRI suggesting cirrhosis? APRI with best outlook? | <b>≥1.22 suggests cirrhosis; <0.43 best outlook</b> | At Kasai APRI reads ductular reaction; use it for prognosis, not as a stage.
+016 | X | 2026-12-20 | Cholestatic infant, MMP-7 low. Delay the cholangiogram? | <b>No – never delay it</b> | A high MMP-7 raises urgency; a low one does not exclude atresia.
+017 | X | 2026-12-20 | Infant 6 weeks old with a high GPR. Meaning? | <b>Uninterpretable – infant GGT is physiologically high</b> | GPR is meaningless in the first months of life.
+018 | A | 2026-12-20 | Adolescent with HBV, no elastography: APRI thresholds (WHO 2024)? | <b>>0.5 significant fibrosis; >1.0 cirrhosis</b> | >0.5 flags treatment eligibility. Do not extend to young children.
+019 | X | 2026-12-20 | APRI after Kasai has fallen. Tell parents fibrosis has regressed? | <b>No – serum scores do not measure change</b> | Use the trend to time endoscopy or referral only.
