@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 806 cards, 86 lessons.
+Current build: 847 cards, 87 lessons.
+
+## 2026-12-21 (+41)
+
+- 01-13 Endoscopy and ERCP: 10
+- 01-14 Block 1 synthesis: 3
+- 02-01 Neonatal cholestasis – when to look: 8
+- 07-03 Laboratory diagnosis of Wilson disease: 20
 
 ## 2026-12-20 (+48)
 

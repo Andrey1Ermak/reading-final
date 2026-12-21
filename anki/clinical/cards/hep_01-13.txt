@@ -1,4 +1,5 @@
 # lesson: Endoscopy and ERCP
+# deepened: 2026-12-21
 001 | D | 2026-12-16 | Biliary atresia: by what age do most first variceal bleeds occur? | <b>75% before 2.5 years</b> |
 002 | D | 2026-12-16 | EHPVO vs cirrhosis: how is a variceal bleed tolerated? | <b>EHPVO: usually well. Cirrhosis: may decompensate</b> | Liver function is normal in EHPVO.
 003 | A | 2026-12-16 | Child with EHPVO and large varices: definitive treatment? | <b>Meso-Rex bypass if anatomy allows</b> | Treat the portal vein, not only the varix.
@@ -9,3 +10,13 @@
 008 | A | 2026-12-16 | Cholangitis after transplant with a Roux loop and dilated ducts: how do you treat the stricture? | <b>Percutaneous cholangiography and balloon dilatation</b> | ERCP usually cannot reach. Duct-to-duct anastomosis: ERCP.
 009 | A | 2026-12-16 | Common duct stone in an older child: sequence? | <b>MRCP, ERCP with sphincterotomy, then cholecystectomy</b> |
 010 | A | 2026-12-16 | Anaesthesia for ERCP or variceal bleeding endoscopy? | <b>General anaesthesia with intubation</b> | Protect the airway.
+011 | A | 2026-12-21 | 7-week-old, pale stools, ultrasound and biopsy equivocal. Which test may spare a laparotomy? | <b>ERCP at an expert centre</b> | Normal duct filling excludes atresia. If ERCP is not available at once: operative cholangiogram, no delay.
+012 | D | 2026-12-21 | Well child: sudden haematemesis, big spleen, normal liver function. Diagnosis and first test? | <b>EHPVO; Doppler ultrasound</b> | A bleed is often the first sign. Then endoscopy and imaging of the Rex recess.
+013 | X | 2026-12-21 | EHPVO, liver stiffness near normal. Large varices unlikely? | <b>No – the block is before the liver</b> | The liver is soft; the spleen tells you more.
+014 | A | 2026-12-21 | 3-year-old with atresia, normal bilirubin, platelets 200, spleen not growing. Scope now? | <b>Defer; recheck platelets, spleen, elastography yearly</b> | Aim endoscopy at falling platelets, growing spleen and low albumin.
+015 | A | 2026-12-21 | First endoscopy in a cirrhotic child: no high-risk varices. When do you look again? | <b>Every 1–3 years (APSPGHAN)</b> | About 1 in 3 develop high-risk varices within 5 years.
+016 | P | 2026-12-21 | Parents ask: does treating varices before the first bleed prolong life? | <b>It prevents bleeds; no survival gain is proven</b> | Paediatric evidence is thin. Say so openly.
+017 | P | 2026-12-21 | Before the first banding session: what must the parents know? | <b>It is a programme: repeat sessions, then surveillance</b> | Varices often return after eradication.
+018 | A | 2026-12-21 | 9-kg infant needs a therapeutic ERCP. Where? | <b>High-volume centre only</b> | Below 10 kg only a 7.5 mm duodenoscope fits, tools are limited and about 1 in 4 procedures fails.
+019 | T | 2026-12-21 | ERCP in a 15-year-old: how do you prevent pancreatitis? | <b>Rectal NSAID</b> | ESPGHAN/ESGE recommend it from age 14.
+020 | T | 2026-12-21 | Bile leak after liver transplant, duct-to-duct anastomosis. Procedure? | <b>ERCP with a stent</b> | It can seal the leak without surgery. With a Roux loop the route is percutaneous.

@@ -17,4 +17,4 @@
 015 | X | 2026-12-19 | Cirrhotic child, liver copper 50–250 µg/g. Wilson excluded? | <b>No – copper is patchy in nodules</b> | A small core can fall in the grey zone. Combine with urine copper, eyes, ATP7B.
 016 | D | 2026-12-19 | Toddler cirrhosis, high liver copper, normal ceruloplasmin, brass/copper cooking vessels. Diagnosis? | <b>Idiopathic copper toxicosis (Indian childhood cirrhosis)</b> | High intake on presumed genetic susceptibility; ATP7B normal.
 017 | D | 2026-12-19 | Low ceruloplasmin and copper, plus skin and neurological signs. Think of? | <b>MEDNIK (AP1S1)</b> | Trafficking of both copper ATPases is disturbed; not Wilson.
-018 | D | 2026-12-19 | Relative exchangeable copper (REC): value suggesting Wilson? | <b>Above about 18.5%</b> | EASL–ERN 2025 added REC; AASLD still calls free-copper measures unreliable. Fewer paediatric data.
+018 | D | 2026-12-19 | Relative exchangeable copper (REC): value suggesting Wilson? | <b>Above about 14–15%</b> | The older cut-off of 18.5% misses about 1 in 8 patients. EASL–ERN 2025 added REC; AASLD still wants more validation.
