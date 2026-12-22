@@ -1,4 +1,5 @@
 # lesson: Infectious causes
+# deepened: 2026-12-22
 001 | T | 2026-12-16 | Neonate with liver failure or sepsis + very high ALT: which drug before any result? | <b>IV aciclovir 20 mg/kg every 8 h</b> | Blood and CSF HSV PCR plus surface swabs. Vesicles are often absent.
 002 | T | 2026-12-16 | Neonatal HSV: duration for disseminated/CNS vs skin-eye-mouth disease? | <b>21 days vs 14 days</b> | Then 6 months of oral suppression.
 003 | X | 2026-12-16 | Neonate with ALT 2,400, INR 3.5, no rash, mother denies herpes. HSV excluded? | <b>No</b> | Most mothers have no known lesion.
@@ -9,3 +10,13 @@
 008 | X | 2026-12-16 | Pale stools, GGT high, urine CMV PCR positive. Does CMV explain it? | <b>No – complete the atresia work-up on schedule</b> | CMV-positive atresia clears jaundice less often.
 009 | T | 2026-12-16 | Cholestatic infant with congenital syphilis: treatment? | <b>IV aqueous penicillin G 50,000 U/kg for 10 days</b> | Every 12 h in week 1, then every 8 h. Miss >1 day = restart.
 010 | P | 2026-12-16 | Mortality in viral neonatal liver failure? | <b>About 2 in 3</b> | Transplant is rarely possible (viraemia, multiorgan disease).
+011 | D | 2026-12-22 | Neonatal liver failure: ALT in the thousands vs near-normal ALT. What does each suggest? | <b>Thousands: HSV or enterovirus. Near-normal: GALD or metabolic</b> | Viruses kill hepatocytes; GALD fails without much enzyme leak.
+012 | A | 2026-12-22 | Neonatal liver failure: which virus PCR besides HSV, and from where? | <b>Enterovirus PCR on blood, CSF and stool</b> | A positive result changes counselling and isolation; usually not a transplant candidate.
+013 | X | 2026-12-22 | Neonate on aciclovir for liver failure: one surface swab is HSV negative. Stop? | <b>No – one negative swab does not exclude HSV</b> | Wait for blood and CSF PCR.
+014 | A | 2026-12-22 | Breastfed infant: saliva CMV PCR positive. Next step? | <b>Confirm in urine</b> | Virus in breast milk can contaminate saliva.
+015 | X | 2026-12-22 | Cholestatic infant, mother treated for syphilis late. One dose of benzathine penicillin? | <b>No – 10 days IV aqueous penicillin G</b> | Cholestasis is an abnormal examination: proven or highly probable disease.
+016 | A | 2026-12-22 | Congenital syphilis in a cholestatic infant: which work-up goes with treatment? | <b>CSF, long-bone films, eye examination</b> | Ask for the mother's treponemal and non-treponemal results and her treatment.
+017 | A | 2026-12-22 | Congenital toxoplasmosis suspected: which two examinations does every infant need? | <b>Eye examination and cranial imaging</b> | Plus infant IgM and IgA, and PCR of blood, urine or CSF.
+018 | T | 2026-12-22 | Congenital toxoplasmosis: treatment and duration? | <b>Pyrimethamine, sulfadiazine, folinic acid for 12 months</b> | Regular blood counts: neutropenia is common. Steroids only for active eye or CSF disease.
+019 | X | 2026-12-22 | Cholestatic infant: send a routine TORCH serology panel? | <b>No – targeted PCR when clues exist</b> | CMV IgM is of limited value; urine PCR is the test.
+020 | A | 2026-12-22 | Bag urine in a cholestatic infant grows mixed organisms. Next? | <b>Catheter urine culture, before antibiotics</b> | Bag specimens are easily contaminated.

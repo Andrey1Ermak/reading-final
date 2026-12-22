@@ -1,4 +1,5 @@
 # lesson: Algorithm for the cholestatic infant
+# deepened: 2026-12-22
 001 | A | 2026-12-16 | Cholestatic infant, first visit: which treatable diseases do you exclude TODAY? | <b>Sepsis/UTI, galactosaemia, hypothyroidism, hypopituitarism, coagulopathy</b> | These run on a clock of hours; atresia on a clock of days.
 002 | A | 2026-12-16 | Day-one tests in infant cholestasis? | <b>Glucose, INR, urine culture, urine reducing substances/GALT, TSH + free T4, cortisol, newborn screen, ultrasound</b> |
 003 | T | 2026-12-16 | Prolonged INR in a cholestatic infant: first action, and how is it also a test? | <b>Parenteral vitamin K, then recheck</b> | No correction points to GALD, metabolic disease or sepsis.
@@ -7,3 +8,11 @@
 006 | X | 2026-12-16 | Newborn thyroid screen is normal. What does a TSH-based screen miss? | <b>Central hypothyroidism</b> | Send free T4 with TSH.
 007 | X | 2026-12-16 | Cholestatic infant, equivocal early biopsy, stools still pale. Repeat the biopsy? | <b>Go to cholangiogram</b> | Time matters more than another core.
 008 | D | 2026-12-16 | 4-week-old, INR 4 not correcting after vitamin K: leading causes? | <b>GALD, tyrosinaemia, galactosaemia, HSV, HLH, mitochondrial</b> | Transplant centre now.
+009 | X | 2026-12-22 | Breastfed 3-week-old: direct 1.2, total 12 mg/dL (10%). Breast milk jaundice? | <b>No – direct above 1.0 is cholestasis at any total</b> | The 20% rule was dropped in 2017.
+010 | D | 2026-12-22 | Cholestatic infant: sick-looking vs well-looking. What do you think of first in each? | <b>Sick: sepsis, galactosaemia, endocrine. Well: biliary atresia</b> | Treat the systemic cause today; assume atresia in the well infant.
+011 | X | 2026-12-22 | Cholestasis, hypoglycaemia, micropenis. Book a fasting ultrasound? | <b>No – scan non-fasting; send cortisol and free T4</b> | Without cortisol and GH a fast can cause severe hypoglycaemia or adrenal crisis. Have hydrocortisone ready.
+012 | X | 2026-12-22 | Afebrile, well cholestatic infant. Skip the urine culture? | <b>No – culture and reducing substances on day one</b> | Jaundice can be the only sign of UTI, and E. coli may be galactosaemia.
+013 | X | 2026-12-22 | Breastfed infant: is galactosaemia less likely than on formula? | <b>No – breast milk is full of lactose</b> | The breastfed infant with galactosaemia is the most exposed.
+014 | X | 2026-12-22 | Urine reducing substances negative in an infant on IV fluids. Galactosaemia excluded? | <b>No – valid only while taking lactose</b> | Send red-cell GALT.
+015 | X | 2026-12-22 | Cholangiogram: the duct tree does not fill. Atresia proven? | <b>No – a small patent tree can fail to fill</b> | Alagille and cystic fibrosis mislead in up to 1 in 5.
+016 | A | 2026-12-22 | Still jaundiced: when do you fractionate in formula-fed vs well breastfed infants? | <b>Formula: 2 weeks; breastfed and well: 3 weeks</b> | Pale stool at any age: test now.

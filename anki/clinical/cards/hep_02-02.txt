@@ -1,7 +1,14 @@
 # lesson: Biliary atresia screening
+# deepened: 2026-12-22
 001 | D | 2026-12-16 | Which appears first in biliary atresia: pale stool or raised conjugated bilirubin? | <b>Conjugated bilirubin – from day 1</b> | Stools can stay pigmented for weeks.
 002 | X | 2026-12-16 | Stools yellow at 2 weeks, repeat direct bilirubin 1.1 and rising. Reassure? | <b>No – urgent hepatology</b> | Early atresia can have pigmented stools.
 003 | D | 2026-12-16 | Two-stage newborn bilirubin screen: when is each sample taken? | <b>Before 60 h, repeat by 2 weeks</b> | Positive = higher than first value or >1.0 mg/dL. Moved Kasai from day 56 to day 36.
 004 | X | 2026-12-16 | Normal stool colour card in a jaundiced 3-week-old: atresia excluded? | <b>No – the card misses ~20%, up to 50%</b> | Fractionate anyway.
 005 | X | 2026-12-16 | Why do preterm infants with atresia get a late Kasai? | <b>Cholestasis is blamed on PN or illness</b> | They are detected as well as term infants, but acted on later.
 006 | P | 2026-12-16 | AAP 2025 target age for the Kasai? | <b>Before 30 days</b> | So identify by 2–4 weeks.
+007 | X | 2026-12-22 | Day 2: direct bilirubin 0.4 mg/dL, lab limit 0.3, under 20% of total. Normal? | <b>No – above the lab range; repeat by 2 weeks</b> | AAP: abnormal even by 0.1 mg/dL. The 20% rule would have called most atresia normal.
+008 | X | 2026-12-22 | Preterm on PN, conjugated bilirubin 2 mg/dL. Put it down to PN? | <b>Not yet – look at the stool, ultrasound now</b> | Preterm atresia is detected as often, but operated on later.
+009 | A | 2026-12-22 | Parents send a photo: stool matches a pale card colour at 3 weeks. Action? | <b>Same-day conjugated bilirubin and hepatology referral</b> | Acholia until proven otherwise.
+010 | P | 2026-12-22 | Giving a stool colour card: what do you tell the parents? | <b>Compare every stool; call the same day if pale, any age</b> | A card checked once at 1 month misses stools that pale at 6 weeks.
+011 | D | 2026-12-22 | Newborn direct bilirubin screen positive, atresia excluded. What else may it have found? | <b>A1AT deficiency, PFIC, Alagille, Rh disease</b> | A false positive for atresia may still need a hepatologist.
+012 | X | 2026-12-22 | Newborn and 2-week direct bilirubin were normal. Pale stool at 5 weeks: reassure? | <b>No – test the same day</b> | The card still matters after a normal blood screen.

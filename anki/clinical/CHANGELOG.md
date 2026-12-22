@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 847 cards, 87 lessons.
+Current build: 888 cards, 88 lessons.
+
+## 2026-12-22 (+41)
+
+- 02-02 Biliary atresia screening: 6
+- 02-03 Algorithm for the cholestatic infant: 8
+- 02-04 Infectious causes: 10
+- 07-04 Leipzig score and liver biopsy in Wilson disease: 17
 
 ## 2026-12-21 (+41)
 

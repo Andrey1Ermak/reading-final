@@ -1,0 +1,19 @@
+# lesson: Leipzig score and liver biopsy in Wilson disease
+# deepened: 2026-12-22
+001 | D | 2026-12-22 | Leipzig total of 4 or more, 2–3, 0–1: what does each mean? | <b>4+: highly likely; 2–3: probable, test more; 0–1: unlikely</b> | EASL reads a total of 2 as unlikely.
+002 | D | 2026-12-22 | Which single Leipzig item reaches 4 points on its own? | <b>Two disease-causing ATP7B variants</b> | Rings plus severe neurology also reach 4 without a single lab test.
+003 | X | 2026-12-22 | Boy 6, ALT high for months, Leipzig 2, no genetics or biopsy. Wilson unlikely? | <b>No – unfinished; sequence ATP7B</b> | Missing tests score zero. If genetics is uninformative, biopsy with a copper core.
+004 | X | 2026-12-22 | Girl 13, GGT 420, liver copper 410 µg/g, urine copper 160 µg/day. Leipzig 4. Start a chelator? | <b>No – image the bile ducts, send cholestasis genes</b> | Cholestasis raises liver and urine copper: one cause scores twice. Think MDR3 or sclerosing cholangitis.
+005 | A | 2026-12-22 | Child 4, multisystem disease, ceruloplasmin below 10, liver copper 300 µg/g. Which test next? | <b>Transferrin isoforms</b> | Glycosylation disorders lower ceruloplasmin, raise liver copper and can score 4.
+006 | D | 2026-12-22 | Liver copper below 50, 50–250, above 250 µg/g: how do you read each? | <b>Excludes; grey – decides nothing; strong evidence</b> | Below 50 only on an adequate core. Above 250 only if there is no cholestasis.
+007 | A | 2026-12-22 | Girl 10, ceruloplasmin 8, liver copper 180 µg/g. Next step? | <b>Check the dry weight; ATP7B and REC</b> | The grey zone has a likelihood ratio near 1. She is still a strong suspect.
+008 | A | 2026-12-22 | Biopsy planned, Wilson on the list. What do you write on the request? | <b>Dedicated core for copper, dry container, report dry weight</b> | Ask before the procedure; a core dropped into formalin by default cannot be measured well.
+009 | D | 2026-12-22 | Minimum biopsy sample for a reliable liver copper? | <b>At least 3 mg dry weight, or a 1–2 cm core</b> | Under 1.5 mg the value scatters so much it is mostly noise.
+010 | A | 2026-12-22 | No fresh core was saved for copper. Re-biopsy? | <b>First ask the lab to measure the paraffin block</b> | Many reference labs dewax the block and measure copper.
+011 | X | 2026-12-22 | Boy 12, cirrhosis, ceruloplasmin 6; 1.2 mg core from a nodule reads 140 µg/g. Excluded? | <b>No – the sample failed; ATP7B and REC now</b> | Tiny cores and regenerating nodules under-read copper.
+012 | D | 2026-12-22 | Child with liver disease, adequate core, copper well below 250 µg/g. What do you doubt? | <b>The diagnosis or the sample</b> | Children with hepatic Wilson are almost always above 250.
+013 | X | 2026-12-22 | Child with hepatitis has two pathogenic ATP7B variants. Biopsy to confirm Wilson? | <b>No – diagnosis made; biopsy only for staging or doubt</b> | Normal liver tests usually make a biopsy unjustified too.
+014 | X | 2026-12-22 | Acute liver failure, Wilson suspected. Percutaneous biopsy for copper? | <b>No – coagulopathy; act on ratios and haemolysis</b> | Call the transplant centre. Histology and copper later, often from the explant.
+015 | A | 2026-12-22 | Child biopsied for possible Wilson: which extra small sample helps, and in what? | <b>Electron microscopy, in glutaraldehyde</b> | Mitochondrial changes are highly characteristic in children.
+016 | P | 2026-12-22 | Child referred for raised ALT: Leipzig 4 from soft items only. How sure are you? | <b>Not sure – 1 in 2–3 chance of another disease</b> | Stop testing on the total only if it holds a hard item: two variants or copper above 250.
+017 | A | 2026-12-22 | ESPGHAN stepwise Wilson work-up in a child: order of the three steps? | <b>Bedside and blood, then ATP7B, then biopsy</b> | Rescore after each step; stop when the total reaches 4. AASLD instead biopsies when first tests disagree.
