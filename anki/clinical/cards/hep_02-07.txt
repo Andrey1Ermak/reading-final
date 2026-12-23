@@ -1,4 +1,5 @@
 # lesson: Citrin deficiency and bile acid synthesis defects
+# deepened: 2026-12-23
 001 | D | 2026-12-16 | East Asian infant: cholestasis, raised galactose with normal GALT, high citrulline, very high AFP? | <b>Citrin deficiency (NICCD, SLC25A13)</b> |
 002 | T | 2026-12-16 | Citrin deficiency in infancy: treatment and prognosis? | <b>Lactose-free, MCT-enriched formula; almost all recover by 12 months</b> |
 003 | X | 2026-12-16 | Citrin deficiency with hyperammonaemia: what must you avoid? | <b>High-dose dextrose, glycerol, fructose</b> | Opposite of other urea cycle disorders: they need protein and fat, not sugar.
@@ -9,3 +10,13 @@
 008 | T | 2026-12-16 | Treatment of 3β-HSD deficiency, starting dose? | <b>Oral cholic acid 10–15 mg/kg/day</b> | Native liver survives for decades if started before cirrhosis.
 009 | D | 2026-12-16 | On cholic acid: diarrhoea, itch, rising GGT and ALT. Cause? | <b>Overdose – reduce the dose</b> |
 010 | X | 2026-12-16 | Δ4-3-oxo bile acids in urine of an infant in liver failure. Diagnostic of AKR1D1 deficiency? | <b>No – can be secondary</b> | Repeat after recovery and sequence AKR1D1.
+011 | D | 2026-12-23 | NICCD: GGT, serum bile acids and AFP? | <b>High GGT, high bile acids, very high AFP</b> | Not the mild picture the 2017 guideline table implies.
+012 | A | 2026-12-23 | Suspected NICCD: which tests do you send? | <b>Amino acids, galactose, AFP, ammonia, SLC25A13</b> | Look for raised citrulline, methionine, threonine, tyrosine.
+013 | P | 2026-12-23 | Infant with citrin deficiency recovered. What do parents take home for the future? | <b>Emergency letter: diagnosis and infusions to avoid</b> | Flag it in the record. Later triggers: surgery, fasting, alcohol, drugs.
+014 | X | 2026-12-23 | Low-GGT infant, no itch, serum bile acids only moderately raised. Synthesis defect excluded? | <b>No – send urine bile acids anyway</b> | Low serum bile acids are a tendency, not a rule.
+015 | D | 2026-12-23 | Infant: low serum bile acids, coagulopathy, rapid fibrosis, GGT high. Which synthesis defect? | <b>Δ4-3-oxo-5β-reductase deficiency (AKR1D1)</b> | GGT can be high in this defect, unlike 3β-HSD.
+016 | T | 2026-12-23 | Cholic acid started: when do you stop it? | <b>No liver improvement by 3 months</b> | Cholbam label rule. Response falls with established cirrhosis.
+017 | X | 2026-12-23 | 3β-HSD deficiency on cholic acid. Add UDCA? | <b>No – it blunts cholic acid</b> | UDCA does not switch off toxic precursor synthesis.
+018 | T | 2026-12-23 | Cholic acid unavailable for HSD3B7 deficiency: alternative and dose? | <b>Chenodeoxycholic acid 3–10 mg/kg/day</b> | Watch for hepatotoxicity at high dose.
+019 | T | 2026-12-23 | 3β-HSD deficiency, long-term cholic acid: usual maintenance dose and cap? | <b>About 6–7 mg/kg/day; max 500 mg/day</b> |
+020 | D | 2026-12-23 | Child with rickets, vitamin deficiency, mild liver disease, normal GGT, no itch. Test? | <b>Urine bile acids by mass spectrometry</b> | Bile acid synthesis defects can present late. Send before UDCA.

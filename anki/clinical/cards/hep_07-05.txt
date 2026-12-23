@@ -1,0 +1,20 @@
+# lesson: ATP7B genetics in Wilson disease
+# deepened: 2026-12-23
+001 | A | 2026-12-23 | Report: two heterozygous ATP7B variants. How do you prove they are in trans? | <b>Genotype both parents: one variant each</b> | Short-read sequencing cannot tell cis from trans. EASL–ERN asks for both parents.
+002 | X | 2026-12-23 | Boy 14, two pathogenic ATP7B variants; mother has both, father neither. Diagnosis? | <b>In cis – one allele, a carrier</b> | Unless his own copper studies say otherwise.
+003 | X | 2026-12-23 | Boy 9, ceruloplasmin 9, H1069Q plus a VUS. Wilson confirmed? | <b>No – a VUS is not an allele; biochemistry decides</b> | REC and liver copper; ask the lab to reclassify with family data. EASL–ERN: a VUS must not drive decisions.
+004 | T | 2026-12-23 | Girl 11, liver copper 640 µg/g, only one pathogenic ATP7B variant. Next step? | <b>Treat now; send MLPA, promoter and intronic analysis</b> | The second allele is usually hidden, not absent. RNA from fibroblasts if splicing is suspected.
+005 | X | 2026-12-23 | One ATP7B variant, soft copper studies, mild ALT rise. Start treatment? | <b>No – likely a chance carrier; REC and liver copper</b> | Carriers are about 1 in 90. Never treat on a single variant alone.
+006 | D | 2026-12-23 | ESPGHAN: variants needed for diagnosis – symptomatic vs asymptomatic child? | <b>One with definite signs; two if asymptomatic</b> |
+007 | X | 2026-12-23 | Hotspot test (H1069Q) negative, family of mixed ancestry. Wilson less likely? | <b>No – send full-gene ATP7B sequencing</b> | Outside founder populations most families carry private variants.
+008 | A | 2026-12-23 | What do you write on an ATP7B genetics request? | <b>Full sequencing plus copy number; classify each variant; advise phasing</b> | Copy number (MLPA) finds whole-exon deletions that panels miss.
+009 | X | 2026-12-23 | Mother of a new Wilson patient: ALT 64, ceruloplasmin 13. "Carriers run low"? | <b>No – she may be a patient; genotype her, test copper</b> | Pseudo-dominance: carriers are common, so a parent can be affected.
+010 | D | 2026-12-23 | "Carrier" with ceruloplasmin below 10 mg/dL. What does it mean? | <b>Look for a second variant</b> | Carriers usually run 15–30, mean in the mid-20s.
+011 | D | 2026-12-23 | Typical heterozygous carrier: ceruloplasmin, urine copper, REC? | <b>Mid-20s; normal urine copper; REC below 15%</b> | REC is the best marker to separate carriers from patients in family screening.
+012 | X | 2026-12-23 | One variant, ceruloplasmin 15, urine copper 45 µg/day: Leipzig 3. Treat? | <b>No – a carrier can reach 3 without disease</b> | Check REC and liver copper. No guideline treats carriers.
+013 | T | 2026-12-23 | Sister 4 has one of her brother's two variants, ceruloplasmin 17. Zinc or biopsy? | <b>Neither – carrier; reassure the family</b> |
+014 | P | 2026-12-23 | Parents ask: risk for each sibling of a child with Wilson? | <b>25% affected, 50% carrier</b> | Test every sibling for the index patient's two variants.
+015 | P | 2026-12-23 | Patient with Wilson asks: risk for my future children? | <b>About 0.5–4%; 50% if the partner is a carrier</b> | So offer the partner carrier testing.
+016 | T | 2026-12-23 | Well sibling has both family variants. When do you start treatment? | <b>From about 2–3 years of age</b> |
+017 | A | 2026-12-23 | Acute liver failure, Wilson suspected. Wait for ATP7B results? | <b>No – send urgently, decide without it</b> | EASL–ERN: treatment and transplant decisions do not wait for genetics.
+018 | X | 2026-12-23 | Homozygous H1069Q, hepatic Wilson at age 10. Atypical – doubt the diagnosis? | <b>No – genotype does not predict age or organ</b> | Its late-neuro reputation did not hold up. Examine liver and brain in every patient.

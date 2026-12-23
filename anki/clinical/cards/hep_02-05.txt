@@ -1,4 +1,5 @@
 # lesson: Endocrine causes
+# deepened: 2026-12-23
 001 | D | 2026-12-16 | Cholestasis + hypoglycaemia in a neonate: diagnosis to think of first? | <b>Hypopituitarism (cortisol deficiency)</b> | Look for micropenis, roving eyes, midline defects.
 002 | D | 2026-12-16 | Which hormone deficiency drives the cholestasis in hypopituitarism? | <b>Cortisol</b> | It lowers bile salt transporter expression.
 003 | T | 2026-12-16 | Panhypopituitarism: which hormone do you replace first and why? | <b>Hydrocortisone before levothyroxine</b> | Thyroxine speeds cortisol clearance and can trigger adrenal crisis.
@@ -9,3 +10,13 @@
 008 | A | 2026-12-16 | Suspected septo-optic dysplasia: two investigations beyond hormones? | <b>Pituitary/brain MRI and ophthalmology</b> |
 009 | X | 2026-12-16 | Why not fast a hypopituitary infant for ultrasound? | <b>Risk of severe hypoglycaemia</b> | And give steroid cover for any biopsy or surgery.
 010 | T | 2026-12-16 | On levothyroxine for central hypothyroidism: which test do you follow? | <b>Free T4, never TSH</b> |
+011 | X | 2026-12-23 | Week 7, pale stools, hypoglycaemia, low cortisol. Stop the atresia work-up? | <b>No – keep the atresia pathway on schedule</b> | An endocrine answer never closes the atresia question.
+012 | A | 2026-12-23 | Cholestatic infant hypoglycaemic now. What goes in the critical sample? | <b>Cortisol, GH, insulin, beta-hydroxybutyrate, free fatty acids</b> | Take it before glucose is given.
+013 | D | 2026-12-23 | Term neonate under 30 days: random cortisol that rules in central adrenal insufficiency? | <b>Below 5.6 µg/dL (about 155 nmol/L)</b> | A normal value rules nothing out.
+014 | A | 2026-12-23 | Stable infant, central adrenal insufficiency suspected. Which dynamic test? | <b>Low-dose (1 µg) ACTH stimulation test</b> | No diurnal rhythm until about 6 months, so timed morning samples mean little.
+015 | T | 2026-12-23 | Central hypothyroidism, hydrocortisone started. Levothyroxine starting dose? | <b>10 µg/kg/day if free T4 below 5 pmol/L, else 5–10</b> | Only after cortisol cover.
+016 | D | 2026-12-23 | Low-GGT cholestatic infant, PFIC panel sent. Which blood tests now? | <b>Free T4, TSH and cortisol</b> | GGT is normal in about half of endocrine cholestasis.
+017 | D | 2026-12-23 | Term boy: stretched penile length that defines micropenis? | <b>Under 2.5 cm</b> | With cholestasis, think hypopituitarism. Girls lack this clue: rely on sugar and eyes.
+018 | P | 2026-12-23 | Hypopituitary infant on hydrocortisone going home. What must the family have? | <b>Sick-day rules and an emergency hydrocortisone injection</b> | Adrenal crisis, not the liver, causes the sudden deaths.
+019 | A | 2026-12-23 | Hypopituitary infant still cholestatic 8 weeks into replacement. What do you do? | <b>Check doses for malabsorption; liver tests monthly</b> | Slow recovery is expected: 3–9 months.
+020 | X | 2026-12-23 | Thriving 3-week-old, unconjugated jaundice, normal screen. Repeat thyroid tests? | <b>No – check conjugated bilirubin, then reassure</b> | Most likely breast-milk jaundice. Thyroid tests matter in conjugated jaundice.

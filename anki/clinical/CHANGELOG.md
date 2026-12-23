@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 888 cards, 88 lessons.
+Current build: 936 cards, 89 lessons.
+
+## 2026-12-23 (+48)
+
+- 02-05 Endocrine causes: 10
+- 02-06 Galactosaemia, tyrosinaemia, HFI: 10
+- 02-07 Citrin deficiency and bile acid synthesis defects: 10
+- 07-05 ATP7B genetics in Wilson disease: 18
 
 ## 2026-12-22 (+41)
 
