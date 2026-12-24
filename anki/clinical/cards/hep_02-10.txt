@@ -1,4 +1,5 @@
 # lesson: Infiltrative and storage disorders
+# deepened: 2026-12-24
 001 | D | 2026-12-16 | Cholestatic infant with SPLENOMEGALY at 2–4 weeks: which groups? | <b>Storage or haematological disease</b> | NPC, LAL-D, Gaucher, HLH, leukaemia, infection. In atresia the spleen enlarges later.
 002 | D | 2026-12-16 | HLH-2004: how many of the 8 criteria, and what alone is enough? | <b>5 of 8; or a pathogenic HLH gene alone</b> | Fever, splenomegaly, ≥2 cytopenias, high TG or low fibrinogen, haemophagocytosis, low NK activity, ferritin, sCD25.
 003 | D | 2026-12-16 | Neonatal liver failure: HLH vs GALD – how do ferritin and ALT separate them? | <b>HLH: ferritin often >10,000 and high ALT. GALD: lower ferritin, ALT near normal</b> | GALD rarely exceeds 20,000. Check sCD25, fibrinogen.
@@ -12,3 +13,13 @@
 011 | T | 2026-12-16 | GALD: treatment now, and prevention in the next pregnancy? | <b>Exchange transfusion + IVIG; antenatal IVIG to the mother</b> | Recurrence without IVIG is very high.
 012 | D | 2026-12-16 | Toddler: cholestasis, rash, lytic bone lesion, sclerosing cholangitis? | <b>Langerhans cell histiocytosis</b> | Biopsy with CD1a/CD207.
 013 | D | 2026-12-16 | HLH-2004 cut-offs: ferritin, sCD25, fibrinogen, triglycerides? | <b>Ferritin ≥500 µg/L, sCD25 ≥2,400 U/mL, fibrinogen ≤1.5 g/L, TG ≥3 mmol/L</b> | Low fibrinogen also occurs in liver failure: read them together.
+014 | D | 2026-12-24 | Cholestatic newborn, big spleen, tachypnoea, normal heart. Think of? | <b>Niemann–Pick C</b> | Foam cells in the lung kill newborn-onset NPC more often than the liver.
+015 | A | 2026-12-24 | Storage disease suspected, infant needs a transfusion. What do you send first? | <b>LAL and ASM enzyme activities</b> | Transfused cells confound enzyme results.
+016 | X | 2026-12-24 | 6-week-old: vomiting, diarrhoea, big liver. Call it cow's milk allergy? | <b>Not before an abdominal ultrasound for adrenal calcification</b> | Calcified adrenals point to Wolman: dried blood spot LAL the same day.
+017 | T | 2026-12-24 | Infantile LAL-D: sebelipase alfa starting dose, and if response is poor? | <b>0.35 mg/kg weekly; escalate up to 5 mg/kg</b> | Stem cell transplant alone is not enough.
+018 | X | 2026-12-24 | NPC child with only hepatosplenomegaly, no neurology. Start miglustat? | <b>No – consensus advises against it</b> | NPC drugs treat the brain; none changes the liver course.
+019 | P | 2026-12-24 | Infant with NPC in liver failure: what must parents hear before listing? | <b>A new liver will not prevent the neurological disease</b> | NPC is cell-autonomous in the brain.
+020 | T | 2026-12-24 | Mother of a GALD infant: when does IVIG start in her next pregnancy? | <b>Weekly from about 14–18 weeks</b> | Recurrence risk is 67–92% without it. Tell her obstetrician; no neonatal guideline does.
+021 | A | 2026-12-24 | LCH with cholestasis: which imaging? | <b>MRCP for sclerosing cholangitis</b> | The liver is a risk organ in LCH; cholangitis can progress to cirrhosis.
+022 | D | 2026-12-24 | Infant under 4 weeks, massive hepatomegaly, skin nodules. First test? | <b>Urine catecholamines (neuroblastoma 4S)</b> | Massive hepatomegaly can kill through breathing or kidney failure.
+023 | D | 2026-12-24 | Huge spleen with interstitial lung disease, NPC-like biomarkers. Test? | <b>Acid sphingomyelinase activity (ASMD)</b> | Olipudase alfa treats the non-CNS disease.

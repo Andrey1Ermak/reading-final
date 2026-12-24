@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 936 cards, 89 lessons.
+Current build: 984 cards, 90 lessons.
+
+## 2026-12-24 (+48)
+
+- 02-08 Preterm infant and PN cholestasis: 9
+- 02-09 Idiopathic neonatal hepatitis and GCH-AHA: 10
+- 02-10 Infiltrative and storage disorders: 10
+- 07-06 Fulminant Wilson disease: 19
 
 ## 2026-12-23 (+48)
 

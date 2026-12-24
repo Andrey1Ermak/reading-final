@@ -1,4 +1,5 @@
 # lesson: Idiopathic neonatal hepatitis and GCH-AHA
+# deepened: 2026-12-24
 001 | D | 2026-12-16 | When may you use the label "idiopathic neonatal hepatitis"? | <b>Only after atresia, treatable causes and genetics are excluded</b> | It is provisional: revisit at each visit.
 002 | X | 2026-12-16 | Biopsy says "neonatal hepatitis", stools are pale. Next? | <b>Cholangiogram</b> | Pale stools overrule histology.
 003 | P | 2026-12-16 | Good vs bad prognosis in idiopathic neonatal hepatitis? | <b>Sporadic with pigmented stools: ~80% recover; familial or acholic: poor</b> |
@@ -7,3 +8,13 @@
 006 | T | 2026-12-16 | GCH-AHA: treatment? | <b>Steroid + azathioprine, early rituximab</b> | Rituximab 375 mg/m² weekly ×4. Monitor IgG.
 007 | X | 2026-12-16 | GCH-AHA with liver failure: is transplant curative? | <b>No – usually recurs in the graft</b> | Humoral, complement-mediated disease.
 008 | A | 2026-12-16 | Anaemic haemolysing toddler: which extra test must you always send? | <b>Liver enzymes</b> |
+009 | T | 2026-12-24 | GCH-AHA first line: drugs and doses? | <b>Prednisone 2–3 mg/kg/day + azathioprine 1–2 mg/kg/day</b> | Relapse is the rule; bring in rituximab early, not as a last resort.
+010 | X | 2026-12-24 | GCH-AHA: does IVIG give lasting control? | <b>No – benefit is temporary; relapse follows</b> | Use it only as a steroid-sparing bridge. Rituximab is the cornerstone for relapse.
+011 | D | 2026-12-24 | Toddler with hepatitis and anaemia: which test must you send? | <b>Direct antiglobulin (Coombs) test</b> | IgG + C3 positive points to GCH-AHA.
+012 | X | 2026-12-24 | Suspected GCH-AHA, ANA, SMA and LKM1 negative. Argues against it? | <b>No – they are usually absent in GCH-AHA</b> | It is a complement-mediated disease, not classic autoimmune hepatitis.
+013 | A | 2026-12-24 | GCH-AHA after rituximab: what do you monitor? | <b>IgG – replace if low; review vaccines</b> | B-cell depletion and low IgG can persist.
+014 | D | 2026-12-24 | School-age child, giant cell hepatitis on biopsy. What do you look for? | <b>Autoimmune hepatitis, a virus or a drug</b> | Giant cell hepatitis after infancy is rare; viral cases can be fulminant.
+015 | A | 2026-12-24 | Four triggers to re-label "idiopathic neonatal hepatitis"? | <b>Gene result, affected sibling, cholestasis >6 months, Coombs-positive haemolysis</b> | The label is a to-do list, not a diagnosis.
+016 | P | 2026-12-24 | INH: cholestasis resolved by 6 months, growing well. What now? | <b>Reassure; recheck liver tests and vitamins</b> | Genetics if anything recurs.
+017 | D | 2026-12-24 | Infant biopsy: three features that favour atresia over hepatitis? | <b>Bile plugs, ductular reaction, portal oedema</b> | About one atresia in nine is still read as non-obstructive: pale stools win.
+018 | A | 2026-12-24 | Unremarkable infant labelled INH. Send a gene panel? | <b>Yes – about 1 in 8 still get a diagnosis</b> | Yield rises to 60–70% with low GGT, dysmorphism or a family history.

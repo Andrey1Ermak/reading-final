@@ -1,0 +1,21 @@
+# lesson: Fulminant Wilson disease
+# deepened: 2026-12-24
+001 | D | 2026-12-24 | Girl 14 in ALF: bilirubin 18 mg/dL, ALP 38. What does the low ALP mean? | <b>The Wilson signature, not "not cholestatic"</b> | ALP:bilirubin is 2.1, below 4. Calculate AST:ALT next and look at the blood film.
+002 | X | 2026-12-24 | Lab reports bilirubin in µmol/L. How do you calculate ALP:bilirubin? | <b>Divide bilirubin by 17.1 first (mg/dL)</b> | With µmol/L the ratio looks small in everyone, so every jaundiced child looks like Wilson.
+003 | X | 2026-12-24 | New Wilson Index: which unit for bilirubin? | <b>µmol/L – unlike the diagnostic ratio (mg/dL)</b> | Wrong units misclassify the child.
+004 | X | 2026-12-24 | Girl 12, ALF, Coombs-negative haemolysis, ALP:bilirubin 5. Wilson excluded? | <b>No – growing bones keep a child's ALP high</b> | In children the ratio must fall much further (≤1.82). Weigh age, modest AST/ALT and haemolysis together.
+005 | D | 2026-12-24 | Liver failure with Coombs-positive haemolysis, high IgG. Diagnosis? | <b>Autoimmune hepatitis with autoimmune haemolytic anaemia</b> | ALT is high and ALP normal. Wilson gives a negative Coombs test.
+006 | D | 2026-12-24 | Boy with hepatitis A, Coombs-negative haemolysis, Heinz bodies, very high ALT. Cause? | <b>G6PD deficiency triggered by hepatitis A</b> | Wilson gives only modest ALT with AST well above it.
+007 | A | 2026-12-24 | Suspected Wilson ALF: which cheap blood tests show the copper tubulopathy? | <b>Uric acid and phosphate – both low</b> | Copper injures the proximal tubule. The trap is not to measure them.
+008 | X | 2026-12-24 | Wilson ALF: urine copper is very high. Proof of Wilson? | <b>No – it rises in any ALF</b> | And it cannot be collected in anuria. Copper tests confirm later; they do not decide tonight.
+009 | A | 2026-12-24 | Score: bilirubin 308 µmol/L, INR 3.1, AST 210, WBC 12.5, albumin 26 g/L. | <b>New Wilson Index 15 – list for urgent transplant</b> | 4 + 4 + 2 + 3 + 2. No coma is needed: 11 or more predicts death without transplant.
+010 | A | 2026-12-24 | Wilson ALF, New Wilson Index 7–10. Plan? | <b>Treat, re-score daily, transplant team at the bedside</b> | The grey zone: scores of 8–10 still needed transplant, at a median of 58 days.
+011 | P | 2026-12-24 | Wilson ALF, New Wilson Index 6 or less. What do you expect? | <b>Medical therapy usually works</b> | Children who recovered on medicine scored 6 or less. Keep re-scoring: the index moves fast.
+012 | T | 2026-12-24 | Wilson ALF with encephalopathy, New Wilson Index 9. List? | <b>Yes – encephalopathy alone is an indication (EASL–ERN 2025)</b> | AASLD and ESPGHAN use the index ≥11 only; under them this child might wait.
+013 | T | 2026-12-24 | Wilson ALF, index 13: role of high-volume plasma exchange? | <b>A bridge – list the child at the same time</b> | It removes free copper and bilirubin and slows haemolysis. Recovery without transplant is the exception.
+014 | T | 2026-12-24 | Wilson ALF: which chelator, and how do you start it? | <b>Trientine on diagnosis, low dose, then increase</b> | Better tolerated than penicillamine here. It works over weeks: too slow alone when the index is ≥11.
+015 | T | 2026-12-24 | Wilson ALF with oliguria: how is the copper–chelator complex removed? | <b>CRRT</b> | The kidneys normally excrete it. Albumin dialysis also removes albumin-bound copper.
+016 | X | 2026-12-24 | Known Wilson teen stopped chelation, now in liver failure. Just restart it? | <b>No – score the index and call the transplant centre</b> | Stopping chelation can itself cause fulminant failure; restarting is not enough once the index is high.
+017 | P | 2026-12-24 | Parents ask: can a carrier parent be the living donor? | <b>Yes – a carrier liver handles copper adequately</b> | Carrier grafts do not cause disease.
+018 | P | 2026-12-24 | After transplant for fulminant Wilson: chelation, and the family? | <b>Stop chelation; still screen all siblings</b> | The graft carries working ATP7B. Each sibling has a 1 in 4 chance of being affected.
+019 | P | 2026-12-24 | Parents ask about survival after transplant for fulminant Wilson in a child. | <b>About 90% at one year; the disease is cured</b> | Without transplant, children with high scores almost all died.

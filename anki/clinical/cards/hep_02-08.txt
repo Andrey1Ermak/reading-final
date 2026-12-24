@@ -1,4 +1,5 @@
 # lesson: Preterm infant and PN cholestasis
+# deepened: 2026-12-24
 001 | D | 2026-12-16 | Working definition of PN-associated cholestasis? | <b>Direct bilirubin ≥2 mg/dL after ≥14 days of PN, other causes excluded</b> | Still investigate from >1 mg/dL.
 002 | P | 2026-12-16 | PN cholestasis risk: 2–4 weeks of PN vs >8 weeks? | <b>~14% vs 72–85%</b> | Duration of PN is the modifiable factor.
 003 | T | 2026-12-16 | Most effective cure for PN cholestasis? | <b>Enteral feeding</b> |
@@ -9,3 +10,12 @@
 008 | X | 2026-12-16 | HIDA non-excretion in a preterm on PN: meaning? | <b>Expected; does not prove atresia</b> | Stool colour and trajectory decide.
 009 | D | 2026-12-16 | On fish oil for months: which deficiency to screen for? | <b>Essential fatty acid deficiency</b> | Triene:tetraene ratio plus growth and skin.
 010 | X | 2026-12-16 | IFALD: bilirubin normalised on fish oil. Is the liver healed? | <b>Not necessarily – fibrosis can persist</b> | Follow platelets, spleen and stiffness.
+011 | A | 2026-12-24 | Infant on PN: when do you first check direct bilirubin, and how often after? | <b>At 2 weeks of PN, then every 1–2 weeks</b> | Act above 1 mg/dL; the PNAC label needs ≥2 mg/dL and a fitting course.
+012 | T | 2026-12-24 | PN will run for weeks more. Which lipid do you switch to now? | <b>A composite lipid containing fish oil (e.g. SMOF)</b> | Keep pure fish oil 1 g/kg/day for established, progressive PNAC. ESPGHAN: pure fish oil only as short rescue.
+013 | A | 2026-12-24 | Preterm cholestasis: treatable causes to exclude before calling it PNAC? | <b>Sepsis/UTI, hypothyroidism, CMV, metabolic disease, drugs</b> | PNAC is a diagnosis of exclusion that must follow the PN dose.
+014 | X | 2026-12-24 | Preterm on PN with cholestasis: UDCA started. Can it replace feeds? | <b>No – it needs an enteral route; evidence is weak</b> | Enteral feeding is the most reliable cure.
+015 | A | 2026-12-24 | Prolonged PN cholestasis: which trace elements do you review? | <b>Copper and manganese</b> | Both are excreted in bile and build up when bile flow is poor.
+016 | T | 2026-12-24 | Erythromycin for preterm feed intolerance: dose, and who benefits? | <b>40–50 mg/kg/day; only infants older than 32 weeks</b> | No proven effect on cholestasis itself.
+017 | A | 2026-12-24 | Short bowel, 4 months of PN, direct bilirubin 8, platelets falling. Plan? | <b>Fish oil 1 g/kg/day, intestinal-failure centre, assess fibrosis</b> | IFALD with portal hypertension. Each line sepsis is another hit.
+018 | A | 2026-12-24 | Preterm in the NICU: how long do you keep stool-card checks going? | <b>Until a month past the due date</b> | Ontario protocol. Unfed infants pass little stool, so ask nurses to check every diaper.
+019 | A | 2026-12-24 | Infant on pure fish oil: three things to monitor? | <b>Fatty acids (triene:tetraene), growth, bleeding</b> | Less lipid means less energy; many are already coagulopathic.
