@@ -1,4 +1,5 @@
 # lesson: Genetics in the infant
+# deepened: 2026-12-25
 001 | A | 2026-12-16 | Infant with possible atresia: when do you send genetics? | <b>Day 0–1, in parallel with the atresia pathway</b> | A result may cancel a Kasai but must never delay the cholangiogram.
 002 | P | 2026-12-16 | Alagille infant mistakenly given a Kasai: what happens? | <b>More transplant (47% vs 14%) and death (32% vs 3%)</b> | Look at heart, spine, eyes and face before the cholangiogram.
 003 | A | 2026-12-16 | Three quick bedside checks for Alagille before a cholangiogram? | <b>Echo, spine film, slit-lamp exam</b> |
@@ -6,3 +7,13 @@
 005 | D | 2026-12-16 | Which results remove the reason to operate? | <b>JAG1/NOTCH2, biallelic ABCC2, SLC25A13, low-GGT PFIC genes</b> |
 006 | D | 2026-12-16 | Neonate: conjugated jaundice, normal ALT, well, biallelic ABCC2? | <b>Neonatal Dubin–Johnson</b> | Benign; no surgery.
 007 | D | 2026-12-16 | Which lab value best raises the yield of a PFIC gene panel? | <b>Low GGT</b> |
+008 | X | 2026-12-25 | Alagille suspected, JAG1 sequencing negative. What must you check? | <b>Whether deletion/duplication analysis was done</b> | Whole-gene JAG1 deletions are about 6% of Alagille.
+009 | X | 2026-12-25 | Report: two ABCB11 variants. Diagnosis made? | <b>Not until parents show they are in trans</b> | Both on one allele means a carrier: wrong diagnosis, wrong drug.
+010 | A | 2026-12-25 | Possible atresia: which genetic test on the day of referral? | <b>Rapid trio genome; else broad panel with del/dup</b> | A rapid genome returns in 2–6 days, a panel in about 3 weeks.
+011 | A | 2026-12-25 | Alpha-1 antitrypsin in a cholestatic infant: which test? | <b>Pi type plus serum level</b> | A level alone is not enough, and SERPINA1 is not on every panel.
+012 | X | 2026-12-25 | Preterm on PN with sepsis, cholestatic. Send a genome now? | <b>No – only if it fails to improve off PN</b> | The cause is usually visible already; yield is about 5%.
+013 | T | 2026-12-25 | Biallelic SLC25A13 (citrin deficiency) in a cholestatic infant. Feeding? | <b>Lactose-free, MCT-enriched formula</b> | No surgery is needed.
+014 | A | 2026-12-25 | After Kasai, poor bile flow; panel now shows JAG1. Three actions? | <b>Re-label Alagille; assess for IBAT inhibitor; test family</b> | 
+015 | D | 2026-12-25 | High-GGT infant, murmur, normal gallbladder on ultrasound. Leaning towards? | <b>Alagille – echo, spine film, eye exam first</b> | Most atresias have an abnormal gallbladder; cardiac anomalies favour Alagille.
+016 | X | 2026-12-25 | Hepatobiliary scintigraphy shows no excretion. Atresia confirmed? | <b>No – duct paucity, hepatitis and PN do the same</b> | Specificity is only about 70%.
+017 | P | 2026-12-25 | Parents of a child with isolated atresia ask about recurrence in siblings. | <b>Rare; a negative genome does not change that</b> | 

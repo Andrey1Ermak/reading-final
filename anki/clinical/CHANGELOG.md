@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 984 cards, 90 lessons.
+Current build: 1035 cards, 91 lessons.
+
+## 2026-12-25 (+51)
+
+- 02-11 Syndromic cholestasis: 10
+- 02-12 Genetics in the infant: 10
+- 02-13 Supportive care: 10
+- 07-07 Chelators in Wilson disease: 21
 
 ## 2026-12-24 (+48)
 

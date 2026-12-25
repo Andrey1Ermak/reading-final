@@ -1,4 +1,5 @@
 # lesson: Supportive care
+# deepened: 2026-12-25
 001 | T | 2026-12-16 | UDCA dose in infant cholestasis? Maximum? | <b>10–20 mg/kg/day; do not exceed 20</b> | High dose (28–30) harmed adults with PSC.
 002 | X | 2026-12-16 | Cause of cholestasis unknown, team wants UDCA today. First? | <b>Send urine bile acids</b> | UDCA masks a synthesis defect.
 003 | A | 2026-12-16 | 4 months after Kasai, bilirubin 3.2, on a multivitamin only. What do you do? | <b>Measure A, D, E, INR; dose each vitamin separately</b> | Recheck in 4–6 weeks.
@@ -9,3 +10,13 @@
 008 | A | 2026-12-16 | Pruritus ladder in childhood cholestasis (Alagille/PFIC)? | <b>Rifampicin → sertraline → IBAT inhibitor → diversion → transplant</b> | IBAT may move earlier where licensed.
 009 | X | 2026-12-16 | IBAT inhibitor after a Kasai to save the liver? | <b>No – trials failed (EMBARK, BOLD)</b> |
 010 | A | 2026-12-16 | Biliary atresia, resting SpO2 95%: next? | <b>Work up for hepatopulmonary syndrome (contrast echo)</b> | It changes transplant timing.
+011 | T | 2026-12-25 | Vitamin A starting dose in a cholestatic infant? | <b>5,000 IU/day under 10 kg; 10,000 IU/day above</b> | Measure it: excess vitamin A causes liver fibrosis.
+012 | T | 2026-12-25 | Vitamin D starting dose in infant cholestasis? | <b>Cholecalciferol 2,000–5,000 IU/day</b> | Check 25-OH vitamin D every 3–6 months.
+013 | T | 2026-12-25 | Vitamin E in cholestasis: form, dose and marker? | <b>TPGS 15–25 IU/kg/day; E:total lipid ratio</b> | High lipids make a raw serum vitamin E look falsely normal.
+014 | X | 2026-12-25 | Cholestatic infant with a normal INR. Vitamin K stores adequate? | <b>No – INR is a late marker</b> | PIVKA-II detects deficiency earlier; keep daily oral vitamin K.
+015 | T | 2026-12-25 | Cholestatic infant: energy and protein targets? | <b>Energy 130%, protein 130–150% of age requirement</b> | Do not restrict protein; for encephalopathy at most 2–3 days.
+016 | T | 2026-12-25 | Fat in a cholestatic infant's feed: MCT share? | <b>Start MCT:LCT 30:70; keep MCT below 80% of fat</b> | Too much MCT causes essential fatty acid deficiency.
+017 | A | 2026-12-25 | Cholestatic infant: when do you start tube feeding? | <b>Energy goals missed 2 weeks, or poor growth 2–4 weeks</b> | Feed every 1–2 h or continuously; reach for the tube early.
+018 | T | 2026-12-25 | Rifampicin for cholestatic itch: dose and what to monitor? | <b>About 5 mg/kg/day (range 4–10); liver tests</b> | Rifampicin can itself injure the liver.
+019 | X | 2026-12-25 | PFIC2 with two truncating ABCB11 variants, refractory itch. Plan? | <b>Transplant – IBAT inhibitor and diversion unlikely to work</b> | Diversion helps responsive BSEP genotypes, not truncating ones.
+020 | A | 2026-12-25 | Cholestatic infant who may need a transplant: which vaccines early? | <b>MMR and varicella from 6 months</b> | Live vaccines cannot be given after transplant.

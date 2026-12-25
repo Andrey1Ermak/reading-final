@@ -1,4 +1,5 @@
 # lesson: Syndromic cholestasis
+# deepened: 2026-12-25
 001 | D | 2026-12-16 | Newborn with Down syndrome: hepatomegaly, ascites, cholestasis, blasts on film? | <b>Transient abnormal myelopoiesis (TAM), GATA1</b> | Always send a blood film.
 002 | T | 2026-12-16 | Severe TAM with liver dysfunction: treatment? | <b>Low-dose cytarabine</b> | Cuts early death and liver fibrosis; does not prevent later leukaemia.
 003 | X | 2026-12-16 | Down syndrome + pale stools + high GGT: blame the syndrome? | <b>No – standard atresia pathway</b> |
@@ -8,3 +9,13 @@
 007 | D | 2026-12-16 | Cholestatic hypoglycaemic infant, pituitary normal, long palpebral fissures? | <b>Kabuki syndrome with hyperinsulinism</b> | Send insulin in the critical sample; responds to diazoxide.
 008 | D | 2026-12-16 | Cholestasis, hypotonia, seizures, large fontanelle, renal cysts: test? | <b>Very long chain fatty acids (Zellweger)</b> |
 009 | D | 2026-12-16 | Intractable diarrhoea + woolly hair + liver disease? | <b>Tricho-hepato-enteric syndrome (TTC37/SKIV2L)</b> |
+010 | X | 2026-12-25 | Low-GGT cholestasis, contractures, normal platelet count. Safe to biopsy? | <b>No – ARC platelets fail despite a normal count</b> | Most children who bled after an ARC biopsy had a normal count.
+011 | A | 2026-12-25 | Suspected ARC: how do you make the diagnosis without a biopsy? | <b>Genome, urine tubular studies, platelet EM or flow</b> | If surgery is unavoidable, plan it with haematology.
+012 | X | 2026-12-25 | Cholestasis, webbed 2nd–3rd toes, cholesterol normal. SLOS excluded? | <b>No – send plasma 7-DHC</b> | Cholesterol is normal in about 10%. Draw sterols before cholesterol feeds or transfusion.
+013 | T | 2026-12-25 | SLOS confirmed in a cholestatic infant. Treatment? | <b>Dietary cholesterol, plus bile acids</b> | Statins are not recommended; the cholestasis often resolves.
+014 | A | 2026-12-25 | Cholestatic infant with low glucose: what do you draw at that moment? | <b>Insulin, beta-hydroxybutyrate, free fatty acids, cortisol</b> | Detectable insulin with suppressed ketones means hyperinsulinism, not only hypopituitarism.
+015 | T | 2026-12-25 | Kabuki syndrome with hyperinsulinism. First drug? | <b>Diazoxide</b> | About nine in ten respond.
+016 | A | 2026-12-25 | Cholestatic infant with Down syndrome: three checks beyond liver tests? | <b>Blood film, thyroid tests, stool colour</b> | Most cases are multifactorial, but TAM and atresia must not be missed.
+017 | P | 2026-12-25 | Parents: TAM settled after cytarabine. Is the leukaemia risk gone? | <b>No – about a quarter still get ML-DS</b> | Cytarabine treats the liver, not the clone; follow the blood count.
+018 | D | 2026-12-25 | Low-GGT cholestasis: low serum bile acids vs high. Meaning? | <b>Low: synthesis defect; high: transport or trafficking defect</b> | Synthesis defects respond to cholic acid: send urine bile acids.
+019 | A | 2026-12-25 | Dysmorphic cholestatic infant, negative cholestasis panel. Next test? | <b>Trio genome with copy-number analysis</b> | Re-analyse in 2–3 years. A trisomy needs an aneuploidy test or karyotype.

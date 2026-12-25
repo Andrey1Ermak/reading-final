@@ -1,0 +1,23 @@
+# lesson: Chelators in Wilson disease
+# deepened: 2026-12-25
+001 | D | 2026-12-25 | Neuro Wilson, week 3 on full-dose penicillamine: new dysarthria, drooling. What is it? | <b>Early paradoxical neurological worsening</b> | Copper is mobilised faster than it is cleared; it is not untreated disease progressing.
+002 | A | 2026-12-25 | Early neurological worsening on a chelator. What do you do with chelation? | <b>Reduce the dose or change agent; never stop all</b> | Exclude other causes first and involve neurology.
+003 | T | 2026-12-25 | Child with neurological Wilson: how do you start the chelator? | <b>A quarter to a third of target, step up every 1–2 weeks</b> | Examine at each step. Full dose from day one is the main risk you can change.
+004 | T | 2026-12-25 | Child target dose of penicillamine or trientine (AASLD)? | <b>20 mg/kg/day in 2–3 doses, reached stepwise</b> | Rounded to the nearest 250 mg. Above 20 mg/kg trientine brings more adverse effects.
+005 | T | 2026-12-25 | Chelator maintenance dose after de-coppering? | <b>10–15 mg/kg/day</b> | Same for penicillamine and trientine.
+006 | A | 2026-12-25 | Neuro Wilson, chelator about to start. Which three baselines? | <b>UWDRS score, brain MRI, video of speech, writing, gait</b> | You need them to recognise early worsening later.
+007 | X | 2026-12-25 | Agitated teen with neurological Wilson. Give haloperidol? | <b>No – dopamine blockers worsen Wilson dystonia</b> | They also add risk of early worsening; choose alternatives.
+008 | X | 2026-12-25 | Rash and fever in week 2 of penicillamine. Stop chelation? | <b>Stop penicillamine, start trientine the same day</b> | A gap in chelation is how compensated Wilson becomes fulminant Wilson.
+009 | A | 2026-12-25 | Penicillamine: which tests, how often? | <b>Blood count and urinalysis weekly at first, then each visit</b> | Protein or cells in the urine: stop penicillamine at once and switch.
+010 | T | 2026-12-25 | Penicillamine: which vitamin do you add, at what dose? | <b>Pyridoxine 25–50 mg daily</b> | Penicillamine is a vitamin B6 antagonist. Give it 1 h before or 2 h after meals.
+011 | X | 2026-12-25 | Switch trientine 2HCl to 4HCl (Cuprior/Cuvrior) mg-for-mg? | <b>No – dose in mg of base, then measure</b> | 4HCl 300 mg tablet = 150 mg base, 2HCl 250 mg ≈ 167 mg base, and 4HCl gives higher exposure; start 4HCl at about 0.6 of the 2HCl base dose.
+012 | A | 2026-12-25 | Family on trientine changes pharmacy or country. Two actions? | <b>Write the dose in mg of base; urine copper in 4–6 weeks</b> | The salts are not interchangeable by label milligrams.
+013 | X | 2026-12-25 | Stable teen switched penicillamine to trientine; urine copper 511 → 274 µg/24 h. Failure? | <b>No – expected; judge by NCC and the patient</b> | Lower urine copper on trientine is still in the well-treated range.
+014 | A | 2026-12-25 | Maintenance 24-h urine copper target on a chelator? | <b>About 200–500 µg/24 h</b> | About 150–500 on trientine. Early in de-coppering it is often above 1000.
+015 | A | 2026-12-25 | On a chelator: urine copper below 100 µg/24 h or NCC below 5 µg/dL. Meaning? | <b>Over-treatment</b> | Copper deficiency follows: neutropenia, sideroblastic anaemia, hepatic iron.
+016 | A | 2026-12-25 | On a chelator: NCC above 25 µg/dL. Meaning? | <b>Not taking it, or dose too low</b> | Ask, count tablets, measure.
+017 | T | 2026-12-25 | Teen girl on trientine: what to watch, and how to give iron? | <b>Iron deficiency; iron at least 2 h from trientine</b> | Trientine chelates iron too. Keep it 1 h before or 2 h after zinc, calcium, magnesium.
+018 | T | 2026-12-25 | Symptomatic hepatic Wilson with low counts, kidney disease or drug allergy. Which chelator? | <b>Trientine</b> | Both chelators work equally well on the liver; tolerability decides.
+019 | P | 2026-12-25 | Parents of a child with neuro Wilson: risk of getting worse at first? | <b>About one in five, within 6 months</b> | Hepatic about 1%, presymptomatic none. Four in ten who worsen never recover, so start slow.
+020 | D | 2026-12-25 | Neuro Wilson, stable, now worse after a year on chelation. Most likely cause? | <b>Non-adherence or another illness, not the drug</b> | Late worsening is not mobilisation; check adherence and urine copper.
+021 | A | 2026-12-25 | Relentless neurological decline despite well-run chelation. Next step? | <b>Refer early for transplant assessment</b> | EASL–ERN 2025 accepts neurological Wilson as a possible transplant indication.
