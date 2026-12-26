@@ -1,5 +1,9 @@
 # lesson: Block 2 synthesis
+# deepened: 2026-12-26
 001 | A | 2026-12-16 | Order of urgency in neonatal cholestasis: hours, weeks, months? | <b>Hours: sepsis, galactosaemia, adrenal. Weeks: atresia. Months: nutrition</b> | Work up by the fastest clock, not the commonest disease.
 002 | A | 2026-12-16 | First thing to look up in any jaundiced infant's chart? | <b>The newborn direct bilirubin</b> | Above the lab range = first signal of atresia.
 003 | A | 2026-12-16 | 29-weeker after NEC, 6 weeks of PN, direct bilirubin rising, pale stools on two days. Plan? | <b>Change lipid, advance feeds, check stools daily; ultrasound + cholangiogram if pale persists</b> |
 004 | D | 2026-12-16 | High GGT + high citrulline vs low GGT + low bile acids: which diseases? | <b>Citrin deficiency; bile acid synthesis defect</b> |
+005 | A | 2026-12-26 | JAG1 pathogenic, pale stools, non-excreting HIDA, cholangiogram booked. Order of work? | <b>Echo, spine film, eye exam; cholangiogram only if doubt remains</b> | If the duct is patent, no portoenterostomy. A gene result may cancel a Kasai, never delay a cholangiogram.
+006 | P | 2026-12-26 | Why avoid a Kasai in Alagille syndrome? What do you tell parents? | <b>Worse outcome: transplant in about half, death in about a third</b> | Versus about 14% transplant in atresia after a Kasai.
+007 | A | 2026-12-26 | Breastfed, thriving, 26 days: direct bilirubin 2.1, yellow stools. Plan this week? | <b>Day-one tests, IV vitamin K, ultrasound, then biopsy or cholangiogram</b> | Thriving and breast milk explain nothing; early atresia can have pigmented stools.

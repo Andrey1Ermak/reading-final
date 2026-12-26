@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1035 cards, 91 lessons.
+Current build: 1069 cards, 92 lessons.
+
+## 2026-12-26 (+34)
+
+- 02-14 Block 2 synthesis: 3
+- 03-01 Biliary atresia phenotypes: 8
+- 03-02 Pathogenesis you can use: 4
+- 07-08 Zinc in Wilson disease: 19
 
 ## 2026-12-25 (+51)
 

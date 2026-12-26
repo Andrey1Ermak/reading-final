@@ -1,4 +1,5 @@
 # lesson: Biliary atresia phenotypes
+# deepened: 2026-12-26
 001 | D | 2026-12-16 | Biliary atresia surgical types I, II, III: level of block? Commonest? | <b>I common bile duct, II common hepatic duct, III porta hepatis (~90%)</b> |
 002 | D | 2026-12-16 | Anomalies of biliary atresia splenic malformation (BASM)? | <b>Polysplenia, situs inversus, heart defects, preduodenal portal vein, absent IVC</b> | ~10% of cases in the West. Linked to maternal diabetes.
 003 | A | 2026-12-16 | Every infant with biliary atresia needs which cardiac test? | <b>Echocardiogram</b> | It changes anaesthesia and transplant planning.
@@ -6,3 +7,11 @@
 005 | D | 2026-12-16 | Cystic atresia vs choledochal cyst on ultrasound? | <b>Atresia: small cyst, abnormal gallbladder, NON-dilated intrahepatic ducts</b> | Choledochal cyst: larger, dilated intrahepatic ducts.
 006 | P | 2026-12-16 | Cystic biliary atresia: prognosis if operated early? | <b>Better – >75% clear jaundice</b> | Outcome is tied to age at surgery.
 007 | P | 2026-12-16 | CMV-associated atresia: effect on outcome? | <b>Clears jaundice less often</b> | Antivirals only within a protocol.
+008 | A | 2026-12-26 | Jaundiced 5-week-old with dextrocardia and a midline liver. Before surgery? | <b>Assume BASM: echo, map portal vein and IVC, plan with cardiology</b> | The heart lesion may dominate the course; the vein anatomy changes the Kasai and a later transplant.
+009 | D | 2026-12-26 | Infant with duodenal atresia now has cholestasis and pale stools. Which form to look for? | <b>Biliary atresia splenic malformation</b> | Most infants with both atresias also had BASM. Check spleen, situs, veins, heart.
+010 | A | 2026-12-26 | Infant with biliary atresia looks dysmorphic. Which extra test before the Kasai? | <b>Karyotype or chromosomal microarray</b> | Think cat-eye syndrome (22q11). Echo and abdominal vein ultrasound in every infant.
+011 | P | 2026-12-26 | Atresia with a major heart defect: what mostly decides survival? | <b>The heart, not the liver</b> | Cardiac-associated atresia had 40% mortality vs 4% in controls. Plan anaesthesia with cardiology.
+012 | A | 2026-12-26 | Suspected atresia: which CMV tests do you send at presentation? | <b>Serum CMV IgM plus blood or urine PCR</b> | IgM defines the CMV-associated subgroup; PCR diagnoses infection. Record it; never let it delay the cholangiogram.
+013 | P | 2026-12-26 | Mother with diabetes asks: did my diabetes cause the atresia? | <b>Linked to it, about double the risk; not a proven cause</b> | Association is not cause. Strongest link is with the splenic malformation form.
+014 | X | 2026-12-26 | Pale stools in an infant from a low-incidence ancestry, born in summer. Lower suspicion? | <b>No – stool colour and conjugated bilirubin decide</b> | Ancestry shifts the prior only; season is not a clinical tool. South Asian infants in England reached the Kasai later.
+015 | A | 2026-12-26 | Antenatal hilar cyst: what decides atresia timetable vs elective cyst surgery? | <b>Stool colour and conjugated bilirubin</b> | Pale stools with raised conjugated bilirubin: cystic atresia, urgent cholangiogram, not the cyst size.

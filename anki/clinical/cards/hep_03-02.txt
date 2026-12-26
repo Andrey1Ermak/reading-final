@@ -1,6 +1,11 @@
 # lesson: Pathogenesis you can use
+# deepened: 2026-12-26
 001 | P | 2026-12-16 | Parents ask: "Did we cause biliary atresia in pregnancy?" | <b>No proven maternal cause; injury starts before birth</b> | Recurrence in siblings is rare; even identical twins are usually discordant.
 002 | A | 2026-12-16 | Co-twin of an infant with biliary atresia: what do you do? | <b>Fractionated bilirubin and stool colour check</b> | Genetic testing is not needed.
 003 | M | 2026-12-16 | Evidence that atresia starts before birth: which lab finding? | <b>Direct bilirubin already raised on days 1–2</b> |
 004 | M | 2026-12-16 | Current model of biliary atresia pathogenesis in one line? | <b>Susceptible duct + perinatal insult → immune attack → fibrosis</b> | Viral, toxic and genetic factors each contribute; none alone.
 005 | A | 2026-12-16 | BASM: which gene to consider? | <b>PKD1L1 (ciliary/laterality)</b> |
+006 | X | 2026-12-26 | Kasai at 80 days, CMV positive. Did CMV cause the atresia? | <b>Not proven – it is often acquired after birth</b> | CMV positivity rises with age at surgery (none before 30 days, a third after 70). It still predicts worse clearance.
+007 | M | 2026-12-26 | Why do immune drugs after the Kasai not rescue the liver? | <b>The duct is already destroyed at diagnosis</b> | Steroids and IVIG act on the last step of the cascade; they cannot rebuild a duct.
+008 | X | 2026-12-26 | N-acetylcysteine or rituximab after the Kasai, outside a trial? | <b>No – no efficacy data in infants</b> | NAC is in a phase 2 trial; rituximab data are a mechanistic pilot only.
+009 | A | 2026-12-26 | Isolated, non-syndromic atresia: send a gene panel to find the cause? | <b>No – keep genetics for syndromic forms</b> | In BASM with situs anomaly consider a ciliary panel including PKD1L1.

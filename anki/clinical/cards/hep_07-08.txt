@@ -1,0 +1,21 @@
+# lesson: Zinc in Wilson disease
+# deepened: 2026-12-26
+001 | M | 2026-12-26 | How does zinc control copper in Wilson disease? | <b>Gut metallothionein traps copper; it leaves in shed cells</b> | Zinc blocks entry, it is not a chelator. The store drains slowly, over months.
+002 | T | 2026-12-26 | Which Wilson patient suits zinc as first-line therapy? | <b>Well, screened child with mild or no liver injury</b> | Jaundice, low albumin, raised INR or cirrhosis: start a chelator instead.
+003 | T | 2026-12-26 | Zinc dose in a Wilson child under 5 years? | <b>50 mg elemental zinc a day (25 mg twice daily)</b> | AASLD splits the 50 mg into three doses; the ESPGHAN table uses age 6 as the cut-off.
+004 | T | 2026-12-26 | Zinc dose for a Wilson child over 5 years and under 50 kg? | <b>25 mg elemental zinc three times a day</b> | 75 mg/day. Re-band when the child grows.
+005 | X | 2026-12-26 | Wilson boy started zinc at age 4, now weighs over 50 kg. What do you change? | <b>Adult dose: 50 mg three times a day</b> | Above 50 kg the dose is 150 mg/day. Check weight at every visit.
+006 | X | 2026-12-26 | Zinc prescription reads "50 mg twice daily". What is missing? | <b>"Elemental zinc"</b> | Salts carry different zinc: acetate about 30%, sulfate 23%, gluconate 14%.
+007 | T | 2026-12-26 | How must zinc be taken relative to meals? | <b>1 h before or 2 h after food</b> | Food blunts zinc; doses with meals are the commonest cause of apparent failure.
+008 | D | 2026-12-26 | Target 24-h urine copper on stable zinc therapy? | <b>30–75 µg/24 h</b> | ESPGHAN target; older EASL allowed up to 100. Never read it without the urine zinc.
+009 | D | 2026-12-26 | On zinc: which test proves the zinc is being taken? | <b>24-h urine zinc above 2 mg</b> | ESPGHAN gives serum zinc above 125 µg/dL as an alternative.
+010 | X | 2026-12-26 | On zinc, urine copper falls from 160 to 58 µg/24 h. Is zinc failing? | <b>No – a falling urine copper is the goal</b> | A high urine copper as a good sign belongs to chelators, not zinc.
+011 | A | 2026-12-26 | Girl 4, zinc 9 months: ALT 88, urine copper 160, urine zinc 0.6 mg. Next? | <b>Give doses away from food; keep zinc; recheck</b> | Low urine zinc means not absorbed, not drug failure. Recheck in 1–3 months.
+012 | A | 2026-12-26 | On zinc: urine copper over 75 µg, urine zinc over 2 mg, ALT raised. Next? | <b>True zinc failure – switch to a chelator</b> | Uncommon. Prove intake with the urine zinc before you blame the drug.
+013 | X | 2026-12-26 | On zinc: urine copper 12 µg/24 h, ALT normal. Perfect control? | <b>No – over-treatment; check serum copper and blood count</b> | Below 20 µg risks copper deficiency: anaemia, neutropenia, rarely myeloneuropathy. Reduce or briefly pause zinc.
+014 | D | 2026-12-26 | On zinc: urine copper 30–75, urine zinc over 2 mg, ALT raised. Think of? | <b>Another liver disease</b> | MASLD, autoimmune hepatitis, a virus or a drug, before blaming zinc.
+015 | X | 2026-12-26 | Lipase raised on zinc, no pain, normal imaging. Stop zinc for pancreatitis? | <b>No – isolated amylase and lipase rises are expected</b> | They are benign and not a reason to stop.
+016 | T | 2026-12-26 | Child has epigastric pain on zinc sulfate. First step? | <b>Switch to zinc acetate</b> | Change the salt or timing before the drug: stomach upset is mainly a sulfate problem.
+017 | P | 2026-12-26 | Parents ask how fast zinc works. What do you expect? | <b>Clear falls by 6 months; normal ALT by about 12</b> | A few take up to 2 years. Flat or rising ALT at 6 months with proven intake is failure.
+018 | A | 2026-12-26 | Patient switched from a chelator to zinc: urine copper falls for months. How do you judge it? | <b>Expected; set a new baseline before judging</b> | After any dose or drug change, recheck urine copper at 4–6 weeks.
+019 | T | 2026-12-26 | On zinc: does the child need a copper-restricted diet? | <b>No – zinc itself blocks copper absorption</b> | ESPGHAN position.
