@@ -1,0 +1,27 @@
+# lesson: Wilson monitoring: urine copper targets, free copper, adherence, transition
+# deepened: 2026-12-27
+001 | X | 2026-12-27 | Boy 16 on trientine: urine copper 85 µg/24 h, ALT 25 → 74. Reading? | <b>Missed doses until proved otherwise</b> | On a chelator urine copper is the drug's output. Check intake before you cut the dose.
+002 | A | 2026-12-27 | Low urine copper on a chelator. First step before any dose change? | <b>Repeat full 24-h urine on a supervised dose day</b> | Acid-washed container, volume recorded. Then refills, pill count, private talk.
+003 | X | 2026-12-27 | Teen collected his urine the day after a sleepover. Trap? | <b>A missed-dose day reads as over-treatment</b> | Off drug, the same low number is untreated copper output; above 50 µg means re-accumulation.
+004 | A | 2026-12-27 | Stable chelation, doubt about intake: 48 h off drug. Result that suggests excess copper? | <b>24-h urine copper above 50 µg</b> | A compliant, well-treated patient excretes less than about 50 µg after the pause.
+005 | X | 2026-12-27 | 48 h off chelator, urine copper 40 µg. Adherence proven? | <b>No – a normal value cannot clear him</b> | Some non-adherent patients still read normal. A raised value only supports suspicion.
+006 | X | 2026-12-27 | Who must not do the 48-h off-chelator test? | <b>Decompensated liver or unstable neurological disease</b> | Even a short pause is unwise in them.
+007 | A | 2026-12-27 | Maintenance chelator: urine copper below 100, NCC below 5, ALT normal. Two actions? | <b>Blood count with neutrophils; lower the dose</b> | True copper depletion causes low white cells and anaemia. Prove intake first.
+008 | A | 2026-12-27 | Maintenance chelator: urine copper stays above 500 µg/24 h. Action? | <b>Keep the dose, ask about past gaps, recheck in 3 months</b> | Large residual load, early in treatment or after a lapse.
+009 | X | 2026-12-27 | On a chelator: urine copper 200–500, free copper normal, ALT raised. Increase the chelator? | <b>No – look for another liver disease</b> | MASLD, AIH, viruses, drugs; consider biopsy.
+010 | A | 2026-12-27 | Best routine test to catch non-adherence in Wilson? | <b>Serial on-drug 24-h urine copper</b> | Calculated free copper does not separate adherent from non-adherent patients.
+011 | X | 2026-12-27 | Teen says "I never miss a dose." Accept it? | <b>No – check refills and ask privately</b> | About one patient in four is non-adherent, children included.
+012 | A | 2026-12-27 | How do you ask a Wilson teen about missed doses? | <b>"Most people miss some doses. How many last week?"</b> | Makes honesty easy. Ask at every visit, as a vital sign, not an accusation.
+013 | D | 2026-12-27 | Pharmacy refills cover less than 80% of days. Meaning? | <b>At least one dose in five is missed</b> | Pair refills with self-report; they agree only moderately.
+014 | A | 2026-12-27 | Teen missing doses on trientine. Practical fixes? | <b>Tie doses to waking and bedtime, away from food; reminder</b> | Fewest daily doses, one pharmacy, involve the family. Recheck urine in 4–6 weeks.
+015 | P | 2026-12-27 | Teen feels well and wants to stop his Wilson pills. What do you say? | <b>Feeling well means controlled, not cured</b> | Gaps show years later as liver or brain damage; stopping can cause liver failure.
+016 | X | 2026-12-27 | Side effects that make Wilson patients stop treatment silently? | <b>Stomach upset on zinc; rash on penicillamine</b> | Ask about them directly; they hide behind "I take it".
+017 | X | 2026-12-27 | Wilson child cannot tolerate the drug. Treatment holiday? | <b>No – switch drug; therapy is lifelong</b> | Intolerance means switching, never stopping.
+018 | A | 2026-12-27 | Stable Wilson child on maintenance: minimum follow-up? | <b>Review twice a year; 24-h urine copper at least yearly</b> | Re-dose by weight at every visit: children outgrow their mg/kg.
+019 | X | 2026-12-27 | Stable 15-year-old with Wilson. Space visits to yearly? | <b>No – adolescence is when stable patients destabilise</b> | Adherence falls and parents stop supervising tablets.
+020 | A | 2026-12-27 | Wilson on maintenance: findings needing urgent review, not routine? | <b>Jaundice, falling albumin, new tremor, mood change</b> |
+021 | A | 2026-12-27 | When do you start transition planning in Wilson disease? | <b>About age 14, gradually</b> | The danger is the gap before the first adult visit. Joint visit before transfer.
+022 | A | 2026-12-27 | Wilson handover letter: drug details that must travel? | <b>Drug, salt, mg/kg, timing to food, side-effect history</b> | Trientine 2HCl and 4HCl doses differ. "On trientine" alone leaves the adult team blind.
+023 | A | 2026-12-27 | Wilson handover letter: which numbers? | <b>Last three 24-h urine coppers, REC or NCC trend, ALT, stiffness, FBC</b> | Plus proof of diagnosis, neuro and mood baseline, contraception and pregnancy plan.
+024 | X | 2026-12-27 | Stable Wilson patient on treatment: exchangeable copper below healthy range. Copper deficiency? | <b>Not by itself</b> | Many stable patients read low; treatment targets are unsettled. Check blood count and urine copper.
+025 | D | 2026-12-27 | REC above 14% in a patient on treatment. Meaning? | <b>Loose copper present: think missed doses</b> | Use REC over calculated NCC where available; ignore a negative NCC.

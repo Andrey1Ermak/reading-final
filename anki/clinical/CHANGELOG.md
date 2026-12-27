@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1069 cards, 92 lessons.
+Current build: 1113 cards, 93 lessons.
+
+## 2026-12-27 (+44)
+
+- 03-03 Diagnosis of biliary atresia: 9
+- 03-04 Timing of the Kasai: 4
+- 03-05 The Kasai operation: 6
+- 07-09 Wilson monitoring: urine copper targets, free copper, adherence, transition: 25
 
 ## 2026-12-26 (+34)
 

@@ -1,4 +1,5 @@
 # lesson: Diagnosis of biliary atresia
+# deepened: 2026-12-27
 001 | X | 2026-12-16 | Which pre-operative test PROVES biliary atresia? | <b>None – only cholangiogram with remnant histology</b> |
 002 | D | 2026-12-16 | MMP-7 in suspected atresia: what is it best at? | <b>Ruling out (NPV ~97%)</b> | Sensitivity ~94%, specificity ~78%.
 003 | X | 2026-12-16 | Conditions with high MMP-7 but no atresia? | <b>Choledochal cyst, A1AT deficiency</b> | Check anatomy and Pi type first.
@@ -9,3 +10,12 @@
 008 | D | 2026-12-16 | Ultrasound findings with the highest specificity for atresia? | <b>Triangular cord (~97%), then gallbladder abnormality and subcapsular flow (~92%)</b> |
 009 | X | 2026-12-16 | High MMP-7, PiZZ, pigmented stools: laparotomy? | <b>Avoid – A1AT deficiency explains it</b> |
 010 | A | 2026-12-16 | Best single habit to prevent a late Kasai? | <b>Run tests in parallel, not in series</b> |
+011 | A | 2026-12-27 | Before the cholangiogram: which mimics must be checked first? | <b>A1AT phenotype, sweat test or CFTR, Alagille features</b> | A patent but hypoplastic tree can fail to fill and look like atresia.
+012 | A | 2026-12-27 | How do you plan and consent the cholangiogram? | <b>As the first step of a Kasai; consent for both</b> | One anaesthetic, one trip to theatre.
+013 | D | 2026-12-27 | Ultrasound: cyst at the porta. Intrahepatic ducts not dilated vs dilated? | <b>Not dilated: cystic atresia. Dilated: choledochal cyst</b> | A bile-free cyst with abnormal ducts at surgery is atresia: proceed to Kasai.
+014 | X | 2026-12-27 | MMP-7 below cut-off, but stools stay pale. Atresia excluded? | <b>No – pale stools outrank a low MMP-7</b> | About 6% of atresia read below the cut-off; stored or haemolysed samples read lower.
+015 | X | 2026-12-27 | 3-week-old, MMP-7 borderline. Close the case? | <b>No – MMP-7 runs lower in the first month; repeat</b> | Repeat MMP-7 or biopsy within 1–2 weeks and watch the stools.
+016 | D | 2026-12-27 | Cholestatic infant: GGT level that raises high suspicion of atresia? | <b>Above about 300 U/L</b> | Chinese 2025: consider above 100. Useful cut-offs rise with age, about 190 to 280.
+017 | D | 2026-12-27 | Cholestatic infant, GGT above 800 IU/L. Besides atresia, think of? | <b>Neonatal sclerosing cholangitis</b> | Alagille, A1AT deficiency and PFIC3 also raise GGT.
+018 | A | 2026-12-27 | Atresia probability only moderate. How to avoid a full laparotomy? | <b>Laparoscopic cholangiogram</b> | Percutaneous cholecystocholangiography is an option where expertise exists.
+019 | A | 2026-12-27 | Normal scan, stools still pale a week later. Next step? | <b>Escalate: MMP-7, biopsy or cholangiogram</b> | A second scan rarely changes management; never let it delay the decision.
