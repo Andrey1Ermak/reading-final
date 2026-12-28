@@ -1,0 +1,20 @@
+# lesson: Neuropsychiatric Wilson disease: MRI, KF rings, the adolescent diagnosed late
+# deepened: 2026-12-28
+001 | D | 2026-12-28 | Girl 15 on risperidone 2 mg: drooling, rigidity, tremor within a week. Think of? | <b>Wilson disease: fragile basal ganglia</b> | Severe EPS on a low dose is a clue, not an explanation. Send copper studies.
+002 | X | 2026-12-28 | Teen with mood change, ALT 62, platelets 128. Called fatty liver. Trap? | <b>Any ALT rise with mood or motor change needs copper studies</b> | Low platelets hint at portal hypertension. Do not let the ALT go unrepeated.
+003 | D | 2026-12-28 | Teen with neurological signs, no KF ring, normal untreated brain MRI. Conclusion? | <b>Wilson very unlikely: look elsewhere</b> | Almost every untreated neurological patient has an abnormal MRI and a ring.
+004 | A | 2026-12-28 | How do you ask the eye team to look for Wilson disease? | <b>Slit-lamp examination for Kayser–Fleischer rings, by name</b> | Fundoscopy or a torch is not the test. Early rings sit at 12 and 6 o'clock; gonioscopy may be needed.
+005 | X | 2026-12-28 | KF-like ring in a child with long-standing cholestasis. Wilson proven? | <b>No – chronic cholestasis can give similar rings</b> | Always read the ring with copper studies.
+006 | P | 2026-12-28 | Treated Wilson teen: KF rings had faded, now reappear. Meaning? | <b>Non-adherence until proved otherwise</b> | Rings and sunflower cataract fade over years of effective treatment.
+007 | D | 2026-12-28 | Wilson child with cirrhosis: bright globus pallidus on T1 MRI. What is it? | <b>Manganese from liver disease and shunting, not brain copper</b> | Read T1 for the liver, T2 for brain injury, SWI for the metal.
+008 | D | 2026-12-28 | Core brain MRI finding in neurological Wilson disease? | <b>Bilateral symmetrical T2 high signal: putamen, caudate, thalamus</b> | Putamen first. With years of delay the pons and midbrain follow.
+009 | X | 2026-12-28 | Suspected neuro Wilson, no giant panda sign on MRI. Excluded? | <b>No – the panda sign is specific, not sensitive</b> | It is seen in only a minority of neurological patients.
+010 | A | 2026-12-28 | Suspected neuro Wilson: which MRI sequences, and when? | <b>T2, FLAIR, T1 and SWI, before chelation starts</b> | Scan before the first dose so later change can be judged.
+011 | A | 2026-12-28 | Neuro Wilson on treatment: when do you repeat the brain MRI? | <b>At about one year, or sooner with any worsening</b> | Read it with the clinical score (UWDRS or GAS).
+012 | P | 2026-12-28 | Parents: when will her speech and tremor improve on treatment? | <b>Mood in weeks; movement over many months, often incomplete</b> | Set this expectation early so slow motor recovery is not read as failure.
+013 | T | 2026-12-28 | Neuro Wilson teen needs an antipsychotic. How do you choose? | <b>Lowest dose, weak D2 blocker, co-managed with psychiatry</b> | These patients are very sensitive to extrapyramidal effects.
+014 | X | 2026-12-28 | Neuro Wilson on clozapine and a chelator, large spleen. What must you watch? | <b>Full blood count: cytopenias add up</b> | Clozapine suppresses marrow on top of chelator effects and hypersplenism.
+015 | D | 2026-12-28 | Young person: tremor, dysarthria, drooling, fixed smile. Essential tremor? | <b>No – bulbar signs point to Wilson; test copper</b> | New movement disorder plus speech change is Wilson until copper studies say otherwise.
+016 | X | 2026-12-28 | Girl 12 with dystonia and dysarthria. Too young for neurological Wilson? | <b>No – onset at 10–14 is well described</b> | Under 10 it is rare. In children dysarthria is the commonest neurological symptom.
+017 | D | 2026-12-28 | Usual psychiatric picture of Wilson disease in a teenager? | <b>Irritability, disinhibition, mood swings, depression; psychosis is uncommon</b> | Look for subtle motor signs in the moody teenager.
+018 | D | 2026-12-28 | Screened, symptom-free sibling has KF rings. Meaning? | <b>Disease already established, not just inherited</b> | Copper has overflowed beyond the liver: manage as affected.

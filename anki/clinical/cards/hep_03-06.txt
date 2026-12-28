@@ -1,7 +1,15 @@
 # lesson: Adjuvant therapy after the Kasai
+# deepened: 2026-12-28
 001 | X | 2026-12-16 | Steroids after the Kasai as routine? | <b>No</b> | START: no gain in drainage or survival; serious events in the first 30 days doubled; slower growth.
 002 | A | 2026-12-16 | In whom could steroids be discussed after a Kasai? | <b>Isolated atresia, operated <70 days, good ductules, no infection or leak</b> | An option, not a standard.
 003 | X | 2026-12-16 | Day 2 after Kasai: ileus, bile-stained drain, steroids planned. Do what? | <b>Hold steroids</b> |
 004 | T | 2026-12-16 | UDCA after a successful Kasai: what does it do? | <b>Lowers ALT and GGT; no proven effect on survival</b> | 10–20 mg/kg/day.
 005 | X | 2026-12-16 | IVIG or IBAT inhibitor after the Kasai? | <b>No – trials negative</b> | Right adjuvant for a failing Kasai = transplant assessment.
 006 | A | 2026-12-16 | Infant on high-dose steroids after the Kasai: what about live vaccines? | <b>Defer them</b> |
+007 | X | 2026-12-28 | 95-day-old after Kasai, splenic malformation, firm liver. Steroids? | <b>No – start early transplant planning</b> | Late Kasai with cirrhosis: steroid harm remains, no benefit.
+008 | A | 2026-12-28 | Cleared child on ursodiol; family wants to stop. Plan? | <b>Stop; recheck liver tests in 4–8 weeks; restart if they rise</b> | ALT and GGT rose in most drained children off ursodiol.
+009 | X | 2026-12-28 | Bilirubin 5 mg/dL at 3 months after Kasai, on all adjuvants. Add a drug? | <b>No – transplant assessment now</b> | No adjuvant changes a failed drainage.
+010 | T | 2026-12-28 | If steroids are used after a Kasai, when do you start them? | <b>Once the anastomosis is secure</b> | Early high doses doubled serious events, including leaks and perforation.
+011 | X | 2026-12-28 | Ursodiol after a Kasai: why not push the dose high? | <b>Very high doses harmed adults with sclerosing cholangitis</b> | Usual dose 10–20 mg/kg/day; 28–30 mg/kg/day was harmful in adult PSC.
+012 | P | 2026-12-28 | Parents: did the steroids make her clear her jaundice? | <b>We cannot tell: about half clear without them</b> | Individual attribution is impossible.
+013 | A | 2026-12-28 | Infant on steroids after a Kasai: what do you monitor? | <b>Growth (length, head, weight) and infection</b> | Length and head lag for 3 months, weight up to a year; worst in good drainers.

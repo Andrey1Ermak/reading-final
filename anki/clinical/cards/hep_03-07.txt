@@ -1,4 +1,5 @@
 # lesson: Cholangitis after the Kasai
+# deepened: 2026-12-28
 001 | X | 2026-12-16 | Infant after Kasai: pale stools, GGT doubled, NO fever. Cholangitis? | <b>Yes, treat as suspected cholangitis</b> | Fever is present in only ~41%; bilirubin or GGT rises in 90%.
 002 | D | 2026-12-16 | BARD 2022: suspected vs confirmed cholangitis? | <b>Suspected: 1 clinical + 1 lab/imaging. Confirmed: 2 + 2, or suspected + positive culture</b> | Clinical: fever, stool colour change, jaundice, abdominal discomfort. Lab: WBC/CRP/PCT, ALT, GGT/bilirubin, bile lakes.
 003 | T | 2026-12-16 | Cholangitis duration of IV antibiotics: suspected vs confirmed? | <b>10–14 days vs 14–21 days</b> | Early oral switch is not supported.
@@ -11,3 +12,13 @@
 010 | D | 2026-12-16 | Relapsing cholangitis: definition and consequence? | <b>>3 episodes in 6 months; refer to transplant team</b> |
 011 | T | 2026-12-16 | Oral prophylaxis after Kasai: how long, and how strong is the evidence? | <b>6–12 months; consensus only</b> | TMP-SMX (TMP 4 mg/kg/day) is most used. Meta-analyses show no reduction.
 012 | A | 2026-12-16 | Recurrent cholangitis + single bile lake near the porta: options? | <b>Prolonged IV antibiotics, then discuss drainage</b> | Multiple lakes = transplant assessment.
+013 | A | 2026-12-28 | Suspected cholangitis after Kasai: tests before the first dose? | <b>Blood cultures, FBC, CRP/PCT, bilirubin/GGT/ALT, ultrasound</b> | Two culture sets if possible. Ultrasound looks for bile lakes and another source.
+014 | X | 2026-12-28 | Fever after a Kasai: which mimics do you exclude? | <b>UTI, line sepsis, viral illness, failing Kasai</b> | A rising bilirubin after fever is still cholangitis until proved otherwise.
+015 | D | 2026-12-28 | Intractable cholangitis after Kasai: definition? | <b>Antibiotics needed >4 weeks, or ≥3 episodes <1 month apart</b> | Involve the transplant team early.
+016 | T | 2026-12-28 | Severe cholangitis, fever not settling on meropenem. Adjunct to consider? | <b>IVIG</b> | It shortened fever in one trial; not routine care.
+017 | X | 2026-12-28 | Steroids to treat cholangitis after a Kasai? | <b>No – no evidence they treat cholangitis</b> |
+018 | T | 2026-12-28 | Prescribing prophylaxis after a Kasai: what must the plan state? | <b>One agent and its stop date</b> | Review at 12 months. Treat breakthrough with a different class.
+019 | T | 2026-12-28 | TMP-SMX prophylaxis after Kasai: what do you watch for? | <b>Resistant Klebsiella and cytopenias</b> |
+020 | X | 2026-12-28 | Probiotic prophylaxis in an infant with a central line: risk? | <b>Bloodstream infection from the probiotic</b> |
+021 | X | 2026-12-28 | Single bile lake: percutaneous drain planned. Main risk? | <b>Biliary peritonitis</b> | Decide in a centre with hepatobiliary surgery and transplant.
+022 | P | 2026-12-28 | Family asks: is prophylaxis after the Kasai really needed? | <b>Offer 6–12 months; say the benefit is unproven</b> | Consensus supports it; pooled studies show no fall in cholangitis.

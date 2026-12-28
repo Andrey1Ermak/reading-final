@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1113 cards, 93 lessons.
+Current build: 1156 cards, 94 lessons.
+
+## 2026-12-28 (+43)
+
+- 03-06 Adjuvant therapy after the Kasai: 7
+- 03-07 Cholangitis after the Kasai: 10
+- 03-08 Prognosis after the Kasai: 8
+- 07-10 Neuropsychiatric Wilson disease: MRI, KF rings, the adolescent diagnosed late: 18
 
 ## 2026-12-27 (+44)
 

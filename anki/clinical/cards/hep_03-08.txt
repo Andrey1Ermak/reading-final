@@ -1,7 +1,16 @@
 # lesson: Prognosis after the Kasai
+# deepened: 2026-12-28
 001 | P | 2026-12-16 | Bilirubin <2 vs ≥2 mg/dL by 3 months: 2-year transplant-free survival? | <b>86% vs 20%</b> | The number to write in each letter.
 002 | A | 2026-12-16 | Bilirubin >6 mg/dL at 3 months after Kasai? | <b>Refer for transplant now</b> | From 2 mg/dL: start planning.
 003 | P | 2026-12-16 | Native-liver survival at 20–30 years after a Kasai? | <b>~22% (France) to ~41–49% (Japan)</b> | About half keep their liver to age 5.
 004 | X | 2026-12-16 | Bilirubin normal at age 6: cured? | <b>No – >98% have chronic liver disease</b> | Follow for life: platelets, spleen, lungs, cancer.
 005 | A | 2026-12-16 | Age 7, normal bilirubin, platelets 90. Next? | <b>Portal hypertension work-up</b> |
 006 | D | 2026-12-16 | Anicteric at 3 months but albumin 31 g/L. Meaning? | <b>Higher risk despite clearance</b> | Closer follow-up, stiffness.
+007 | A | 2026-12-28 | 3 months after Kasai: bilirubin 4.5 mg/dL, poor weight gain. Plan? | <b>Push nutrition now; involve the transplant team early</b> | Partial drainage. Referral is not listing: start evaluation before decompensation.
+008 | X | 2026-12-28 | Yellow stools at 3 months after Kasai. Skip the bilirubin? | <b>No – stools can look pigmented with bilirubin above 2</b> | Measure, do not infer.
+009 | A | 2026-12-28 | Native-liver survivor after Kasai: yearly lung screen? | <b>Oxygen saturation</b> | HPS or portopulmonary hypertension is a transplant indication whatever the bilirubin.
+010 | A | 2026-12-28 | Age 16 after Kasai: bilirubin 25 µmol/L, varices. Transition plan? | <b>Adult transplant pathway at transition</b> | Bilirubin ≥21 µmol/L at 16 or varices mark later transplant.
+011 | P | 2026-12-28 | After Kasai, portal hypertension now needs treatment. What do parents hear? | <b>About half lose the native liver within 30 years; plan transplant</b> | Without portal hypertension a native liver usually lasts.
+012 | P | 2026-12-28 | Parents ask at 3 months: did the operation work? | <b>Give her number; avoid 'worked' or 'failed' as verdicts</b> | Say what the bilirubin means for 2 years and that you will update it every visit.
+013 | P | 2026-12-28 | Every family after a Kasai: what must they report the same day? | <b>Pale stools or fever</b> | Also tell them overall survival with transplant is above 80%.
+014 | D | 2026-12-28 | Cleared jaundice, but bilirubin still above 8.5 µmol/L at 6 months. Meaning? | <b>Higher risk of portal hypertension: watch closely</b> | 'Normal' bilirubin is a range; the low end matters.
