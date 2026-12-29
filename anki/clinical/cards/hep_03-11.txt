@@ -1,4 +1,5 @@
 # lesson: Nutrition in biliary atresia
+# deepened: 2026-12-29
 001 | P | 2026-12-16 | Which growth number at 6 months after Kasai predicts bad outcome? | <b>Weight z around −2</b> | −2.1 in transplant/death vs −1.2 with native liver.
 002 | A | 2026-12-16 | 3 months after Kasai, bilirubin 5, weight z −2.3. Two actions? | <b>Overnight NG feeds at 130–150% energy; transplant discussion</b> |
 003 | X | 2026-12-16 | NG tube in a child with oesophageal varices: allowed? | <b>Yes – fine-bore NG is safe</b> | Gastrostomy is what you avoid.
@@ -6,3 +7,13 @@
 005 | A | 2026-12-16 | Infant admitted with cholangitis: nutritional order not to forget? | <b>Restart NG feeds as soon as stable; check glucose and vitamin K</b> |
 006 | X | 2026-12-16 | Protein restriction because ammonia is mildly raised? | <b>No – it speeds sarcopenia</b> |
 007 | T | 2026-12-16 | Sodium in a child with ascites? | <b>Restrict to ~1–2 mEq/kg/day</b> |
+008 | D | 2026-12-29 | Cholestatic infant with ascites and big liver: best measure of reserves? | <b>Mid-upper arm circumference and triceps skinfold</b> | Weight is inflated by organs and fluid. Measure every 2–4 weeks.
+009 | A | 2026-12-29 | Cholestatic infant: when do you start NG tube feeds? | <b>Energy goal unmet over 2 weeks, or 2–4 weeks of falling measures</b> | Weight, arm or length. A tube after 3 weeks buys back more muscle than after 3 months.
+010 | X | 2026-12-29 | Bilirubin above 2 mg/dL after Kasai, on combined vitamin drops. Enough? | <b>No – give A, D, E, K separately; titrate to levels</b> | Combined drops are a starting dose, not a plan.
+011 | T | 2026-12-29 | Vitamin A starting dose in cholestasis? | <b>5,000 IU/day under 10 kg; 10,000 IU/day over 10 kg</b> | Monitor levels: toxicity causes raised intracranial pressure and liver injury.
+012 | T | 2026-12-29 | Vitamin D starting dose in cholestasis? | <b>Cholecalciferol 2,000–5,000 IU/day</b> | Deficient below 25-OH vitamin D 20 ng/mL. Check calcium and phosphate.
+013 | T | 2026-12-29 | Vitamin E in cholestasis: which form and dose? | <b>TPGS 15–25 IU/kg/day</b> | Give with A and D: it improves their absorption. Judge by vitamin E:total lipid ratio.
+014 | T | 2026-12-29 | Vitamin K dose in cholestasis? | <b>2–5 mg/day orally; 1–10 mg IV if INR stays high</b> | IV reactions have been reported.
+015 | A | 2026-12-29 | Cholestatic infant, INR 1.6 before a liver biopsy. Next? | <b>IV vitamin K, then recheck INR</b> | Corrects: deficiency. Does not correct: synthetic failure.
+016 | A | 2026-12-29 | Listed child, arm measures falling despite full tube feeds. Next? | <b>Supplemental PN in hospital, with the transplant team</b> | A bridge to the graft. Keep some enteral feeds; watch line infection and PN cholestasis.
+017 | P | 2026-12-29 | Baby tube-fed for months: what do you warn the parents about? | <b>Oral feeding aversion; common and treatable</b> | Keep small oral tastes and non-nutritive sucking; involve a feeding therapist early.

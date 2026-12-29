@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1156 cards, 94 lessons.
+Current build: 1204 cards, 95 lessons.
+
+## 2026-12-29 (+48)
+
+- 03-09 Portal hypertension in biliary atresia: 10
+- 03-10 HPS and portopulmonary hypertension: 10
+- 03-11 Nutrition in biliary atresia: 10
+- 07-11 Wilson disease in special situations: pregnancy, surgery, drug interactions: 18
 
 ## 2026-12-28 (+43)
 

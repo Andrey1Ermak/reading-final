@@ -1,4 +1,5 @@
 # lesson: HPS and portopulmonary hypertension
+# deepened: 2026-12-29
 001 | D | 2026-12-16 | Hepatopulmonary syndrome: three diagnostic elements? | <b>Liver disease/portal hypertension + intrapulmonary vasodilatation + A–a gradient ≥15 mmHg</b> |
 002 | D | 2026-12-16 | Contrast echo: bubbles in the left heart after how many beats in HPS? | <b>≥3 cycles</b> | Earlier = intracardiac shunt.
 003 | D | 2026-12-16 | What is orthodeoxia? | <b>Oxygen fall of ≥4–5% on standing</b> | Measure SpO2 supine and upright.
@@ -11,3 +12,13 @@
 010 | T | 2026-12-16 | POPH: when is transplant contraindicated, and when is it possible? | <b>mPAP ≥45–50: contraindicated; after therapy <35 with PVR <5: possible</b> |
 011 | D | 2026-12-16 | Which atresia subtype has the highest HPS risk? | <b>Polysplenia / interrupted IVC</b> |
 012 | P | 2026-12-16 | After transplant for HPS vs POPH: what happens to the lungs? | <b>HPS resolves; POPH is unpredictable</b> | Expect prolonged oxygen need early after transplant in HPS.
+013 | X | 2026-12-29 | Bubble study positive, PaO2 92 mmHg. HPS – list for transplant? | <b>No – IPVD only; follow with oximetry and gas</b> | Dilatation without a gas-exchange defect is not HPS.
+014 | A | 2026-12-29 | Native-liver survivor with established PHT, SpO2 99%. Lung screening? | <b>Yearly contrast echo with RV pressure estimate, plus gas</b> | Oximetry misses early HPS and all early POPH. Continue through adolescence.
+015 | X | 2026-12-29 | Teen 14, syncope at sport, echo RVSP 55 mmHg, on propranolol. Next? | <b>Stop propranolol; right-heart catheter; PH team</b> | Probable POPH. Missed cases die at anaesthetic induction.
+016 | T | 2026-12-29 | POPH with mPAP below 45: first treatment? | <b>Monotherapy: PDE5 inhibitor or endothelin antagonist</b> | PDE5 inhibitor (e.g. sildenafil) preferred in advanced liver disease. mPAP 45 or more: upfront combination, prostacyclin if severe.
+017 | X | 2026-12-29 | POPH on an endothelin antagonist: which one needs close liver tests? | <b>Bosentan</b> | It is the one most linked to liver injury.
+018 | T | 2026-12-29 | HPS awaiting transplant: supportive treatment and target? | <b>Oxygen to keep SpO2 above 88%</b> | No proven medical therapy; the graft is the cure.
+019 | X | 2026-12-29 | HPS with PaO2 below 50 mmHg. Too severe to transplant? | <b>No – list promptly; children still do well</b> | Unlike adults, very severe HPS did not worsen survival in children.
+020 | A | 2026-12-29 | Child with HPS listed: who must you warn, and why? | <b>Anaesthetist and PICU: severe early post-LT hypoxaemia</b> | May need inhaled NO, head-down or prone position, ECMO. Oxygen may be needed for months.
+021 | D | 2026-12-29 | New HPS diagnosis: which closable cause must you look for? | <b>Congenital portosystemic shunt</b> | Doppler or CT, especially in BASM. Closing the shunt can reverse HPS.
+022 | A | 2026-12-29 | BA survivor clinic letter: which lung numbers every visit? | <b>SpO2 sitting and standing</b> | A drift from 98 to 95% over 2 years is the earliest visible sign.

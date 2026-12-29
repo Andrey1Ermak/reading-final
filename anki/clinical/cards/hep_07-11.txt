@@ -1,0 +1,20 @@
+# lesson: Wilson disease in special situations: pregnancy, surgery, drug interactions
+# deepened: 2026-12-29
+001 | A | 2026-12-29 | 8 weeks pregnant, stopped penicillamine 3 weeks ago, ALT rising. Next step? | <b>Restart today at the previous dose</b> | Do not wait for the second trimester. Check 24-h urine copper, LFTs, INR, FBC.
+002 | P | 2026-12-29 | Pregnant patient: "Penicillamine causes birth defects – should I stop it?" | <b>No – stopping is the bigger risk; keep taking it</b> | Untreated pregnancies miscarry far more often; treatment about halves the risk. Embryopathy is rare and dose-linked.
+003 | T | 2026-12-29 | Pregnant on penicillamine or trientine: dose change in 2nd and 3rd trimesters? | <b>Reduce by about 25–50%</b> | Protects fetal copper supply and the caesarean wound. The dose never goes to zero.
+004 | T | 2026-12-29 | Pregnant on zinc: dose change? | <b>None – full dose throughout</b> | Only chelators are trimmed late in pregnancy.
+005 | T | 2026-12-29 | After delivery: what happens to the chelator dose? | <b>Back to pre-pregnancy dose; urine copper within weeks</b> | Watch the first months for hepatitis or new neurological signs.
+006 | D | 2026-12-29 | Pregnancy in Wilson: which test anchors copper monitoring? | <b>24-h urine copper</b> | Estrogen raises ceruloplasmin, so calculated NCC falls falsely. ALP rises from the placenta.
+007 | A | 2026-12-29 | Pregnant Wilson patient: monitoring panel and how often? | <b>At least each trimester: urine copper, LFTs, FBC, INR</b> |
+008 | X | 2026-12-29 | Unplanned pregnancy, well controlled on trientine. Switch to zinc now? | <b>No – keep the drug that controls her copper</b> | AASLD favours zinc before a planned conception, after months of stable indices; never an emergency switch.
+009 | X | 2026-12-29 | Pregnant, neurological Wilson, morning sickness. Metoclopramide? | <b>No – dopamine blockers can trigger dystonia</b> | Also avoid prochlorperazine and antipsychotics.
+010 | A | 2026-12-29 | Penicillamine, iron and prenatal vitamin all with breakfast. Fix? | <b>Chelator 1 h before meals; iron ≥2 h apart; copper-free vitamin</b> | Many prenatal vitamins contain copper. Add pyridoxine 25–50 mg/day with penicillamine.
+011 | T | 2026-12-29 | Wilson, contraception: least contentious options at any liver stage? | <b>Progestin-only methods or LNG-IUD</b> | No estrogen, no copper.
+012 | X | 2026-12-29 | Wilson with decompensated cirrhosis: which contraceptive to avoid? | <b>Combined estrogen pill</b> | Also avoid it in Budd–Chiari. Acceptable in compensated disease.
+013 | P | 2026-12-29 | Mother on a chelator wants to breastfeed. What do you say? | <b>Shared decision; all drugs enter milk; monitor infant copper</b> | AASLD stresses infant risk, EASL 2012 advised against it on penicillamine; small series saw no harm.
+014 | P | 2026-12-29 | Mother with Wilson, partner untested: chance the baby is affected? | <b>About 1 in 180</b> | The baby is an obligate carrier. Test the partner, or test the child early for the mother's variants.
+015 | A | 2026-12-29 | Teen girl with Wilson at transition: pregnancy emergency plan? | <b>If pregnant: keep taking the drug, call the liver team</b> | Discuss contraception and the birth-defect myth before she leaves paediatrics. Ask about periods each visit.
+016 | A | 2026-12-29 | Planned surgery on penicillamine: what changes? | <b>Lower the chelator dose around surgery and early healing; zinc continues</b> | Chelators impair collagen and elastin cross-linking. Restore full dose when the wound allows.
+017 | X | 2026-12-29 | Nil by mouth for 3 days after surgery. Hold anti-copper drugs? | <b>No – keep fasts short or give via NG tube</b> | No IV anti-copper drug exists. A day or two missed is tolerated; a treatment holiday is not.
+018 | A | 2026-12-29 | Neurological Wilson with drooling and dysarthria, going to theatre. Anaesthetic risks? | <b>Aspiration; post-op dystonia obstructing the airway</b> | Atracurium or cisatracurium avoid liver-dependent clearance. No metoclopramide.

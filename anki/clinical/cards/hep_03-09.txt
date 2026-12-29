@@ -1,4 +1,5 @@
 # lesson: Portal hypertension in biliary atresia
+# deepened: 2026-12-29
 001 | D | 2026-12-16 | Definite portal hypertension (ChiLDReN)? | <b>Spleen >2 cm below the costal margin + platelets <150, or any PHT complication</b> |
 002 | D | 2026-12-16 | High-risk varices in children? | <b>Grade 3; or grade 2 + red signs; or gastric varices at the cardia</b> | Present in 96% of children who bled.
 003 | X | 2026-12-16 | 11-month-old after Kasai, spleen 3 cm, platelets 168. Varices unlikely? | <b>No – scope</b> | 62% of infants with high-risk varices had platelets ≥150.
@@ -10,3 +11,13 @@
 009 | A | 2026-12-16 | 8-kg infant, grade 3 varices with red signs, transplant not near? | <b>Sclerotherapy (band from ~10 kg)</b> |
 010 | X | 2026-12-16 | Teen with hypersplenism, platelets 60, no bleeding. Splenectomy? | <b>No</b> | Platelet count is a marker, not a target. Spleen guard for sport.
 011 | D | 2026-12-16 | Melaena after Kasai, upper endoscopy clean: source? | <b>Roux-loop varices</b> | Consider enteroscopy or CT angiography.
+012 | A | 2026-12-29 | Toddler after Kasai, small grade 1 varices, good liver function. Plan? | <b>No prophylaxis; repeat endoscopy in 1–2 years</b> | Almost nobody bands small varices.
+013 | X | 2026-12-29 | Toddler on propranolol for varices: two hidden dangers for parents? | <b>Masks the tachycardia of a bleed; masks hypoglycaemia</b> | Give a clear written action plan.
+014 | X | 2026-12-29 | BA infant: liver stiffness under 20 kPa, platelets above 150. Skip endoscopy? | <b>No – the adult Baveno rule is not valid in infants</b> | Non-invasive tests choose who to scope sooner, not who to leave alone.
+015 | X | 2026-12-29 | Hypersplenism: why avoid total splenectomy? | <b>Lifelong sepsis risk, loses a natural shunt, complicates transplant</b> | If there is a clear reason, consider partial embolisation or partial splenectomy.
+016 | P | 2026-12-29 | Child with varices after Kasai: what do you give the family? | <b>Written bleeding plan and an ED letter</b> | Black stools or vomiting blood: nearest ED. The letter names the diagnosis and transplant centre.
+017 | A | 2026-12-29 | Child needs repeated banding. Which question goes with every endoscopy? | <b>Is it time to list for transplant?</b> | PHT that needs treatment marks a liver that will probably need replacing.
+018 | A | 2026-12-29 | Every clinic visit after Kasai: which portal hypertension checks? | <b>Spleen size, platelets, albumin, bilirubin</b> | Act on new splenomegaly or falling platelets or albumin.
+019 | X | 2026-12-29 | Small child with BA rebleeds. Pre-emptive TIPS as in adults? | <b>Rarely – small portal vein; mainly a bridge to transplant</b> |
+020 | A | 2026-12-29 | Well teenager after Kasai. Stop variceal surveillance? | <b>No – surveillance is lifelong</b> | Varices or PHT by 16 predict transplant in adulthood. Plan transition.
+021 | T | 2026-12-29 | Child with isolated gastric varices (or GOV2). Endoscopic option? | <b>Cyanoacrylate injection, in expert hands</b> |
