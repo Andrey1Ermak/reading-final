@@ -1,7 +1,18 @@
 # lesson: Adults with biliary atresia
+# deepened: 2026-12-30
 001 | P | 2026-12-16 | At age 16, what predicts adult transplant in a Kasai survivor? | <b>Bilirubin ≥21 µmol/L (1.2 mg/dL), varices, adolescent cholangitis</b> |
 002 | X | 2026-12-16 | Adult with a Kasai has cholangitis. ERCP? | <b>No – Roux loop; MRCP, then percutaneous route</b> |
 003 | A | 2026-12-16 | HCC surveillance in a native-liver Kasai survivor? | <b>Ultrasound ± AFP every 6 months for life</b> | Even toddlers can have HCC.
 004 | D | 2026-12-16 | 32-year-old Kasai survivor, new hilar stricture, CA 19-9 rising? | <b>Cholangiocarcinoma until excluded</b> |
 005 | A | 2026-12-16 | Woman with a native liver after Kasai plans pregnancy: pre-conception checklist? | <b>Endoscopy within 1 year, band high-risk varices, splenic artery aneurysm scan, MELD, cholangitis plan</b> | MELD <6 good; >10 high risk.
 006 | T | 2026-12-16 | Post-transplant woman wants pregnancy: which drug must be stopped, how early? | <b>Mycophenolate; ≥6 weeks (label), 12 weeks (EASL)</b> | Tacrolimus is compatible.
+007 | X | 2026-12-30 | Kasai survivor, age 20, normal bilirubin. Discharge from liver follow-up? | <b>No – nearly all are cirrhotic; follow for life</b> | Portal hypertension and cholangitis progress silently. A normal bilirubin is not a normal liver.
+008 | X | 2026-12-30 | Teen with atresia has cholangitis this week; transfer clinic is due. Transfer now? | <b>No – transfer only when stable</b> | Never during cholangitis, a bleed or rejection. A joint clinic is ideal.
+009 | X | 2026-12-30 | Adult with atresia: MELD 9, recurrent cholangitis, large varices. Wait for MELD to rise? | <b>No – refer on complications; request exception points</b> | MELD reads synthetic function, which stays normal for decades in atresia.
+010 | A | 2026-12-30 | Woman after Kasai, platelets 92, MELD 7, plans pregnancy. Varices likely? | <b>Yes – endoscopy before conception</b> | Platelets below about 110 suggest varices; MELD looks falsely reassuring.
+011 | T | 2026-12-30 | Woman with atresia and varices becomes pregnant. Drug plan? | <b>Start or continue a non-selective beta-blocker</b> | Band high-risk varices. Add fetal growth scans: beta-blockers can slow growth.
+012 | X | 2026-12-30 | Pregnant woman with atresia and varices. Caesarean because of the varices? | <b>No – deliver for obstetric reasons; shorten the second stage</b> | Assisted delivery cuts the time spent pushing, which raises variceal pressure.
+013 | A | 2026-12-30 | Pregnant with atresia, never had an endoscopy. When to screen? | <b>In the second trimester</b> | Then watch for 6–12 months after delivery: jaundice, cholangitis and decline can come late.
+014 | X | 2026-12-30 | Native-liver survivor, AFP normal. Hepatocellular carcinoma excluded? | <b>No – AFP is raised in only about two thirds</b> | Keep 6-monthly ultrasound; use contrast MRI if the ultrasound window is poor.
+015 | A | 2026-12-30 | Adolescent or adult with a native liver after Kasai: yearly marker to add? | <b>CA 19-9</b> | For cholangiocarcinoma. A proposal from a review, not a guideline.
+016 | X | 2026-12-30 | Adult with atresia nearing transplant. Plan on a parent as donor? | <b>No – list early; parents are often no longer suitable</b> | Adults wait longer and die more often on the list than adolescents.

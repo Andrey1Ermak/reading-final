@@ -1,4 +1,5 @@
 # lesson: Transplantation in biliary atresia
+# deepened: 2026-12-30
 001 | A | 2026-12-16 | Triggers for transplant referral in biliary atresia? | <b>Failed Kasai, growth failure, recurrent cholangitis, PHT complications, HPS/POPH, synthetic failure, intractable itch</b> | Refer at the FIRST complication.
 002 | X | 2026-12-16 | INR and albumin normal in a child with failed Kasai: safe to wait? | <b>No – synthetic failure is late</b> |
 003 | X | 2026-12-16 | PELD is low but the child has recurrent cholangitis and z −2.5. What do you do? | <b>List and request an exception</b> | PELD misses cholangitis, itch and sarcopenia.
@@ -7,3 +8,13 @@
 006 | D | 2026-12-16 | Hepatic artery thrombosis in children: timing and consequence? | <b>Mostly first weeks (7% by 90 days); about half lose the graft</b> | Daily Doppler in week 1. Infants at highest risk.
 007 | A | 2026-12-16 | BASM child listed: what imaging before surgery? | <b>Venous mapping (CT/MR) and echo</b> | Preduodenal portal vein, absent IVC, small portal vein.
 008 | A | 2026-12-16 | Live vaccines before transplant: how early can you give MMR and varicella? | <b>From 6 months of age</b> | Not given routinely afterwards.
+009 | A | 2026-12-30 | Failed Kasai: by what age should transplant evaluation be complete? | <b>By about 6–9 months of age</b> | Send the referral the same week the 3-month bilirubin is above 6 mg/dL or rising.
+010 | X | 2026-12-30 | One variceal bleed after Kasai, controlled by banding. Automatic transplant indication? | <b>No – but reassess; recurrent bleeding despite banding is</b> | Also refractory ascites or severe hypersplenism. Screen for HPS and POPH.
+011 | P | 2026-12-30 | Parents ask: how many children with atresia need a transplant in the first 2 years? | <b>About half – almost all after a Kasai that never drained</b> | Transplant is the planned second step, not a failure of the first.
+012 | A | 2026-12-30 | Infant with failed Kasai is being listed. When to start the living-donor work-up? | <b>Now, in parallel with listing</b> | Blood group and donor liver imaging first. A separate team protects the donor.
+013 | X | 2026-12-30 | Mother is blood group incompatible with her 7-month-old. Excluded as donor? | <b>No – ABO-incompatible living donation is feasible in infants</b> | Infants have low antibody levels against other blood groups.
+014 | A | 2026-12-30 | Pre-transplant imaging shows portal vein thrombosis. Why tell the surgeon early? | <b>Inflow needs a new plan, often a mesenteric jump graft</b> | Portal vein thrombosis predicted death after transplant for atresia.
+015 | A | 2026-12-30 | Asplenia or polysplenia in a transplant candidate: infection plan? | <b>Complete vaccines against encapsulated bacteria; prophylaxis if indicated</b> | Infection is the leading cause of death after transplant for atresia.
+016 | P | 2026-12-30 | Parents of a child with splenic malformation ask: is transplant still possible? | <b>Yes – not a contraindication at an experienced centre</b> | One-year survival about 83% vs 93%; excess deaths are mostly infection after reoperation.
+017 | P | 2026-12-30 | Parents ask: how long does a living-donor graft last in atresia? | <b>About 4 in 5 still work at 20 years</b> | After year 1 losses are few and cluster in adolescence: non-adherence and rejection.
+018 | A | 2026-12-30 | Every clinic letter after Kasai: which four items? | <b>3-month bilirubin, weight z trend, cholangitis episodes, transplant centre seen</b> | If the transplant centre has not seen the child, the plan is incomplete.

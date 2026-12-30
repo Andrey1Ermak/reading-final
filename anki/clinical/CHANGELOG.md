@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1204 cards, 95 lessons.
+Current build: 1238 cards, 96 lessons.
+
+## 2026-12-30 (+34)
+
+- 03-12 Transplantation in biliary atresia: 10
+- 03-13 Adults with biliary atresia: 10
+- 03-14 Block 3 synthesis: 1
+- 07-12 New therapies in Wilson disease: tetrathiomolybdate, gene therapy and gene editing: 13
 
 ## 2026-12-29 (+48)
 
