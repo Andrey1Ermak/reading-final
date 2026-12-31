@@ -1,4 +1,5 @@
 # lesson: Alagille genetics
+# deepened: 2026-12-31
 001 | D | 2026-12-16 | Alagille syndrome: two genes and their share? | <b>JAG1 ~94%, NOTCH2 ~3%</b> | Mechanism: haploinsufficiency of Notch signalling.
 002 | X | 2026-12-16 | JAG1 sequencing negative but the phenotype fits. Next? | <b>Copy-number analysis, then NOTCH2, then exome</b> | ~13% of JAG1 variants are whole-gene deletions.
 003 | P | 2026-12-16 | Parent with Alagille: risk for each child? Can you predict severity? | <b>50%; no – no genotype–phenotype rule</b> |
@@ -6,3 +7,12 @@
 005 | D | 2026-12-16 | Alagille + developmental delay + hearing loss: which test? | <b>Chromosomal microarray (20p12 deletion)</b> |
 006 | D | 2026-12-16 | How does NOTCH2 disease look different? | <b>Face, heart, eye and spine signs often missing; liver and kidney the same</b> | Butterfly vertebrae in ~3% vs ~45%.
 007 | X | 2026-12-16 | Healthy-looking father wants to donate to his child with Alagille. First step? | <b>Test him for the family variant; carrier = no donation</b> | A normal-looking carrier liver can be ductopenic.
+008 | X | 2026-12-31 | Cholestatic infant, murmur, truncating JAG1 variant. Biopsy needed to diagnose? | <b>No – the variant confirms it</b> | Still do echo, eye exam, spine film and kidney ultrasound to stage it.
+009 | A | 2026-12-31 | Ordering a cholestasis panel for suspected Alagille. What do you ask the lab? | <b>Does it call JAG1 copy-number changes, and include NOTCH2?</b> | About one JAG1 variant in eight is a whole-gene deletion that sequencing misses.
+010 | X | 2026-12-31 | Cholestatic infant with normal face and normal spine. Alagille unlikely? | <b>No – NOTCH2 disease often lacks face, eye and spine signs</b> | Test both genes; the liver and kidney are hit as often as with JAG1.
+011 | A | 2026-12-31 | JAG1 variant of uncertain significance. How do you settle it? | <b>Test parents, look for features, consider liver biopsy</b> | Echo, slit lamp and spine film; biopsy is accepted for a VUS.
+012 | X | 2026-12-31 | NOTCH2 report from 2019 says "likely pathogenic". Accept it? | <b>No – ask for reinterpretation with current NOTCH2 rules</b> | About a third of published NOTCH2 variants were downgraded to uncertain.
+013 | D | 2026-12-31 | Truncating NOTCH2 variant in the last exon. Which disease? | <b>Hajdu–Cheney syndrome, not Alagille</b> | Gain of function: bone loss and skeletal problems.
+014 | X | 2026-12-31 | Prenatal test positive for the family JAG1 variant, fetal echo normal. Reassuring? | <b>No – a normal fetal echo does not exclude it</b> | And a positive test says nothing about severity.
+015 | A | 2026-12-31 | Parent tests negative for the child's JAG1 variant and wants to donate. Enough? | <b>No – still examine: face, echo, eye, spine, liver tests</b> | Plus CT or MR angiography; mosaicism can be missed in blood.
+016 | A | 2026-12-31 | Child's Alagille variant unknown; parent offers a liver lobe. Work-up? | <b>Full clinical screen, donor liver biopsy, vascular imaging</b> | If any doubt, use an unrelated or deceased donor.

@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1238 cards, 96 lessons.
+Current build: 1279 cards, 97 lessons.
+
+## 2026-12-31 (+41)
+
+- 04-01 Alagille genetics: 9
+- 04-02 Alagille clinical criteria: 6
+- 04-03 Alagille liver: 8
+- 07-13 Wilson family screening and the other copper diseases: 18
 
 ## 2026-12-30 (+34)
 

@@ -1,0 +1,20 @@
+# lesson: Wilson family screening and the other copper diseases
+# deepened: 2026-12-31
+001 | A | 2026-12-31 | Index child has two ATP7B variants. What do you confirm before screening siblings? | <b>Phase in trans – test both parents</b> | Two variants on one allele (in cis) leave a working copy; then the family-variant test misleads.
+002 | X | 2026-12-31 | Brother, 9 months, ceruloplasmin 0.14 g/L. Family told "low, so he has Wilson". Right? | <b>No – compatible with age; send the family-variant test</b> | Under 6 months normal ceruloplasmin is 0.05–0.22 g/L. Treat only if he carries both variants.
+003 | A | 2026-12-31 | Index child: only one ATP7B variant found. How do you screen siblings? | <b>Exam, LFTs, ceruloplasmin, 24-h urine copper, slit lamp</b> | Repeat over childhood. Without two known variants, genotype cannot clear a relative.
+004 | A | 2026-12-31 | Screening a Wilson patient's parents or own children: which gene test? | <b>Full ATP7B analysis (or biochemistry), not the targeted test</b> | A second variant from the other parent may differ from the family's.
+005 | A | 2026-12-31 | Sibling carries both family variants. Baseline work-up before treatment? | <b>ALT, INR, ceruloplasmin, 24-h urine copper, slit lamp</b> | Add liver imaging, then treat.
+006 | X | 2026-12-31 | Well sibling, normal ALT and ceruloplasmin, never genotyped. Discharge? | <b>No – genotype first</b> | Presymptomatic children can have normal ALT, borderline urine copper and no KF rings.
+007 | T | 2026-12-31 | Sibling has one family variant. Copper diet, drug or yearly labs? | <b>None – healthy carrier</b> | Write a note for later: future partners can be offered carrier testing.
+008 | A | 2026-12-31 | How do you make sure family screening was really done? | <b>A family table in the chart: name, test, date, result</b> | About one in three relatives is never shown to be screened. Close it only when complete.
+009 | X | 2026-12-31 | Which first-degree relatives are most often left out of Wilson screening? | <b>The patient's own children, then the parents</b> | Pseudo-dominance: carriers are about 1 in 90, so a parent or child can be affected.
+010 | X | 2026-12-31 | Infant with MEDNIK started on zinc acetate. What must you watch? | <b>Blood count – severe anaemia and neutropenia reported</b> | Zinc is not standard of care in MEDNIK.
+011 | D | 2026-12-31 | Ceruloplasmin 0.04 g/L, ATP7B negative, normal urine copper, ALP 3990 U/L. Think? | <b>Glycosylation disorder (TMEM199- or CCDC115-CDG)</b> | Send transferrin isoelectric focusing; a type 2 pattern prompts a CDG panel.
+012 | X | 2026-12-31 | TMEM199-CDG, liver copper 312 µg/g. Start a chelator? | <b>No – the copper is a bystander</b> | Chelation treats the wrong disease.
+013 | D | 2026-12-31 | Boy, 3 months: hypotonia, seizures, sparse twisted hair, low ceruloplasmin. Diagnosis? | <b>Menkes disease (ATP7A)</b> | X-linked copper deficiency; the liver is normal. Hair shows pili torti.
+014 | A | 2026-12-31 | Suspected Menkes in a young infant: best early test? | <b>Plasma catechols (high DOPA to DHPG)</b> | Copper and ceruloplasmin are normally low in early infancy, so they do not decide.
+015 | T | 2026-12-31 | Copper histidinate dose in Menkes disease? | <b>1.45 mg SC twice daily to age 1, then once daily</b> | Watch kidney, liver and marrow: the label warns of copper injury.
+016 | A | 2026-12-31 | Newborn brother of a boy with Menkes. When do you test him? | <b>Before 10 days of age</b> | Copper works only if started before the brain is lost.
+017 | P | 2026-12-31 | Parents ask why copper must start so early in Menkes. | <b>Started within 4 weeks, children live years longer</b> | Median survival about 15 years vs about 18 months untreated; late start helps less.
+018 | A | 2026-12-31 | Infant with copper-heavy cirrhosis, ATP7B negative. What history do you take? | <b>Water source, cooking and milk vessels, copper remedies</b> | Indian childhood or Tyrolean cirrhosis: copper exposure plus a genetic susceptibility.

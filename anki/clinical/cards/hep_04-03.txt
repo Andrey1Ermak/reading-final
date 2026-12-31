@@ -1,7 +1,16 @@
 # lesson: Alagille liver
+# deepened: 2026-12-31
 001 | P | 2026-12-16 | Single best prognostic number in Alagille infants? | <b>Median total bilirubin at 6–12 months</b> | <5 mg/dL: 79% reach adulthood with own liver; ≥10: 18%.
 002 | X | 2026-12-16 | Alagille with cholesterol 610 mg/dL and xanthomas: statin? | <b>No – mostly lipoprotein X; treat the cholestasis</b> | Xanthomas improve with IBAT inhibition, diversion or transplant.
 003 | X | 2026-12-16 | Does GGT level show severity in Alagille? | <b>No – marks duct injury only</b> |
 004 | X | 2026-12-16 | Alagille, jaundice resolved by age 6. Discharge? | <b>No – portal hypertension comes later (~40% by age 20)</b> | Follow spleen and platelets.
 005 | D | 2026-12-16 | Alagille, large central liver mass, normal AFP, stable: most likely? | <b>Giant regenerative nodule</b> | Contrast MRI; biopsy if new, growing or atypical.
 006 | X | 2026-12-16 | JAG1-positive child: repeat liver biopsy to prove paucity? | <b>No</b> | Biopsy is not recommended for prognosis or management.
+007 | X | 2026-12-31 | Judge an Alagille infant's prognosis on one bilirubin value? | <b>No – use the median over months 6–12</b> | Recheck the median at 12–24 months; one value is noise.
+008 | X | 2026-12-31 | Alagille child, INR 1.6. Synthetic failure? | <b>Not yet – give vitamin K, then repeat</b> | Fat-soluble vitamin malabsorption is common; INR and albumin fail late.
+009 | X | 2026-12-31 | ALT rises after partial external biliary diversion. Is the liver failing? | <b>Not by itself – ALT is erratic in Alagille</b> | Judge by bilirubin, growth and portal hypertension signs.
+010 | P | 2026-12-31 | Parents ask: will the very high cholesterol damage his arteries? | <b>Probably not – mostly lipoprotein X, but long-term data lack</b> | Do not treat the number; do not promise it is harmless for life.
+011 | X | 2026-12-31 | Alagille cholesterol 610 mg/dL. Add cholestyramine to lower it? | <b>No – it barely changes lipids</b> | Lipoprotein X persists; treat the cholestasis instead.
+012 | A | 2026-12-31 | Liver mass in Alagille: which features need a biopsy? | <b>Peripheral, arterial enhancement, or rising AFP</b> | A smooth central T2-dark mass is a regenerative nodule: MRI first.
+013 | P | 2026-12-31 | Parents told Alagille "rarely becomes cirrhotic". True? | <b>No – it scars slower than atresia, but cirrhosis is common</b> | Cirrhosis in about half of assessed neonatal-onset children.
+014 | D | 2026-12-31 | Few ducts on an H&E biopsy. Which stain finds what is left? | <b>CK7 or CK19 immunostain</b> | Paucity itself is not specific to Alagille.
