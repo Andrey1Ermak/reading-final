@@ -1,0 +1,6 @@
+# lesson: Block 7 synthesis: Wilson disease
+# deepened: 2027-01-01
+001 | A | 2027-01-01 | Girl 14, Coombs-negative haemolysis, grade 2 encephalopathy, index 10, ceruloplasmin 22. Plan tonight? | <b>List now; chelator and plasma exchange as bridge</b> | Normal ceruloplasmin excludes nothing in liver failure. Send ATP7B and REC, but do not wait for them.
+002 | X | 2027-01-01 | Girl 17 on zinc: urine copper 92 µg/24 h, urine zinc 0.9 mg. Well controlled? | <b>No – the zinc is not being taken</b> | Passes AASLD (below 100), fails ESPGHAN (30–75). Urine zinc below 2 mg settles it: talk with her alone.
+003 | P | 2027-01-01 | Parent with Wilson asks the risk for their own child. What do you say? | <b>About 1 in 200</b> | About 1 in 90 people carry a variant. Low, so screen the children anyway.
+004 | A | 2027-01-01 | Boy 8, obese, Leipzig 3 from soft items, H1069Q plus a VUS. Next step? | <b>Do not treat; parents' genotype, MLPA, REC, liver biopsy</b> | Ask for a 1–2 cm core with quantitative copper and histology for MASLD.

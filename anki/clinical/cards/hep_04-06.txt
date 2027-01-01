@@ -1,6 +1,14 @@
 # lesson: Alagille kidney, bone, eye
+# deepened: 2027-01-01
 001 | D | 2026-12-16 | Commonest renal lesion in Alagille? Which tubular problem? | <b>Renal dysplasia; renal tubular acidosis</b> | Kidneys involved in ~4 of 10.
 002 | X | 2026-12-16 | Creatinine 0.2 mg/dL in a small jaundiced Alagille child: normal kidney? | <b>Cannot say – use cystatin C or measured GFR</b> | Low muscle mass hides low GFR.
 003 | A | 2026-12-16 | Alagille child, bicarbonate 17, normal anion gap, on IBAT inhibitor. Two causes and how to separate? | <b>RTA vs diarrhoea; urine pH and urine anion gap</b> | Treat with alkali: acidosis harms growth and bone.
 004 | A | 2026-12-16 | Low-trauma femur fracture in a cholestatic child: what do you check? | <b>Vitamin D, bicarbonate, bilirubin, nutrition AND safeguarding review</b> |
 005 | X | 2026-12-16 | DXA Z-score −2.5 in an Alagille child with height −2.4 SD: bisphosphonate? | <b>No – adjust for height; fix vitamin D, acidosis, calories, cholestasis first</b> |
+006 | X | 2027-01-01 | Chest film report in a cholestatic infant: "no vertebral anomaly". Accept it? | <b>No – AP thoracic film, radiologist told to look for clefts</b> | Half of original reports missed them. Clefts sit mostly at T6–T9.
+007 | A | 2027-01-01 | Ophthalmologist found embryotoxon and wrote "no follow-up". Enough? | <b>No – dilated fundus exam; review in adolescence</b> | Disc and retinal signs are more specific; a minority lose peripheral field or macula.
+008 | M | 2027-01-01 | Jaundiced child: why may the creatinine read falsely low, besides small muscles? | <b>Bilirubin interferes with the Jaffe assay</b> | Use cystatin C or CKiD U25; measured GFR (iohexol) before transplant.
+009 | T | 2027-01-01 | Alagille renal tubular acidosis confirmed. Treatment and target? | <b>Oral bicarbonate or citrate; keep bicarbonate normal</b> | KDIGO: treat below 22 mmol/L. Recheck after any drug change.
+010 | D | 2027-01-01 | Normal-gap acidosis: urine anion gap in gut loss versus distal RTA? | <b>Negative in gut loss; positive in distal RTA</b> | In distal RTA the urine pH also stays high.
+011 | D | 2027-01-01 | Non-transplanted Alagille child: which simple test marks the lowest GFR? | <b>An abnormal renal ultrasound</b> | Mean eGFR about 57 with an abnormal scan versus 98 with a normal one.
+012 | A | 2027-01-01 | Alagille kidney surveillance: what do you check every year? | <b>eGFR by cystatin C or CKiD U25; urine protein</b> | At every visit: bicarbonate, urinalysis, BP in both arms.

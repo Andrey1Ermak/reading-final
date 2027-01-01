@@ -1,7 +1,16 @@
 # lesson: Alagille heart
+# deepened: 2027-01-01
 001 | X | 2026-12-16 | Alagille, tricuspid jet 4.2 m/s: pulmonary hypertension? | <b>Usually not – RV pressure is high because of branch PA stenosis</b> | Image the branches; echo misses distal stenoses.
 002 | D | 2026-12-16 | Alagille transplant candidate: when is a cardiac catheter needed? | <b>RV pressure >½ systemic, significant gradient or complex anatomy</b> |
 003 | D | 2026-12-16 | What does dobutamine stress test before transplant in Alagille? | <b>Right-heart reserve: cardiac output rise >40% = adequate</b> | Resting RV pressure alone is a poor veto.
 004 | A | 2026-12-16 | Fixable PA stenosis in a transplant candidate: before or after transplant? | <b>Before</b> | Reperfusion stresses the right ventricle most.
 005 | P | 2026-12-16 | When do most Alagille transplant deaths occur? | <b>First 30 days</b> | Heart, vessels and kidney – hence the pre-transplant work-up.
 006 | P | 2026-12-16 | Which feature drives early mortality in Alagille? | <b>Intracardiac disease</b> | Cuts 20-year survival to about 40%.
+007 | X | 2027-01-01 | Alagille transplant candidate, RV pressure 0.8 of systemic on echo. Refuse the liver? | <b>No – it triggers a catheter, not a refusal</b> | Resting RV pressure did not predict the operative course or cardiac death. Measure gradients and reserve.
+008 | X | 2027-01-01 | Dobutamine study: cardiac output rises less than 40%. Exclude from transplant? | <b>No – joint review, not automatic exclusion</b> | The 40% threshold is not validated; children excluded on it died of their liver.
+009 | X | 2027-01-01 | NOTCH2 Alagille infant, no murmur. Skip the echo? | <b>No – about 2 in 3 NOTCH2 patients have a heart anomaly</b> | Every child with either gene gets a full cardiology review.
+010 | A | 2027-01-01 | Mother with a soft murmur and slightly high GGT offers a liver lobe. First step? | <b>Test her for the child's JAG1 variant</b> | A shared disease variant makes living related donation generally inadvisable (AASLD).
+011 | A | 2027-01-01 | Alagille, tetralogy with pulmonary atresia and collaterals, liver failing. How do you plan? | <b>Joint cardiac–liver plan years ahead; staged repair first</b> | Highest-risk combination: small diseased pulmonary arteries limit repair.
+012 | T | 2027-01-01 | Branch PA stenosis before transplant: balloon or surgery – trade-off? | <b>Balloon quick but restenoses; surgical patch durable</b> | Arteriopathic segments recoil. Choice depends on anatomy and centre; timing is always before listing.
+013 | A | 2027-01-01 | Alagille child with branch PA stenosis going to transplant. Anaesthetic plan covers? | <b>Venovenous bypass or caval sparing, fluids, inotropes, ICU</b> | Preload falls at clamping; at reperfusion a failing RV raises CVP and congests the graft.
+014 | D | 2027-01-01 | Cardiology patient: isolated tetralogy or pulmonary stenosis, mildly high GGT. Think of? | <b>A hidden JAG1 variant – consider testing</b> | Matters when they present as a liver patient or a living donor.

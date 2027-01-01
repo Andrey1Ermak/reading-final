@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1279 cards, 97 lessons.
+Current build: 1308 cards, 98 lessons.
+
+## 2027-01-01 (+29)
+
+- 04-04 Alagille heart: 8
+- 04-05 Alagille vessels: 10
+- 04-06 Alagille kidney, bone, eye: 7
+- 07-14 Block 7 synthesis: Wilson disease: 4
 
 ## 2026-12-31 (+41)
 

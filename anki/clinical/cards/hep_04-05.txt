@@ -1,4 +1,5 @@
 # lesson: Alagille vessels
+# deepened: 2027-01-01
 001 | A | 2026-12-16 | Alagille child hits her head and vomits twice; INR 1.4. What do you do? | <b>Parenteral vitamin K + head CT tonight</b> | MRA when stable. Bleeds occur even with normal coagulation.
 002 | A | 2026-12-16 | Screening brain MRA in Alagille: when? | <b>About age 8, before major surgery/transplant, at transition, before pregnancy</b> | Any neurological symptom = emergency imaging. Expert practice, not graded.
 003 | P | 2026-12-16 | Share of deaths in Alagille from vascular events? | <b>~15–34%</b> |
@@ -6,3 +7,13 @@
 005 | D | 2026-12-16 | Alagille with hypertension: what to look for? | <b>Renal artery stenosis, mid-aortic syndrome, renal dysplasia</b> | BP in both arms; renal Doppler or CTA.
 006 | X | 2026-12-16 | Normal MRA at age 3: lifelong reassurance? | <b>No – lesions progress</b> |
 007 | A | 2026-12-16 | Sports advice in Alagille? | <b>No contact sport; helmets; spleen guard if enlarged</b> |
+008 | X | 2027-01-01 | Alagille child, normal INR and platelets, biopsy requested. Cleared to proceed? | <b>No – bleeding occurs with normal tests</b> | Ask if it changes care; vitamin K, cross-match, expert operator, longer observation.
+009 | X | 2027-01-01 | Alagille child with a new headache. Blame itch-related poor sleep or the IBAT inhibitor? | <b>No – image the brain vessels urgently</b> | Headache, seizure, weakness, speech change or TIA: emergency MRI/MRA or CT/CTA.
+010 | X | 2027-01-01 | Head bleed in Alagille, no aneurysm on the first scan. Vascular cause excluded? | <b>No – bleeds occur without a visible lesion</b> | Treat as a vascular event; correct vitamin K and blood pressure.
+011 | A | 2027-01-01 | MRA in an Alagille child shows a saccular aneurysm. Next step? | <b>Neurovascular team; strict BP control; no contact sport</b> | Size, site and growth decide observation, coiling or clipping.
+012 | D | 2027-01-01 | Dolichoectasia on an Alagille brain MRA. What else do you look for? | <b>A saccular aneurysm</b> | They often travel together. Control blood pressure.
+013 | X | 2027-01-01 | Reading an Alagille teen's or adult's MRA: which circulation needs extra care? | <b>Posterior – vertebrobasilar</b> | Most adult ruptures were vertebrobasilar, at a median age of 25.
+014 | A | 2027-01-01 | Alagille child with moyamoya needs an anaesthetic. What three things do you keep normal? | <b>Carbon dioxide, blood pressure, hydration</b> | Low CO2 or low BP cuts flow to a collateral-dependent brain. Antiplatelets only by joint decision.
+015 | A | 2027-01-01 | Alagille transplant planning: what do you tell the surgeon about the hepatic artery? | <b>It may be hypoplastic; plan an aortic conduit</b> | Map it by triphasic CT with the brain MRA, under one sedation. Conduits cut thrombosis.
+016 | A | 2027-01-01 | Pregnant woman with Alagille and intracranial vasculopathy. Delivery plan? | <b>Assisted vaginal or caesarean delivery</b> | Straining in labour raises the risk of rupture.
+017 | X | 2027-01-01 | Alagille child, bilateral renal artery stenosis, hypertension. Start an ACE inhibitor? | <b>Caution – refer to nephrology and interventional radiology first</b> | Bilateral stenosis makes ACE inhibitors risky; image with CT or catheter angiography.
