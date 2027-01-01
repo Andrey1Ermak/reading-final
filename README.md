@@ -16,3 +16,6 @@
 
 **История России**
 - `Russian_History_Year_Plan.docx`, `history-russia/` — курс для слушания: главы `BB-DD_Name_audio.pdf`, процедура в `history-russia/PROCEDURE.md`.
+
+**История США**
+- `US_History_Plan.docx` — план после истории России: курс для слушания на английском, 10 блоков × 12 дней, один урок в день, 15.03.27 – 12.07.27. Уроки появятся в `history-us/`.
