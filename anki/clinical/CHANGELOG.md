@@ -1,6 +1,13 @@
 # Clinical Practice deck — changelog
 
-Current build: 1308 cards, 98 lessons.
+Current build: 1353 cards, 99 lessons.
+
+## 2027-01-02 (+45)
+
+- 04-07 Pruritus ladder: 9
+- 04-08 IBAT inhibitors in Alagille: 10
+- 04-09 Biliary diversion in Alagille: 8
+- 08-01 Autoimmune hepatitis: epidemiology and types: 18
 
 ## 2027-01-01 (+29)
 

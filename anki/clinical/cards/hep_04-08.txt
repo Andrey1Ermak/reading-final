@@ -1,4 +1,5 @@
 # lesson: IBAT inhibitors in Alagille
+# deepened: 2027-01-02
 001 | M | 2026-12-16 | How do IBAT inhibitors work? | <b>Block ileal bile acid reuptake → faecal loss → smaller pool</b> | They need bile to reach the gut.
 002 | T | 2026-12-16 | Maralixibat dose in Alagille? Odevixibat? | <b>380 µg/kg once daily; 120 µg/kg once daily</b> |
 003 | A | 2026-12-16 | When to offer an IBAT inhibitor in Alagille itch (EASL 2024)? | <b>Early – as soon as available, not as last rung</b> |
@@ -7,3 +8,13 @@
 006 | A | 2026-12-16 | ALT doubles on an IBAT inhibitor at month 3? | <b>Reduce or interrupt; restart at last tolerated dose; stop if it recurs</b> | Compare with the child's own baseline.
 007 | P | 2026-12-16 | Does an IBAT inhibitor save the liver in Alagille? | <b>Promising but unproven</b> | Better event-free survival vs matched historical controls only.
 008 | A | 2026-12-16 | No itch response to an IBAT inhibitor: what do you check before calling failure? | <b>Adherence, dose, resin timing, bile flow</b> | Then transplant meeting.
+009 | T | 2027-01-02 | How do you start maralixibat in Alagille? | <b>190 µg/kg once daily for 1 week, then 380 µg/kg</b> | Give 30 min before breakfast. Odevixibat: morning, with a meal.
+010 | D | 2027-01-02 | US label minimum age for Alagille itch: maralixibat? Odevixibat? | <b>3 months; 12 months</b> | Decides the drug in an infant.
+011 | A | 2027-01-02 | How do you choose between maralixibat and odevixibat? | <b>By age, formulation, access and tolerance</b> | No head-to-head trial; labelled doses are not equivalent.
+012 | X | 2027-01-02 | No bile reaches the gut (e.g. complete obstruction). Will an IBAT inhibitor help itch? | <b>No – it needs bile in the gut</b> | Confirm bile flow before starting.
+013 | A | 2027-01-02 | Week 48 on an IBAT inhibitor: no fall in itch, bilirubin or bile acids. Next? | <b>Transplant assessment</b> | Response at week 48 predicts 6-year event-free survival.
+014 | X | 2027-01-02 | Maralixibat oral solution in a child under 5: extra risk? | <b>Propylene glycol toxicity</b> |
+015 | P | 2027-01-02 | Parents ask how much an IBAT inhibitor will ease the itch. | <b>About 1–2 points on a 0–4 scale; not a cure</b> | Placebo alone gave almost 1 point; judge against the baseline diary.
+016 | A | 2027-01-02 | Troublesome diarrhoea in week 2 of an IBAT inhibitor? | <b>Hydrate; reduce the dose, then rebuild</b> | Usually mild and transient.
+017 | X | 2027-01-02 | First IBAT inhibitor fails. Switch to the other before transplant review? | <b>Fix adherence and resin timing; never let a switch delay transplant review</b> | Switching data are three patients only.
+018 | A | 2027-01-02 | IBAT inhibitor started: when do you judge itch and labs? | <b>Itch diary at ~3 months; labs at 6 months</b> | Week 48 is the checkpoint for itch, bilirubin and bile acids.

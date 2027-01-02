@@ -1,6 +1,15 @@
 # lesson: Biliary diversion in Alagille
+# deepened: 2027-01-02
 001 | P | 2026-12-16 | Does biliary diversion protect the native liver in Alagille? | <b>No – helps itch and lipids only</b> | Unlike BSEP deficiency.
 002 | A | 2026-12-16 | Who with Alagille may still be offered external diversion? | <b>IBAT failure, bilirubin ~2–3, compensated, stoma-ready family</b> | Bilirubin ~9 or varices: transplant instead.
 003 | X | 2026-12-16 | Child with an external biliary stoma and gastroenteritis: danger? | <b>Dehydration, hyponatraemia, acidosis</b> | Give a written sick-day plan.
 004 | X | 2026-12-16 | Family wants to reverse the stoma: what first? | <b>Start an IBAT inhibitor, then reverse</b> | Otherwise itch returns within days.
 005 | X | 2026-12-16 | Why avoid ileal exclusion? | <b>Effect wanes and it removes the IBAT target</b> |
+006 | A | 2027-01-02 | After PEBD in Alagille: how do you judge success? | <b>Bile acids and itch score at 1, 3 and 6 months</b> | Not a draining stoma. No bile acid fall: transplant meeting.
+007 | P | 2027-01-02 | After diversion, which bilirubin marks a likely responder? | <b>Below about 4 mg/dL</b> | Together with a large fall in bile acids.
+008 | D | 2027-01-02 | Fever in a child with a gallbladder-to-colon diversion. Think? | <b>Ascending cholangitis</b> | Take cultures and start antibiotics.
+009 | M | 2027-01-02 | Why does diversion protect the liver in BSEP deficiency but not Alagille? | <b>BSEP: toxic bile acids; Alagille: missing ducts</b> | Diversion lowers the pool but cannot build ducts.
+010 | A | 2027-01-02 | Family considering PEBD: what before they decide? | <b>See a real stoma and meet a stoma nurse</b> | They are choosing a permanent stoma in a toddler.
+011 | A | 2027-01-02 | After any biliary diversion: what to check every 3–6 months? | <b>Fat-soluble vitamins and growth</b> | Less bile reaches the gut.
+012 | A | 2027-01-02 | Before Alagille diversion: what makes an IBAT trial adequate? | <b>Daily, label dose, resin 4 h apart, judged at 3 months and week 48</b> |
+013 | X | 2027-01-02 | Gallbladder removed or used as a conduit: later consequence? | <b>It changes later transplant and surgical planning</b> |

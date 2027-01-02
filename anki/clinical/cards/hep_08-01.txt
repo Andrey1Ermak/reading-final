@@ -1,0 +1,20 @@
+# lesson: Autoimmune hepatitis: epidemiology and types
+# deepened: 2027-01-02
+001 | X | 2027-01-02 | Anti-LKM-1 positive. Which infection must you exclude? | <b>Hepatitis C</b> | LKM-1 targets CYP2D6 and is also found in some chronic HCV.
+002 | X | 2027-01-02 | Why is anti-SLA/LP missed on the routine autoantibody screen? | <b>Invisible on IFT – order a solid-phase assay</b> | Present in 10–20%; linked to more severe disease and relapse.
+003 | D | 2027-01-02 | Significant autoantibody titres in a child with suspected AIH? | <b>ANA/SMA ≥1:20; anti-LKM-1 ≥1:10</b> | Children have lower IgG, so adult cut-offs miss them.
+004 | X | 2027-01-02 | 4-year-old, ANA negative at 1:40 on HEp-2 cells. AIH excluded? | <b>No – retest at 1:10 on rodent tissue</b> | HEp-2 needs a cut-off of ≥1:80. Add anti-SLA assay and anti-LC-1.
+005 | X | 2027-01-02 | Normal IgG in acute hepatitis. Does it exclude AIH? | <b>No – IgG is normal in about 15%</b> | Also normal in many acute presentations. Read IgG against the range for age.
+006 | X | 2027-01-02 | Child's kidney IFT reported as "antimitochondrial". What is it likely? | <b>Misread anti-LKM-1 – type 2 AIH</b> | PBC hardly exists in children. Ask for a CYP2D6 (LKM-1) assay.
+007 | A | 2027-01-02 | Girl 4, anti-LKM-1, INR 2.4, no encephalopathy. Next step? | <b>Steroids today; call the transplant centre now</b> | Type 2 carries about 3-fold risk of liver failure.
+008 | X | 2027-01-02 | Child under 6 with AIH and normal GGT. Skip MRCP? | <b>No – image every child</b> | EASL allows skipping it; ESPGHAN does not. ASC can have a normal GGT early.
+009 | D | 2027-01-02 | Boy 12, ulcerative colitis, high GGT, pANNA+, "typical AIH" biopsy. Likely? | <b>Autoimmune sclerosing cholangitis</b> | MRCP to confirm; ursodeoxycholic acid often added; watch the colon.
+010 | P | 2027-01-02 | ASC: what to tell parents about the bile ducts on treatment? | <b>Duct disease progresses in about half despite immunosuppression</b> |
+011 | D | 2027-01-02 | Boy 6, seronegative acute hepatitis, platelets falling at week 5. Fear? | <b>Aplastic anaemia</b> | Half developed it in one series of seronegative AIH. Urgent haematology review.
+012 | A | 2027-01-02 | Seronegative AIH confirmed by expert testing and biopsy. Plan? | <b>Steroids if compatible; full blood count every week</b> | Early haematology contact. Before the label: >95% have an antibody with proper testing.
+013 | D | 2027-01-02 | Hepatitis plus chronic candidiasis and hypocalcaemia. Diagnosis and test? | <b>APECED; AIRE sequencing</b> | Check calcium and cortisol. Triad may be incomplete; hepatitis can be fulminant.
+014 | A | 2027-01-02 | Teen on minocycline: ANA+, high IgG hepatitis. First step? | <b>Stop the drug; treat as AIH if it persists</b> | Nitrofurantoin does the same. Take a drug history from every teenager.
+015 | D | 2027-01-02 | Graft dysfunction after transplant for non-autoimmune disease; plasma cells, high IgG. Think? | <b>De novo AIH</b> | New autoantibodies support it.
+016 | T | 2027-01-02 | Does the AIH type change first-line therapy? | <b>No – steroids ± azathioprine for all types</b> | The type changes urgency, extra tests and the long-term plan.
+017 | P | 2027-01-02 | Type 2 AIH: what to tell parents about stopping treatment? | <b>Rarely possible – plan long-term treatment</b> | In type 1, stopping succeeds in a minority.
+018 | A | 2027-01-02 | New type 1 AIH in a teen: which associated diseases do you screen? | <b>Thyroid and coeliac disease</b> | Biopsy to stage: cirrhosis is often already present.
